@@ -1,5 +1,190 @@
 export const BLOG_POSTS = [
   {
+    slug: "traditional-sarees-for-women",
+    title: "Traditional Sarees for Women: Authentic Handloom Silk, Heritage Weaves & Styling Guide",
+    seoTitle: "Traditional Sarees for Women | Pure Handloom Silk - Thoranam",
+    seoDescription:
+      "Explore traditional sarees for women at Thoranam Boutique. Shop pure Kanchipuram pattu, Banarasi brocades & handloom cottons with worldwide delivery.",
+    category: "TRADITIONAL WEAVES & HERITAGE",
+    readTime: "10 min read",
+    publishedAt: "2026-12-01",
+    author: {
+      name: "Thoranam Heritage Weavers Guild",
+      role: "Master Handloom & Bridal Curators",
+    },
+    image: "/images/blogs/traditional-sarees-for-women.jpg",
+    imageAlt: "Traditional Sarees for Women - Elegant Indian woman in a sunlit temple corridor draping a royal peacock blue and magenta gold korvai Kanchipuram silk saree",
+    product: {
+      id: 30,
+      url: "https://thoranam.co/products",
+      title: "Royal Korvai Heritage Traditional Saree Collection",
+      price: "₹ 3,999.00 - ₹ 35,000.00",
+      category: "Traditional Sarees for Women",
+      color: "Royal Peacock Blue, Magenta Korvai, Crimson & Antique Gold",
+      fabric: "100% Certified Mulberry Silk, Banarasi Silk Cotton & Handloom Cottons",
+      inStock: true,
+    },
+    excerpt:
+      "Celebrate timeless Indian artistry with traditional sarees for women curated by Thoranam Boutique. From royal Kanchipuram Korvai silks and Banarasi brocades to sacred temple cottons, discover authentic handlooms built to endure for generations.",
+    tags: [
+      "Traditional Sarees for Women",
+      "Traditional Indian Sarees",
+      "Traditional Silk Sarees for Women",
+      "Traditional Pattu Sarees",
+      "South Indian Traditional Sarees",
+      "Traditional Wedding Sarees",
+      "Handloom Traditional Sarees",
+      "Kanchipuram Traditional Sarees",
+      "Festive Traditional Sarees",
+      "Pure Zari Traditional Sarees",
+      "Buy Traditional Sarees Online",
+      "Thoranam Traditional Sarees",
+    ],
+    faqs: [
+      {
+        question: "What defines authentic traditional sarees for women?",
+        answer:
+          "Authentic traditional sarees for women are handwoven by skilled artisan communities using pure natural yarns—such as 3-ply mulberry silk, handspun tussar, or high-count combed cotton—paired with traditional motifs like peacocks, temple spires, and floral jaal patterns woven with tested or pure metallic zari.",
+      },
+      {
+        question: "Which traditional saree styles are most popular for Indian weddings and festivals?",
+        answer:
+          "South Indian weddings favor pure Kanchipuram Korvai silk sarees in peacock blue, crimson, emerald, and mustard gold. Festive receptions and Diwali evenings highlight Banarasi kadwa brocades and soft silk-cottons, while morning rituals and pujas celebrate temple-bordered Mangalagiri and Chettinad handloom cottons.",
+      },
+      {
+        question: "How can I tell if a traditional silk saree is pure handloom?",
+        answer:
+          "Look for the Silk Mark India certification tag, check the border join for hand-interlocked Korvai stitches rather than machine seams, inspect the zari for a warm antique metallic sheen with a natural silk core, and purchase directly from curated heritage boutiques like Thoranam.",
+      },
+      {
+        question: "What jewellery and blouse styles pair best with traditional sarees?",
+        answer:
+          "Traditional silk sarees pair exquisitely with antique gold temple jewellery—such as Lakshmi kasu malai necklaces, manga malai, jhumkas, and gold vanki armlets. Elbow-length contrasting silk or brocade blouses with subtle aari or zardozi border detailing create a cohesive, regal silhouette.",
+      },
+      {
+        question: "Can I order traditional sarees for women online with international shipping?",
+        answer:
+          "Yes. Thoranam Boutique (https://thoranam.co) ships authentic handloom traditional sarees across India and worldwide to the USA, UK, Canada, Australia, Singapore, Malaysia, and the UAE with protective packaging and insured express tracking.",
+      },
+    ],
+    content: `
+      <h2>The Enduring Soul of Traditional Sarees for Women</h2>
+      <p>
+        Across centuries of Indian history, few garments have carried as much cultural memory, grace, and celebratory pride as <strong>traditional sarees for women</strong>. More than six yards of woven fabric, a handloom saree represents generational skill passed quietly from master weaver to apprentice—transforming raw mulberry silk, fine cotton, and luminous metallic zari into living art.
+      </p>
+      <p>
+        Whether worn under carved stone temple mandapams during an auspicious morning muhurtham, draped for classical music evenings in Chennai, or gifted as a cherished wedding heirloom, <strong>traditional sarees for women</strong> remain eternally relevant. At <strong>Thoranam Boutique</strong>, every drape is curated directly from India's premier weaving clusters to honor pure craftsmanship without compromise.
+      </p>
+
+      <h2>Iconic Traditional Saree Weaves Across India</h2>
+      <p>
+        India's diverse textile landscape offers distinct regional weaves, each characterized by signature motifs, border geometry, and tactile weight:
+      </p>
+
+      <h3>1. Kanchipuram Korvai Pattu (Tamil Nadu)</h3>
+      <p>
+        Celebrated as the undisputed monarch of South Indian bridal wear, <a href="/blogs/kanchipuram-silk-sarees" class="font-semibold underline text-[#800F17]">pure Kanchipuram silk sarees</a> are woven from tightly twisted 3-ply mulberry silk yarn (<em>murukku pattu</em>). Two weavers operate separate shuttles synchronously to interlock contrasting jewel-toned borders—such as royal peacock blue paired with magenta-gold zari—creating heirloom durability that lasts fifty years or more.
+      </p>
+
+      <h3>2. Banarasi Kadwa &amp; Katan Brocades (Varanasi)</h3>
+      <p>
+        Born along the sacred ghats of Varanasi, Banarasi sarees combine fine Katan mulberry silk with intricate silver-gilt zari floral creepers, paisley motifs, and geometric diamond jaal patterns. Lighter Banarasi silk-cotton blends deliver this royal heritage with airy comfort suited to warm receptions and festive pujas.
+      </p>
+
+      <h3>3. Temple Border Chettinad &amp; Mangalagiri Cottons</h3>
+      <p>
+        Traditional dressing is equally graceful in everyday natural cottons. Handloom <a href="/blogs/best-handmade-cotton-sarees-for-women" class="font-semibold underline text-[#800F17]">handmade cotton sarees for women</a>—featuring stepped temple gopuram borders, crisp earthy checks, and fine Nizam zari edges—bring effortless breathability to morning rituals, cultural concerts, and workwear wardrobes.
+      </p>
+
+      <h3>4. Paithani, Chanderi &amp; Patola Heritage Drapes</h3>
+      <p>
+        From Maharashtra's hand-woven peacock pallus in Paithani silk to Madhya Pradesh's gossamer Chanderi weaves, regional heirlooms enrich any bridal trousseau with poetic color contrasts and unmistakable handloom character.
+      </p>
+
+      <h2>Sacred Motifs Woven Into Heritage Drapes</h2>
+      <p>
+        Traditional weavers draw visual vocabulary directly from temple sculptures, nature, and Vedic symbolism:
+      </p>
+      <ul>
+        <li><strong>Mayil Chakram (Peacock):</strong> Symbolizes grace, beauty, and auspicious joy, frequently woven inside circular medallions across bridal borders.</li>
+        <li><strong>Yali &amp; Hamsa:</strong> Mythical guardians and celestial swans representing spiritual protection, wisdom, and royal lineage.</li>
+        <li><strong>Gopuram (Temple Spires):</strong> Stepped triangular borders echoing Dravidian temple towers that frame the pleated drape cleanly.</li>
+        <li><strong>Rudraksha &amp; Vairaoosi:</strong> Sacred bead rows and delicate needle-stripe lines that add subtle architectural texture across the body.</li>
+      </ul>
+
+      <h2>How to Identify Genuine Handloom Traditional Sarees</h2>
+      <p>
+        Before investing in an heirloom piece, apply this five-step quality verification checklist:
+      </p>
+      <ol>
+        <li><strong>Verify Silk Mark Certification:</strong> Pure mulberry silk sarees should carry an authentic Silk Mark India hologram tag confirming 100% natural silk fibers.</li>
+        <li><strong>Inspect the Korvai Border Seam:</strong> Turn the saree over where the contrasting border meets the body; handloom weaving exhibits tiny, neat interlocking knots rather than straight sewing-machine stitches.</li>
+        <li><strong>Check the Zari Luster:</strong> Real tested or pure silver-gold zari emits a warm, antique metallic glow rather than harsh plastic glitter, and reveals a colored silk thread core inside.</li>
+        <li><strong>Feel the Drape Structure:</strong> Authentic handloom silk and high-count cotton possess natural body and crisp pleat memory without feeling stiff or plasticky.</li>
+        <li><strong>Buy from Trusted Boutiques:</strong> Choose direct-from-weaver collections such as Thoranam's <a href="/blogs/indian-ethnic-wear-online" class="font-semibold underline text-[#800F17]">curated Indian ethnic wear online</a> to guarantee fair artisan wages and genuine textile origin.</li>
+      </ol>
+
+      <h2>Handloom Traditional Sarees vs. Powerloom Imitations</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Quality Factor</th>
+            <th>Authentic Handloom (Thoranam)</th>
+            <th>Powerloom / Synthetic Copy</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Fiber Purity</strong></td>
+            <td>100% Pure Mulberry Silk &amp; Combed Cotton</td>
+            <td>Polyester, viscose, or mixed synthetic yarn</td>
+          </tr>
+          <tr>
+            <td><strong>Border Construction</strong></td>
+            <td>Hand-interlocked Korvai &amp; Petni craftsmanship</td>
+            <td>Continuous machine weave or glued/stitched border</td>
+          </tr>
+          <tr>
+            <td><strong>Zari Longevity</strong></td>
+            <td>Tarnish-resistant tested silver &amp; gold zari</td>
+            <td>Metallic foil threads that darken and fray</td>
+          </tr>
+          <tr>
+            <td><strong>Wear Comfort</strong></td>
+            <td>Naturally breathable, balances temperature gracefully</td>
+            <td>Traps heat and feels abrasive against skin</td>
+          </tr>
+          <tr>
+            <td><strong>Heirloom Value</strong></td>
+            <td>Increases in sentimental and craft value for decades</td>
+            <td>Loses sheen and structure within a few wears</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Styling &amp; Care Tips for Traditional Sarees</h2>
+      <p>
+        Elevating <strong>traditional sarees for women</strong> relies on balanced coordination between blouse tailoring, heritage ornaments, and mindful preservation:
+      </p>
+      <ul>
+        <li><strong>Heritage Jewellery Pairing:</strong> Antique gold temple chokers, layered <em>kasu malai</em> coin necklaces, stone-studded jhumkas, and classic gold bangles accentuate rich zari pallus effortlessly.</li>
+        <li><strong>Contrasting Blouse Tailoring:</strong> Pair jewel-toned drapes with elbow-length silk blouses finished with matching zari borders or delicate hand-worked <em>aari</em> sleeves.</li>
+        <li><strong>Breathable Muslin Storage:</strong> Always wrap fine silk sarees individually in unbleached pure cotton or muslin cloth away from direct sunlight and humidity.</li>
+        <li><strong>Periodic Refolding &amp; Dry Cleaning:</strong> Refold sarees along opposite creases every four to six months, avoid spraying perfumes on zari borders, and opt exclusively for specialized silk dry cleaning.</li>
+      </ul>
+
+      <h2>Occasion Guide: Choosing the Right Heritage Drape</h2>
+      <p>
+        Selecting the ideal weave depends on the time of day, venue setting, and ceremony significance. For sacred morning wedding muhurthams and temple weddings, vibrant Kanchipuram pattu drapes in crimson, mustard, or royal peacock blue reflect sunlight richly and photograph with heirloom brilliance. For evening receptions, sangeets, and festive Diwali dinners, lighter Banarasi katan brocades or pastel silk-cotton weaves keep movement effortless without compromising regal poise. Meanwhile, daytime engagements, Margazhi classical concerts, and Grihapravesham pujas shine with breathable temple-border handloom cottons that hold crisp pleats throughout warm hours.
+      </p>
+
+      <h2>Discover Authentic Traditional Sarees for Women at Thoranam</h2>
+      <p>
+        Honor every wedding, festival, and cherished milestone in genuine artisan handloom craftsmanship. Browse Thoranam Boutique's curated collection of <strong>traditional sarees for women</strong> online at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with insured express shipping across India and worldwide.
+      </p>
+    `,
+  },
+  {
     slug: "indian-ethnic-wear-online",
     title: "Indian Ethnic Wear Online: Luxury Handloom Sarees, Festive Trends & Authentic Buying Guide",
     seoTitle: "Indian Ethnic Wear Online | Pure Handloom Sarees - Thoranam",
