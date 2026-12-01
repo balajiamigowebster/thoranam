@@ -1,5 +1,189 @@
 export const BLOG_POSTS = [
   {
+    slug: "indian-ethnic-wear-online",
+    title: "Indian Ethnic Wear Online: Luxury Handloom Sarees, Festive Trends & Authentic Buying Guide",
+    seoTitle: "Indian Ethnic Wear Online | Pure Handloom Sarees - Thoranam",
+    seoDescription:
+      "Shop authentic Indian ethnic wear online at Thoranam. Explore pure Kanchipuram silk, Banarasi brocades & handloom cottons with worldwide delivery.",
+    category: "INDIAN ETHNIC WEAR & LUXURY GUIDE",
+    readTime: "10 min read",
+    publishedAt: "2026-12-01",
+    author: {
+      name: "Thoranam Textile Studio",
+      role: "Lead Heritage Fashion & Ethnic Wear Curators",
+    },
+    image: "/images/blogs/indian-ethnic-wear-online.jpg",
+    imageAlt: "Indian Ethnic Wear Online - Elegant South Indian woman wearing a royal crimson maroon and antique gold zari handloom silk saree in a sun-drenched heritage courtyard",
+    product: {
+      id: 28,
+      url: "https://thoranam.co/products",
+      title: "Signature Handloom Indian Ethnic Wear Collection",
+      price: "₹ 1,899.00 - ₹ 35,000.00",
+      category: "Indian Ethnic Wear Online",
+      color: "Royal Crimson Maroon, Antique Gold, Emerald & Pastel Jewels",
+      fabric: "100% Certified Mulberry Silk, Banaras Silk Cotton & Handwoven Organic Cotton",
+      inStock: true,
+    },
+    excerpt:
+      "Discover the finest Indian ethnic wear online at Thoranam Boutique. From heirloom Kanchipuram wedding silks and regal Banarasi brocades to breathable handloom cottons, explore our complete guide to authentic festive styling and global delivery.",
+    tags: [
+      "Indian Ethnic Wear Online",
+      "Buy Indian Ethnic Wear Online",
+      "Indian Ethnic Wear for Women",
+      "Traditional Indian Ethnic Wear",
+      "Ethnic Wear Online Shopping",
+      "Luxury Indian Ethnic Wear",
+      "Handloom Ethnic Wear Online",
+      "Festive Indian Wear Online",
+      "Indian Wedding Ethnic Wear",
+      "Indian Sarees Online Store",
+      "Ethnic Wear Online USA UK India",
+      "Thoranam Ethnic Boutique",
+    ],
+    faqs: [
+      {
+        question: "Where is the best place to buy authentic Indian ethnic wear online?",
+        answer:
+          "Thoranam Boutique (https://thoranam.co) is a premier destination for authentic Indian ethnic wear online. By partnering directly with master weaver guilds across Kanchipuram, Varanasi, Mangalagiri, and Chettinad, Thoranam delivers certified pure silks, tested zari brocades, and organic handloom cottons with transparent pricing and global doorstep shipping.",
+      },
+      {
+        question: "How do I ensure fabric authenticity when shopping for Indian ethnic wear online?",
+        answer:
+          "Look for Silk Mark India certification on pure silk garments, inspect unedited 4K close-up photos of the weave and Korvai border joints, confirm natural fiber disclosures (mulberry silk, combed organic cotton, or silk-cotton blends), and verify transparent store return and transit-insurance policies.",
+      },
+      {
+        question: "What styles of Indian ethnic wear are trending for weddings and festivals?",
+        answer:
+          "Leading trends in Indian ethnic wear include heirloom Korvai Kanchipuram pattu sarees in crimson maroon and antique gold, featherweight Banarasi silk-cotton drapes for receptions, breathable pastel Mulmul and Mangalagiri cottons for daytime pujas, and temple-border weaves styled with minimalist heirloom gold jewelry.",
+      },
+      {
+        question: "Does Thoranam ship Indian ethnic wear online internationally?",
+        answer:
+          "Yes. Thoranam offers insured, express international shipping for Indian ethnic wear online across the USA, UK, Canada, Australia, Singapore, Malaysia, UAE, and over 50 countries worldwide alongside fast domestic delivery across India.",
+      },
+      {
+        question: "How should I care for heirloom Indian ethnic wear purchased online?",
+        answer:
+          "Store pure silk and zari garments wrapped in unbleached muslin or pure cotton bags away from moisture. Refold every 4 to 6 months to prevent zari creasing, avoid spraying alcohol-based perfumes directly onto metallic borders, and dry clean fine silks professionally.",
+      },
+    ],
+    content: `
+      <h2>The Renaissance of Shopping for Indian Ethnic Wear Online</h2>
+      <p>
+        Indian ethnic wear has always embodied timeless artistry, cultural pride, and effortless grace. What once required navigating bustling textile bazaars and crowded multi-storey showrooms can now be experienced seamlessly from anywhere in the world. Shopping for <strong>Indian ethnic wear online</strong> allows modern women—whether in Chennai, Mumbai, London, or San Francisco—to access heirloom handloom textiles crafted by master weavers with unhurried ease.
+      </p>
+      <p>
+        At <strong>Thoranam Boutique</strong>, we bridge centuries of traditional South and North Indian craftsmanship with contemporary digital curation. From radiant crimson bridal silks woven with antique gold zari to whisper-soft everyday handloom cottons, our digital atelier makes discovering authentic <strong>Indian ethnic wear online</strong> transparent, inspiring, and deeply rewarding.
+      </p>
+
+      <h2>Essential Categories of Ethnic Wear Every Wardrobe Needs</h2>
+      <p>
+        Building a versatile traditional wardrobe means balancing grand ceremonial drapes with effortless everyday elegance. Below are the signature handloom weaves shaping timeless festive and occasion dressing:
+      </p>
+
+      <h3>1. Heirloom Kanchipuram Pattu &amp; Bridal Silks</h3>
+      <p>
+        No South Indian celebration is complete without the unmistakable luster of <a href="/blogs/kanchipuram-silk-sarees" class="font-semibold underline text-[#800F17]">authentic Kanchipuram silk sarees</a>. Handwoven from tightly twisted 3-ply mulberry silk yarn (<em>murukku pattu</em>) and finished with hand-interlocked Korvai borders, these heirloom drapes feature sacred motifs like temple gopurams, <em>mayil</em> (peacocks), <em>yali</em> guardians, and delicate rudraksha borders—making them quintessential for wedding muhurthams, engagements, and milestone family ceremonies.
+      </p>
+
+      <h3>2. Banarasi Silk Cotton &amp; Festive Brocades</h3>
+      <p>
+        For Diwali evenings, sangeet nights, and upscale receptions, heavy bridal brocades can sometimes feel warm or restrictive. Banarasi silk-cotton blends deliver luminous zari floral diamond jaal patterns paired with featherlight breathability, offering aristocratic elegance without sacrificing comfort across long hours of celebration and dancing.
+      </p>
+
+      <h3>3. Breathable Handloom Cottons for Work &amp; Daytime Rituals</h3>
+      <p>
+        Sustainable everyday dressing begins with pure natural fibers. Exploring <a href="/blogs/best-handmade-cotton-sarees-for-women" class="font-semibold underline text-[#800F17]">handmade cotton sarees for women</a>—including crisp Mangalagiri cottons with metallic Nizam borders, vibrant Chettinad checks, and airy Bengal Mulmul weaves—ensures cool, structured poise through warm coastal afternoons, cultural concerts, and boardroom presentations.
+      </p>
+
+      <h3>4. Contemporary Tissue &amp; Pastel Organza Drapes</h3>
+      <p>
+        Designed for modern bridesmaids, daytime garden weddings, and evening cocktail galas, translucent tissue silks and pastel organzas in blush rose, ice blue, sage mint, and champagne gold pair effortlessly with minimalist diamond, polki, or South Sea pearl accents.
+      </p>
+
+      <h2>Regional Craft Clusters Behind Luxury Indian Handlooms</h2>
+      <p>
+        Every authentic traditional garment carries the unmistakable signature of its geographical weaving cluster. Understanding these regional origins helps discerning buyers appreciate the true value of artisan craftsmanship:
+      </p>
+      <ul>
+        <li><strong>Kanchipuram &amp; Arani (Tamil Nadu):</strong> Celebrated globally for high-density 3-ply mulberry silk, contrasting Korvai temple borders, and rich tested gold zari that retains its brilliance for decades.</li>
+        <li><strong>Varanasi (Uttar Pradesh):</strong> Master weavers renowned for intricate kadwa brocade, fine floral jaal lattices, and Mughal-inspired silver-gilt zari motifs.</li>
+        <li><strong>Mangalagiri &amp; Karaikudi (Andhra Pradesh &amp; Tamil Nadu):</strong> Treasured for 80s and 100s count combed cottons, signature Nizam zari edges, and bold earthy Chettinad color palettes built for tropical comfort.</li>
+        <li><strong>Chanderi &amp; Shantipur (Madhya Pradesh &amp; West Bengal):</strong> Famous for sheer gossamer textures, lightweight silk-cotton blends, and hand-shuttled Jamdani motifs woven seamlessly into translucent drapes.</li>
+      </ul>
+
+      <h2>How to Choose Authentic Indian Ethnic Wear Online: A 5-Point Checklist</h2>
+      <p>
+        With countless e-commerce storefronts competing for attention, following a disciplined verification checklist ensures you invest in genuine handloom heirlooms rather than synthetic powerloom duplicates:
+      </p>
+      <ol>
+        <li><strong>Verify Pure Fiber Disclosures:</strong> Confirm that product listings explicitly specify 100% pure mulberry silk, silk-cotton, or combed organic cotton rather than vague "art silk" or "silk blend" labels.</li>
+        <li><strong>Inspect Zari &amp; Border Craftsmanship:</strong> Genuine tested or pure zari possesses a warm, antique metallic glow and shows a subtle red or yellow silk core inside the weave rather than harsh synthetic plastic glitter.</li>
+        <li><strong>Evaluate Natural-Light Photography:</strong> Trusted boutiques showcase unretouched natural-light editorial views alongside detailed close-ups of the pallu, border joints, and reverse weave.</li>
+        <li><strong>Confirm Unstitched Blouse Inclusions:</strong> Authentic handloom sarees include a coordinated 80cm to 1-meter running or contrasting unstitched blouse piece tailored to match the border tone.</li>
+        <li><strong>Choose Direct-from-Weaver Ateliers:</strong> Purchasing from curated boutiques like Thoranam eliminates middlemen markups, guarantees Silk Mark quality, and directly sustains generational weaving families.</li>
+      </ol>
+
+      <h2>Thoranam Boutique vs. Mass Marketplaces for Ethnic Wear</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Buying Criterion</th>
+            <th>Mass E-Commerce Marketplaces</th>
+            <th>Thoranam Luxury Boutique Online</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Textile Sourcing</strong></td>
+            <td>Unverified third-party resellers &amp; powerlooms</td>
+            <td>Direct partnerships with master handloom weavers</td>
+          </tr>
+          <tr>
+            <td><strong>Fabric Purity</strong></td>
+            <td>Frequently mislabeled polyester &amp; synthetic blends</td>
+            <td>100% Certified Pure Silks &amp; Combed Organic Cottons</td>
+          </tr>
+          <tr>
+            <td><strong>Color &amp; Drape Accuracy</strong></td>
+            <td>Heavily retouched stock images</td>
+            <td>True-to-life natural lighting photography &amp; styling</td>
+          </tr>
+          <tr>
+            <td><strong>Curated Exclusivity</strong></td>
+            <td>Mass-produced generic catalog runs</td>
+            <td>Limited-edition artisan drops &amp; bespoke palettes</td>
+          </tr>
+          <tr>
+            <td><strong>Global Shipping &amp; Care</strong></td>
+            <td>Inconsistent packaging &amp; transit delays</td>
+            <td>Insured worldwide express shipping with protective care</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Styling Tips to Elevate Your Ethnic Ensemble</h2>
+      <p>
+        Whether dressing for an intimate Grihapravesham morning ceremony or an evening sangeet, thoughtful styling transforms an exquisite saree into an unforgettable personal signature:
+      </p>
+      <ul>
+        <li><strong>Heirloom Gold &amp; Temple Jewellery:</strong> Pair crimson maroon and antique gold sarees with classic Lakshmi <em>kasu malai</em> necklaces, kemp chokers, and traditional carved jhumkas for timeless regal appeal.</li>
+        <li><strong>Tailored Blouse Silhouettes:</strong> Experiment with elbow-length brocade sleeves, classic sweetheart or boat necklines, or delicate hand-worked aari embroidery along the sleeves to frame your silhouette gracefully.</li>
+        <li><strong>Fresh Floral Finishing:</strong> A neat low braided bun adorned with fresh fragrant jasmine (<em>malli poo</em>) instantly completes both bridal muhurtham and festive evening looks.</li>
+      </ul>
+
+      <h2>Preserving Handcrafted Silks &amp; Cottons for Generations</h2>
+      <p>
+        Proper storage ensures your cherished drapes remain luminous for decades. Always wrap pure silk and zari garments in breathable unbleached muslin or soft cotton bags rather than plastic covers that trap humidity. Refold heirloom silks every four to six months along alternate lines to prevent stress on delicate metallic threads, keep alcohol-based perfumes away from zari borders, and entrust pure silks strictly to experienced dry cleaners.
+      </p>
+
+      <h2>Shop Curated Indian Ethnic Wear Online at Thoranam</h2>
+      <p>
+        Whether you are preparing a royal bridal trousseau, selecting a thoughtful heirloom gift, or refreshing your everyday workwear wardrobe, explore our <a href="/blogs/buy-silk-sarees-online" class="font-semibold underline text-[#800F17]">online silk saree buying guide</a> or browse the complete collection at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> to experience the finest <strong>Indian ethnic wear online</strong> delivered with care directly to your doorstep.
+      </p>
+    `,
+  },
+  {
     slug: "beautiful-traditional-sarees-for-women",
     title: "Beautiful Traditional Sarees for Women: Iconic Indian Handlooms, Festive Styling & Buying Guide",
     seoTitle: "Beautiful Traditional Sarees for Women | Handloom Pattu & Silk - Thoranam",

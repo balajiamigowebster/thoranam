@@ -161,31 +161,49 @@ async function BlogPostContent({ paramsPromise }) {
     },
   ];
 
-  // If blog connects to a specific product (e.g. Product ID 10)
+  // If blog connects to a specific product
   if (blog.product) {
+    const priceMatches = String(blog.product.price || "").match(/[\d,]+(?:\.\d+)?/g) || [];
+    const numericPrices = priceMatches
+      .map((val) => Number(val.replace(/,/g, "")))
+      .filter((num) => Number.isFinite(num) && num > 0);
+    const lowPrice = numericPrices.length > 0 ? String(Math.min(...numericPrices)) : "6500";
+    const highPrice = numericPrices.length > 1 ? String(Math.max(...numericPrices)) : null;
+
     jsonLdGraph.push({
       "@type": "Product",
       "@id": `${blog.product.url}#product`,
       name: blog.product.title,
       image: [fullImageUrl],
       description: blog.excerpt,
+      category: blog.product.category || blog.category,
       brand: {
         "@type": "Brand",
         name: "Thoranam",
       },
-      offers: {
-        "@type": "Offer",
-        url: blog.product.url,
-        priceCurrency: "INR",
-        price: "6500",
-        priceValidUntil: "2027-12-31",
-        itemCondition: "https://schema.org/NewCondition",
-        availability: "https://schema.org/InStock",
-        seller: {
-          "@type": "Organization",
-          name: "Thoranam Luxury Saree Boutique",
-        },
-      },
+      offers: highPrice
+        ? {
+            "@type": "AggregateOffer",
+            url: blog.product.url,
+            priceCurrency: "INR",
+            lowPrice,
+            highPrice,
+            offerCount: "10",
+            availability: "https://schema.org/InStock",
+          }
+        : {
+            "@type": "Offer",
+            url: blog.product.url,
+            priceCurrency: "INR",
+            price: lowPrice,
+            priceValidUntil: "2027-12-31",
+            itemCondition: "https://schema.org/NewCondition",
+            availability: "https://schema.org/InStock",
+            seller: {
+              "@type": "Organization",
+              name: "Thoranam Luxury Saree Boutique",
+            },
+          },
     });
   }
 
@@ -319,7 +337,9 @@ async function BlogPostContent({ paramsPromise }) {
                     <span>100% Authentic Handloom</span>
                   </div>
                   <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-300">
-                    Handcrafted in pure Banaras Silk Cotton with intricate floral diamond jaal and royal gold zari border.
+                    {blog.product.fabric
+                      ? `Crafted in ${blog.product.fabric}${blog.product.color ? ` featuring ${blog.product.color}` : ""}.`
+                      : "Handcrafted in pure Banaras Silk Cotton with intricate floral diamond jaal and royal gold zari border."}
                   </p>
                 </div>
 
@@ -410,7 +430,7 @@ async function BlogPostContent({ paramsPromise }) {
                 Ready to Own This Heirloom Drape?
               </h3>
               <p className="text-xs sm:text-sm text-stone-200">
-                Order the authentic Heritage Gold – Banaras Silk Cotton Saree online from Thoranam Boutique with fast shipping.
+                Order {blog.product?.title || "authentic handloom sarees"} online from Thoranam Boutique with fast, insured shipping.
               </p>
             </div>
             <Link
