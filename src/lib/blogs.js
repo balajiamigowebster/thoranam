@@ -1,5 +1,178 @@
 export const BLOG_POSTS = [
   {
+    slug: "traditional-saree-shop-in-chennai",
+    title: "Traditional Saree Shop in Chennai: Pure Kanchipuram Pattu, Korvai Silks & Temple Heritage",
+    seoTitle: "Traditional Saree Shop in Chennai | Pure Pattu - Thoranam",
+    seoDescription:
+      "Visit a curated traditional saree shop in Chennai at Thoranam Boutique. Explore authentic Kanchipuram korvai pattu, pure zari & heritage silk sarees.",
+    category: "TRADITIONAL CHENNAI BOUTIQUE",
+    readTime: "10 min read",
+    publishedAt: "2026-12-02",
+    author: {
+      name: "Thoranam Heritage Weavers Guild",
+      role: "Chennai Traditional Silk Curators",
+    },
+    image: "/images/blogs/traditional-saree-shop-in-chennai.jpg",
+    imageAlt: "Traditional Saree Shop in Chennai - Heritage South Indian luxury saree showroom with carved wooden pillars, brass lamps, and pure crimson gold Kanchipuram silk sarees",
+    product: {
+      id: 35,
+      url: "https://thoranam.co/products",
+      title: "Heirloom Chennai Traditional Pattu & Temple Silk Collection",
+      price: "₹ 6,500.00 - ₹ 35,000.00",
+      category: "Traditional Saree Shop in Chennai",
+      color: "Auspicious Crimson, Mustard Gold, Royal Peacock Blue & Emerald Green",
+      fabric: "100% Certified 3-Ply Mulberry Silk (Murukku Pattu) with Tested/Pure Zari",
+      inStock: true,
+    },
+    excerpt:
+      "Step inside a premier traditional saree shop in Chennai at Thoranam Boutique. Experience calm wooden-pillared hospitality, Silk Mark certified Kanchipuram Korvai pattu, sacred Madisar drapes, and pure zari bridal weaves curated directly from master looms.",
+    tags: [
+      "Traditional Saree Shop in Chennai",
+      "Best Traditional Saree Shop in Chennai",
+      "Traditional Silk Saree Shop in Chennai",
+      "Chennai Pattu Saree Shop",
+      "Kanchipuram Pattu Sarees Chennai",
+      "Madisar Sarees Chennai",
+      "Bridal Muhurtham Sarees Chennai",
+      "Mylapore Traditional Silk Sarees",
+      "Pure Zari Sarees in Chennai",
+      "Handloom Pattu Saree Boutique Chennai",
+      "South Indian Bridal Sarees Chennai",
+      "Thoranam Chennai Boutique",
+    ],
+    faqs: [
+      {
+        question: "What distinguishes a curated traditional saree shop in Chennai from commercial megastores?",
+        answer:
+          "A curated traditional saree shop in Chennai like Thoranam prioritizes calm, unhurried textile appreciation over crowded floor volume. Every weave is sourced directly from master weavers in Kanchipuram and Arani, verified for 3-ply mulberry silk purity, inspected under natural lighting, and backed by transparent pricing.",
+      },
+      {
+        question: "Which traditional pattu sarees are essential for a Chennai wedding?",
+        answer:
+          "Classic South Indian wedding trousseaus include a grand Korvai Muhurtham Kanchipuram silk saree in crimson, turmeric mustard, or peacock blue for the main ceremony, a nine-yard Madisar or Arani silk for Vedic rituals, and lighter Banarasi silk-cotton or tissue drapes for receptions.",
+      },
+      {
+        question: "How can buyers in Chennai verify pure gold zari and handloom Korvai borders?",
+        answer:
+          "Inspect the seam where the contrasting border joins the saree body: authentic Korvai handloom weaves show interlocking thread knots rather than machine stitching. Real tested or pure zari emits a warm, antique metallic sheen and exposes a dyed red silk filament core when gently checked.",
+      },
+      {
+        question: "Do traditional Chennai saree boutiques offer custom blouse styling and NRI video shopping?",
+        answer:
+          "Yes. Thoranam Boutique provides tailored blouse matching suggestions, bespoke aari embroidery guidance, live WhatsApp video walkthroughs under daylight, and insured express global delivery across India, the USA, UK, Singapore, Canada, and Australia via https://thoranam.co.",
+      },
+      {
+        question: "How should pure traditional Kanchipuram sarees be stored in Chennai's humid weather?",
+        answer:
+          "Wrap each pure silk saree individually in unbleached cotton or soft muslin bags instead of plastic sleeves, store away from damp walls, refold every four to six months along opposite creases to protect zari threads, and choose professional silk dry cleaning only.",
+      },
+    ],
+    content: `
+      <h2>Stepping Inside a Heritage Traditional Saree Shop in Chennai</h2>
+      <p>
+        For generations, Chennai's families have turned saree shopping into a sacred cultural ritual. Whether preparing for an auspicious temple muhurtham, celebrating Navratri golu gatherings in Mylapore, or selecting a timeless Margazhi concert ensemble, choosing the right <strong>traditional saree shop in Chennai</strong> shapes memories that last a lifetime. Beyond bustling commercial intersections lies a quieter world of carved teakwood pillars, warm brass lamps, and handwoven textiles treated with genuine reverence.
+      </p>
+      <p>
+        At <strong>Thoranam Boutique</strong>, we preserve what a true Chennai heritage saree boutique stands for—bridging direct master-weaver artistry from Kanchipuram, Arani, and Varanasi with tranquil hospitality and transparent digital access for families both in Tamil Nadu and worldwide.
+      </p>
+
+      <h2>Neighbourhood Traditions: From Mylapore Courtyards to Kanchipuram Looms</h2>
+      <p>
+        Chennai's love for classical drapes weaves together distinct local neighbourhoods and ancestral craft routes. Every festive season, families from Mylapore, Alwarpet, Adyar, and Anna Nagar gather to shortlist heirloom weaves for weddings, ear-piercing ceremonies, and Upanayanam celebrations. Just an hour west of the city, master weaving households in Kanchipuram and Arani dye pure mulberry silk skeins in vibrant temple hues before setting up traditional throw-shuttle and pit looms. When a boutique curates directly from these ateliers rather than anonymous wholesale brokers, shoppers gain rare colour harmonies, verifiable loom lineage, and crisp zari work unavailable in commercial mass-market aisles.
+      </p>
+
+      <h2>The Craft Heritage Found in Chennai's Finest Traditional Boutiques</h2>
+      <p>
+        Authentic South Indian weaving relies on time-honored pit-loom skills that powerlooms cannot imitate. When browsing a curated heritage collection, connoisseurs look closely for four defining hallmarks:
+      </p>
+      <ul>
+        <li><strong>3-Ply Murukku Pattu Mulberry Silk:</strong> Tightly twisted warp and weft silk threads give genuine Kanchipuram drapes unmistakable body, lustrous shimmer, and crisp pleated structure.</li>
+        <li><strong>Hand-Interlocked Korvai &amp; Petni Borders:</strong> Two master weavers work synchronously on separate shuttles to lock contrasting jewel borders seamlessly onto the saree body and rich pallu.</li>
+        <li><strong>Tested &amp; Pure Metallic Zari:</strong> Authentic electroplated silver-gold zari radiates warm, understated royalty that endures for fifty years without flaking or turning brittle.</li>
+        <li><strong>Sacred Dravidian Iconography:</strong> Classical motifs drawn from temple stonework—including <em>mayil</em> (peacocks), <em>yali</em> guardians, <em>rudraksha</em> bead rows, and stepped <em>gopuram</em> spires.</li>
+      </ul>
+
+      <h2>Signature Traditional Sarees Curated for Chennai Celebrations</h2>
+
+      <h3>1. Muhurtham Korvai Kanchipuram Pattu</h3>
+      <p>
+        The centerpiece of every South Indian wedding altar. Exploring <a href="/blogs/kanchipuram-silk-sarees" class="font-semibold underline text-[#800F17]">pure Kanchipuram silk sarees</a> reveals bold auspicious pairings—crimson red with antique gold borders, turmeric mustard with emerald green, and royal peacock blue—crafted to shine warmly under wedding mandapam lamps.
+      </p>
+
+      <h3>2. Nine-Yard Madisar &amp; Classical Ritual Weaves</h3>
+      <p>
+        Designed specifically for traditional Iyer and Iyengar <em>kalyana</em> rituals, <em>vratham</em> ceremonies, and Grihapravesham pujas, authentic nine-yard drapes demand balanced silk weight and crisp pleat grip so every traditional fold stays comfortable throughout morning ceremonies.
+      </p>
+
+      <h3>3. Arani Soft Silks &amp; Lightweight Temple Borders</h3>
+      <p>
+        Ideal for bridesmaids, mothers of the bride, and classical music sabha concerts during Chennai's beloved December season. Lighter in drape than heavy bridal brocades yet equally rich in traditional motifs, these weaves deliver graceful ease across warm afternoons.
+      </p>
+
+      <h3>4. Handloom Cotton &amp; Silk-Cotton Heritage Drapes</h3>
+      <p>
+        Daily elegance in Chennai calls for breathable natural textiles. Pairing your silk wardrobe with <a href="/blogs/best-handmade-cotton-sarees-for-women" class="font-semibold underline text-[#800F17]">handmade cotton sarees for women</a>—spanning crisp Chettinad temple checks and Mangalagiri Nizam borders—keeps cultural tradition effortless every day.
+      </p>
+
+      <h2>Commercial Showrooms vs. Curated Heritage Boutiques</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Experience Factor</th>
+            <th>High-Volume Commercial Megastore</th>
+            <th>Thoranam Boutique (Chennai &amp; Online)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Hospitality &amp; Pace</strong></td>
+            <td>Crowded counters, hurried sales turnover</td>
+            <td>Calm, unhurried consultation &amp; private viewing</td>
+          </tr>
+          <tr>
+            <td><strong>Weave Provenance</strong></td>
+            <td>Mixed powerloom &amp; trader-sourced stock</td>
+            <td>Direct artisan partnerships with Silk Mark assurance</td>
+          </tr>
+          <tr>
+            <td><strong>Color True-to-Life</strong></td>
+            <td>Artificial fluorescent lighting altering hues</td>
+            <td>Natural daylight clarity &amp; unedited digital previews</td>
+          </tr>
+          <tr>
+            <td><strong>Design Exclusivity</strong></td>
+            <td>Repeated mass-market catalog patterns</td>
+            <td>Small-batch, single-edition collector weaves</td>
+          </tr>
+          <tr>
+            <td><strong>Global Reach</strong></td>
+            <td>Limited parcel support for overseas families</td>
+            <td>Insured worldwide express shipping from Chennai</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>5 Insider Tips for Bridal &amp; Festive Shopping in Chennai</h2>
+      <ol>
+        <li><strong>Shop Outside Peak Weekend Rushes:</strong> Weekday mornings or private digital appointments give brides calm focus to compare intricate zari pallus side by side.</li>
+        <li><strong>Check the Reverse Korvai Joint:</strong> Always examine the inner seam separating border and body to verify authentic handloom interlocking rather than glued or machine seams.</li>
+        <li><strong>Verify Zari Thread Purity:</strong> Look for warm golden depth instead of stark silver-white synthetic sheen, and confirm Silk Mark tagging on pure pattu pieces.</li>
+        <li><strong>Plan Blouse Coordination Early:</strong> Match unstitched running or contrast blouse lengths with elbow-length tailoring, antique <em>aari</em> sleeves, or subtle temple coin trimmings.</li>
+        <li><strong>Compare Traditional &amp; Modern Options:</strong> Explore our curated <a href="/blogs/best-traditional-saree-shop-in-chennai" class="font-semibold underline text-[#800F17]">Chennai bridal pattu buying guide</a> and <a href="/blogs/traditional-sarees-for-women" class="font-semibold underline text-[#800F17]">traditional sarees for women</a> to shortlist weaves before finalizing your trousseau.</li>
+      </ol>
+
+      <h2>Caring for Heirloom Pattu Silks in Coastal Humidity</h2>
+      <p>
+        Chennai's sea breeze brings welcome warmth alongside coastal humidity, making thoughtful saree storage essential. Wrap every pure silk saree in breathable unbleached muslin or soft cotton cloth rather than plastic bags that trap moisture. Unfurl and refold precious weaves along alternate crease lines every four to six months to keep metallic zari supple, avoid spraying perfumes directly onto woven borders, and entrust heirloom garments exclusively to specialized silk dry cleaners.
+      </p>
+
+      <h2>Experience Thoranam: Your Trusted Traditional Saree Shop in Chennai</h2>
+      <p>
+        Whether walking down a sacred wedding mandapam or gifting an heirloom drape across continents, celebrate timeless Tamil and Indian handloom heritage without compromise. Explore our full collection online at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a>—your curated <strong>traditional saree shop in Chennai</strong> delivering pure craftsmanship worldwide.
+      </p>
+    `,
+  },
+  {
     slug: "saree-shop-in-chennai",
     title: "Saree Shop in Chennai: Pure Kanchipuram Silk, Handloom Cottons & Boutique Shopping Guide",
     seoTitle: "Saree Shop in Chennai | Pure Silk & Handloom - Thoranam",
