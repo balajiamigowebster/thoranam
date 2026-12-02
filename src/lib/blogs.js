@@ -522,10 +522,10 @@ export const BLOG_POSTS = [
 
       <h2>Occasion Guide: Choosing the Right Heritage Drape</h2>
       <p>
-        Selecting the ideal weave depends on the time of day, venue setting, and ceremony significance. For sacred morning wedding muhurthams and temple weddings, vibrant Kanchipuram pattu drapes in crimson, mustard, or royal peacock blue reflect sunlight richly and photograph with heirloom brilliance. For evening receptions, sangeets, and festive Diwali dinners, lighter Banarasi katan brocades or pastel silk-cotton weaves keep movement effortless without compromising regal poise. Meanwhile, daytime engagements, Margazhi classical concerts, and Grihapravesham pujas shine with breathable temple-border handloom cottons that hold crisp pleats throughout warm hours.
+        Selecting the ideal weave depends on the time of day, venue setting, and ceremony significance. For sacred morning wedding muhurthams and temple weddings, vibrant Kanchipuram pattu drapes in crimson, mustard, or royal peacock blue reflect sunlight richly and photograph with heirloom brilliance. For evening receptions, sangeets, and festive Diwali dinners, lighter Banarasi katan brocades or pastel silk-cotton weaves keep movement effortless without compromising regal poise. Meanwhile, daytime engagements, Margazhi classical concerts, and Grihapravesham pujas shine with breathable temple-border handloom cottons that hold crisp pleats throughout warm hours. If you are shopping locally or booking a virtual consultation, explore our guide to a curated <a href="/blogs/traditional-saree-shop-in-chennai" class="font-semibold underline text-[#800F17]">Chennai traditional silk boutique</a> or browse our <a href="/blogs/saree-shop-in-chennai" class="font-semibold underline text-[#800F17]">Chennai saree shopping guide</a>.
       </p>
 
-      <h2>Discover Authentic Traditional Sarees for Women at Thoranam</h2>
+      <h2>Discover Heritage Handloom Sarees at Thoranam</h2>
       <p>
         Honor every wedding, festival, and cherished milestone in genuine artisan handloom craftsmanship. Browse Thoranam Boutique's curated collection of <strong>traditional sarees for women</strong> online at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with insured express shipping across India and worldwide.
       </p>
