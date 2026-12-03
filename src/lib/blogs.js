@@ -1063,7 +1063,12 @@ export const BLOG_POSTS = [
         Proper storage ensures your cherished drapes remain luminous for decades. Always wrap pure silk and zari garments in breathable unbleached muslin or soft cotton bags rather than plastic covers that trap humidity. Refold heirloom silks every four to six months along alternate lines to prevent stress on delicate metallic threads, keep alcohol-based perfumes away from zari borders, and entrust pure silks strictly to experienced dry cleaners.
       </p>
 
-      <h2>Shop Curated Indian Ethnic Wear Online at Thoranam</h2>
+      <h2>Explore Curated Guides Across Every Occasion</h2>
+      <p>
+        Whether you are shortlisting shimmering <a href="/blogs/party-wear-sarees-online" class="font-semibold underline text-[#800F17]">party wear sarees online</a> for receptions, seeking everyday <a href="/blogs/affordable-sarees-online" class="font-semibold underline text-[#800F17]">affordable sarees online</a> for office wear, or preserving heritage <a href="/blogs/traditional-sarees-for-women" class="font-semibold underline text-[#800F17]">traditional sarees for women</a>, our curated journals help you select every drape with confidence.
+      </p>
+
+      <h2>Shop Curated Ethnic Luxury at Thoranam</h2>
       <p>
         Whether you are preparing a royal bridal trousseau, selecting a thoughtful heirloom gift, or refreshing your everyday workwear wardrobe, explore our <a href="/blogs/buy-silk-sarees-online" class="font-semibold underline text-[#800F17]">online silk saree buying guide</a> or browse the complete collection at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> to experience the finest <strong>Indian ethnic wear online</strong> delivered with care directly to your doorstep.
       </p>
