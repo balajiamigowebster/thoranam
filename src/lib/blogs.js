@@ -1,5 +1,186 @@
 export const BLOG_POSTS = [
   {
+    slug: "party-wear-sarees-online",
+    title: "Party Wear Sarees Online: Luxury Tissue Silks, Designer Drapes & Evening Styling Guide",
+    seoTitle: "Party Wear Sarees Online | Luxury Silk Drapes - Thoranam",
+    seoDescription:
+      "Shop designer party wear sarees online at Thoranam Boutique. Explore liquid tissue silks, Banarasi organzas & cocktail drapes with worldwide shipping.",
+    category: "PARTY WEAR & DESIGNER DRAPES",
+    readTime: "9 min read",
+    publishedAt: "2026-12-03",
+    author: {
+      name: "Thoranam Textile Studio",
+      role: "Evening Couture & Saree Stylists",
+    },
+    image: "/images/blogs/party-wear-sarees-online.jpg",
+    imageAlt: "Party Wear Sarees Online - Poised Indian woman on a candlelit terrace wearing a shimmering champagne gold and wine plum tissue silk party wear saree",
+    product: {
+      id: 38,
+      url: "https://thoranam.co/products",
+      title: "Champagne & Wine Tissue Silk Evening Party Saree Collection",
+      price: "₹ 2,499.00 - ₹ 22,500.00",
+      category: "Party Wear Sarees Online",
+      color: "Champagne Gold, Wine Plum, Midnight Black & Emerald Shimmer",
+      fabric: "Liquid Tissue Silk, Silk Organza, Satin Crepe & Banarasi Silk Cotton",
+      inStock: true,
+    },
+    excerpt:
+      "Elevate every evening celebration with designer party wear sarees online from Thoranam Boutique. Discover weightless liquid tissue silks, shimmering organzas, satin crepes, and contemporary cocktail styling tips delivered worldwide.",
+    tags: [
+      "Party Wear Sarees Online",
+      "Buy Party Wear Sarees Online",
+      "Designer Party Wear Sarees",
+      "Party Wear Silk Sarees",
+      "Cocktail Party Sarees Online",
+      "Reception Sarees for Women",
+      "Tissue Silk Party Sarees",
+      "Fancy Party Wear Sarees",
+      "Lightweight Party Sarees Online",
+      "Sangeet & Evening Sarees",
+      "Modern Sarees for Party",
+      "Thoranam Designer Sarees",
+    ],
+    faqs: [
+      {
+        question: "Which fabrics are best when shopping for party wear sarees online?",
+        answer:
+          "The most flattering fabrics for evening celebrations include liquid tissue silk for natural metallic sheen, featherlight silk organza for romantic volume, fluid satin crepe for sleek sculpted pleats, and contemporary Banarasi silk-cotton blends for breathable shimmer across long cocktail or reception nights.",
+      },
+      {
+        question: "How do I choose the right party wear saree for a wedding reception vs. a cocktail night?",
+        answer:
+          "For grand wedding receptions and sangeets, choose luminous metallic tissue silks, dual-tone champagne and wine plum drapes, or zari-bordered organzas styled with polki chokers. For intimate cocktail dinners or office galas, opt for sleek satin crepes or embroidered fancy sarees with statement drop earrings and minimalist clutches.",
+      },
+      {
+        question: "What blouse styles complement modern party wear sarees?",
+        answer:
+          "Sleeveless tailored silk blouses, sweetheart or halter necklines, sheer organza full sleeves, and raw silk blouses with subtle zardozi or sequin border accents create an editorial evening silhouette that balances shimmer without overpowering the drape.",
+      },
+      {
+        question: "How can I make sure a party saree bought online looks true to color and fabric quality?",
+        answer:
+          "Shop from curated ateliers like Thoranam Boutique (https://thoranam.co) that provide unedited natural and evening-light photography, transparent fiber and weight descriptions, close-up border embroidery previews, and verified customer care support.",
+      },
+      {
+        question: "Does Thoranam deliver party wear sarees online internationally?",
+        answer:
+          "Yes. Thoranam offers insured, tracked express shipping across India and internationally to the USA, UK, Canada, Australia, Singapore, Malaysia, UAE, and Europe so your occasion drape arrives safely on time.",
+      },
+    ],
+    content: `
+      <h2>Redefining Evening Glamour with Party Wear Sarees Online</h2>
+      <p>
+        From candlelit wedding receptions and lively sangeet evenings to milestone cocktail dinners and festive Diwali galas, nothing commands an entrance quite like a luminous saree. Today's modern woman wants effortless radiance—a drape that catches warm ambient lighting, glides gracefully across the dance floor, and feels featherlight until midnight. Shopping for <strong>party wear sarees online</strong> lets you discover editorial evening silhouettes crafted by master artisans without settling for generic mall racks.
+      </p>
+      <p>
+        At <strong>Thoranam Boutique</strong>, our evening curation brings together liquid metallic textures, sheer hand-embroidered organzas, and fluid satin crepes tailored for unforgettable occasions. Whether you prefer understated champagne shimmer or bold midnight jewel tones, exploring <strong>party wear sarees online</strong> opens a world of refined celebration wear.
+      </p>
+
+      <h2>Top 5 Trending Evening Saree Fabrics for Effortless Elegance</h2>
+      <p>
+        Choosing the right textile determines both how a saree photographs under evening bokeh lights and how comfortably you move throughout the night:
+      </p>
+
+      <h3>1. Liquid Tissue Silk &amp; Dual-Tone Shimmer Drapes</h3>
+      <p>
+        Tissue silk weaves fine metallic zari threads directly alongside pure silk filaments, producing an unmistakable liquid-gold luminosity. Dual-tone combinations such as champagne gold melting into deep wine plum deliver high-fashion drama that looks effortlessly regal at sangeets and formal receptions.
+      </p>
+
+      <h3>2. Featherlight Silk Organza &amp; Floral Scalloped Borders</h3>
+      <p>
+        Sheer, crisp, and poetically airy, silk organza sarees flatter daytime garden parties and twilight cocktail hours alike. Delicate resham embroidery or antique metallic borders frame the silhouette without adding heavy bulk around the waist.
+      </p>
+
+      <h3>3. Fluid Satin Crepe &amp; Designer Fancy Sarees</h3>
+      <p>
+        When you want sleek, sculpted pleats and zero fuss, satin crepe steals the spotlight. Pieces like our <a href="/blogs/royal-peacock-fancy-saree" class="font-semibold underline text-[#800F17]">Royal Peacock Fancy Saree</a> pair midnight backdrops with vibrant avian pallu motifs for instant red-carpet charisma.
+      </p>
+
+      <h3>4. Contemporary Banarasi Silk-Cotton Brocades</h3>
+      <p>
+        If your party leans toward festive family celebrations, a lightweight <a href="/blogs/heritage-gold-banaras-silk-cotton-saree" class="font-semibold underline text-[#800F17]">Banaras silk cotton saree</a> offers rich diamond jaal shimmer while remaining breathable from evening cocktails through late-night dinners.
+      </p>
+
+      <h3>5. Soft Metallic Katan &amp; Pastel Soft Silks</h3>
+      <p>
+        For bridesmaids and wedding guests seeking timeless luxury, soft pastel silks paired with understated antique zari bridges traditional Indian elegance and contemporary evening chic.
+      </p>
+
+      <h2>How to Style Party Wear Sarees for Maximum Impact</h2>
+      <p>
+        Even the finest evening drape transforms completely when styled with intentional modern details:
+      </p>
+      <ul>
+        <li><strong>Modern Blouse Tailoring:</strong> Skip overly heavy traditional sleeves in favor of sleek sleeveless raw-silk cuts, plunging sweetheart backs, boat necklines, or subtle metallic piping along the cuffs.</li>
+        <li><strong>Sculptural Jewellery Balance:</strong> Let shimmering tissue or sequin borders shine by choosing one focal statement piece—such as uncut polki drop earrings, sleek diamond ear cuffs, or a delicate layered choker instead of heavy bridal sets.</li>
+        <li><strong>Hair, Clutch &amp; Footwear:</strong> Soft Hollywood waves, a sleek low chignon, metallic block heels, and a structured embroidered box clutch polish your evening silhouette cleanly.</li>
+        <li><strong>Draping Style Experiments:</strong> Try an open, flowing shoulder pallu for liquid tissue sarees or crisp narrow-pinned pleats over a sculpted waist belt for modern cocktail receptions.</li>
+      </ul>
+
+      <h2>5 Essential Checks Before Buying Evening Sarees Digitally</h2>
+      <ol>
+        <li><strong>Confirm True Fabric Weight &amp; Fall:</strong> Review whether the fabric is fluid (crepe, georgette, soft silk) or structured (organza, tissue) so the fall matches your comfort preference.</li>
+        <li><strong>Inspect Embroidery &amp; Zari Finishing:</strong> Look at close-up photos to verify neat zari edges, clean tassels, and secure sequin or threadwork that will not snag jewelry.</li>
+        <li><strong>Evaluate Lighting Accuracy:</strong> Check real-environment editorial shots alongside close-ups so metallic tones like champagne, rose gold, and plum appear true to life.</li>
+        <li><strong>Verify Included Blouse Fabric:</strong> Confirm the unstitched blouse length (typically 80cm to 1 meter) and whether its shade complements or contrasts the saree body.</li>
+        <li><strong>Check Shipping Speed &amp; Care Guidance:</strong> Order from trusted ateliers offering tracked, insured doorstep delivery and clear dry-clean care instructions.</li>
+      </ol>
+
+      <h2>Curated Boutique Drapes vs. Fast-Fashion Party Sarees</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Quality Feature</th>
+            <th>Mass Fast-Fashion Marketplaces</th>
+            <th>Thoranam Boutique Evening Collection</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Fabric &amp; Shimmer</strong></td>
+            <td>Coarse synthetic net &amp; plastic glitter</td>
+            <td>Pure tissue silk, silk organza &amp; fine satin crepe</td>
+          </tr>
+          <tr>
+            <td><strong>Drape &amp; Pleats</strong></td>
+            <td>Puffs awkwardly or slips continuously</td>
+            <td>Fluid, sculpted fall with effortless pleat hold</td>
+          </tr>
+          <tr>
+            <td><strong>Design Exclusivity</strong></td>
+            <td>Mass-printed repetitive patterns</td>
+            <td>Small-batch artisan &amp; boutique-curated drops</td>
+          </tr>
+          <tr>
+            <td><strong>Craft Finishing</strong></td>
+            <td>Loose threads &amp; harsh glued embellishments</td>
+            <td>Hand-finished borders &amp; durable zari detailing</td>
+          </tr>
+          <tr>
+            <td><strong>Delivery &amp; Care</strong></td>
+            <td>Folded carelessly in thin polybags</td>
+            <td>Protective packaging with global express shipping</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Seasonal Color Palettes for Evening Celebrations</h2>
+      <p>
+        Choosing the right hue elevates how your drape interacts with evening photography and venue lighting. Champagne gold, rose bronze, and warm ivory shimmer gracefully at twilight garden cocktails and candlelit rooftop dinners. For grand sangeets and winter wedding receptions, rich wine plum, deep emerald green, sapphire midnight, and ruby jewel tones deliver dramatic contrast against antique gold zari and polki jewellery. Meanwhile, pastel lavender, blush pink, and soft pearl silver organzas shine effortlessly at daytime engagement brunches and festive daytime gatherings.
+      </p>
+
+      <h2>Caring for Delicate Tissue, Organza &amp; Designer Sarees</h2>
+      <p>
+        Evening textiles deserve gentle post-celebration care so their metallic sheen remains radiant for years. Always air out your saree in shade after wearing to release moisture before folding. Wrap tissue and organza weaves in soft unbleached muslin cloth away from rough hooks or sharp zippers that could snag delicate filaments, avoid spraying perfume directly onto zari borders, and entrust cleaning exclusively to experienced dry cleaners.
+      </p>
+
+      <h2>Explore Designer Party Wear Sarees Online at Thoranam</h2>
+      <p>
+        Make your next evening celebration truly unforgettable with handpicked silhouettes built for spotlight moments. Discover more styling inspiration in our <a href="/blogs/indian-ethnic-wear-online" class="font-semibold underline text-[#800F17]">Indian ethnic wear online guide</a> and <a href="/blogs/buy-silk-sarees-online" class="font-semibold underline text-[#800F17]">silk saree buying guide</a>, or browse our latest <strong>party wear sarees online</strong> directly at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with insured worldwide delivery.
+      </p>
+    `,
+  },
+  {
     slug: "traditional-saree-shop-in-chennai",
     title: "Traditional Saree Shop in Chennai: Pure Kanchipuram Pattu, Korvai Silks & Temple Heritage",
     seoTitle: "Traditional Saree Shop in Chennai | Pure Pattu - Thoranam",
