@@ -1,5 +1,178 @@
 export const BLOG_POSTS = [
   {
+    slug: "traditional-function-sarees",
+    title: "Traditional Function Sarees: Muhurtham Pattu, Grihapravesham & Festive Draping Guide",
+    seoTitle: "Traditional Function Sarees | Pattu & Festive - Thoranam",
+    seoDescription:
+      "Shop traditional function sarees online at Thoranam Boutique. Discover Kanchipuram pattu, Banarasi silk-cottons & festive drapes for every sacred occasion.",
+    category: "FESTIVE & CEREMONIAL SAREES",
+    readTime: "10 min read",
+    publishedAt: "2026-12-04",
+    author: {
+      name: "Thoranam Heritage Weavers Guild",
+      role: "Ceremonial & Temple Silk Curators",
+    },
+    image: "/images/blogs/traditional-function-sarees.jpg",
+    imageAlt: "Traditional Function Sarees - Smiling Indian woman in a vermilion crimson and gold Kanchipuram silk saree under marigold flower garlands and brass lamps",
+    product: {
+      id: 45,
+      url: "https://thoranam.co/products",
+      title: "Auspicious Traditional Function Pattu & Silk-Cotton Collection",
+      price: "₹ 2,999.00 - ₹ 35,000.00",
+      category: "Traditional Function Sarees",
+      color: "Vermilion Crimson, Turmeric Mustard, Peacock Green & Sacred Maroon",
+      fabric: "100% Pure Mulberry Silk, Banarasi Silk Cotton & Temple Handloom Cotton",
+      inStock: true,
+    },
+    excerpt:
+      "Dress with timeless grace for every sacred milestone with traditional function sarees from Thoranam Boutique. Explore auspicious Kanchipuram pattu, Grihapravesham silk-cottons, and naming-ceremony weaves crafted for lasting radiance.",
+    tags: [
+      "Traditional Function Sarees",
+      "Function Wear Sarees Online",
+      "Sarees for Traditional Functions",
+      "Grihapravesham Sarees",
+      "Seemantham Function Sarees",
+      "Pattu Sarees for Functions",
+      "South Indian Function Sarees",
+      "Temple Puja Sarees for Women",
+      "Engagement Function Sarees",
+      "Festive Silk Sarees Online",
+      "Handloom Ceremony Sarees",
+      "Thoranam Function Sarees",
+    ],
+    faqs: [
+      {
+        question: "Which colors are considered most auspicious for traditional function sarees?",
+        answer:
+          "Vermilion crimson, turmeric mustard yellow, kumkum red, emerald parrot green, royal peacock blue, and antique ivory-gold are revered across Indian ceremonies for symbolizing prosperity, fertility, joy, and sacred harmony.",
+      },
+      {
+        question: "What type of traditional function sarees work best for a Grihapravesham or morning homam?",
+        answer:
+          "Morning housewarmings and Vedic homams involve sitting comfortably near sacred fire rituals. Lightweight Kanchipuram soft silks, Banarasi silk-cotton blends, or Mangalagiri temple-border cottons offer crisp pleats and festive zari sparkle without heavy heat.",
+      },
+      {
+        question: "Which sarees are ideal for Seemantham (baby shower) and naming ceremonies?",
+        answer:
+          "Expectant mothers and hosts shine in breathable pure soft silks, pastel-bordered Kanchipuram drapes, or vibrant turmeric-and-green Korvai silks—combining generous comfort around the waist with auspicious celebratory colors.",
+      },
+      {
+        question: "How do traditional function sarees differ from heavy bridal muhurtham silks?",
+        answer:
+          "While bridal muhurtham pattu features dense full-body gold brocade and heavy three-ply zari borders designed for the wedding stage, traditional function sarees balance sacred temple motifs and glowing borders with lighter, more versatile drape weights suited to extended family hosting.",
+      },
+      {
+        question: "Can I order traditional function sarees online with worldwide shipping?",
+        answer:
+          "Yes. Thoranam Boutique (https://thoranam.co) ships certified handloom silks, silk-cottons, and temple cottons across India and globally to the USA, UK, Canada, Singapore, Malaysia, Australia, and the UAE with insured doorstep tracking.",
+      },
+    ],
+    content: `
+      <h2>Celebrating Sacred Milestones in Traditional Function Sarees</h2>
+      <p>
+        Every cherished Indian household celebration begins with auspicious rituals—hanging fresh mango leaves and marigold <em>thoranam</em> garlands across carved wooden doorways, lighting polished brass <em>kuthuvilakku</em> lamps at dawn, and welcoming loved ones in grace. Whether preparing for a Grihapravesham housewarming, a joyful Seemantham baby shower, an Upanayanam thread ceremony, or an intimate engagement, choosing the right <strong>traditional function sarees</strong> honors both spiritual reverence and timeless personal style.
+      </p>
+      <p>
+        At <strong>Thoranam Boutique</strong>, our ceremonial curation brings together handwoven South and North Indian textiles crafted specifically for meaningful family gatherings. Designed to look luminous beneath golden lamp light while remaining comfortable across hours of hospitality, our <strong>traditional function sarees</strong> celebrate artisan heritage without compromise.
+      </p>
+
+      <h2>The Occasion Guide: Matching the Right Saree to Every Function</h2>
+      <p>
+        Different family rituals call for distinct drape weights, weave textures, and auspicious color harmonies:
+      </p>
+
+      <h3>1. Wedding Muhurtham &amp; Engagement Ceremonies</h3>
+      <p>
+        Sacred vows demand sovereign presence. Exploring <a href="/blogs/kanchipuram-silk-sarees" class="font-semibold underline text-[#800F17]">pure Kanchipuram silk sarees</a> reveals rich Korvai temple borders in vermilion crimson, saffron mustard, and peacock blue woven with tested gold zari that radiates timeless regal splendour in photographs.
+      </p>
+
+      <h3>2. Grihapravesham &amp; Morning Vedic Homams</h3>
+      <p>
+        Early-morning housewarmings require graceful mobility while welcoming elders and overseeing sacred homam rituals. Lightweight Banarasi silk-cottons or soft Arani silks give you crisp pleat structure and festive zari borders without feeling cumbersome near warm lamps.
+      </p>
+
+      <h3>3. Seemantham (Baby Shower) &amp; Naming Ceremonies</h3>
+      <p>
+        During milestone motherhood celebrations, comfort and auspicious color take center stage. Parrot green, mango yellow, and coral soft silks or pure pastel mulberry weaves feel gentle against the skin while reflecting joyous maternal blessings.
+      </p>
+
+      <h3>4. Navratri Golu, Pongal &amp; Temple Anniversaries</h3>
+      <p>
+        For festive home visits and classical music evenings, lightweight <a href="/blogs/silk-sarees-online" class="font-semibold underline text-[#800F17]">silk sarees online</a> alongside breathable temple-border handloom cottons make hosting multiple days of celebrations effortless and refined.
+      </p>
+
+      <h2>Auspicious Color Meanings in Indian Ceremonies</h2>
+      <ul>
+        <li><strong>Vermilion &amp; Kumkum Crimson:</strong> Symbolizes sacred marital bliss, strength, and celebratory vitality during weddings and auspicious poojas.</li>
+        <li><strong>Turmeric Mustard &amp; Saffron Gold:</strong> Associated with sunlight, wisdom, prosperity, and new beginnings—favored for housewarmings and haldi mornings.</li>
+        <li><strong>Emerald &amp; Parrot Green:</strong> Represents nature's abundance, harmony, and renewal—cherished for Seemantham and festival gifting.</li>
+        <li><strong>Ivory Cream with Maroon Zari:</strong> A serene classical combination worn for early morning temple prayers, Onam festivities, and elders' milestone birthdays (<em>Sashtiapthapoorthi</em>).</li>
+      </ul>
+
+      <h2>Comparing Saree Fabrics for Family Functions</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Ceremony Type</th>
+            <th>Recommended Weave</th>
+            <th>Comfort &amp; Visual Balance</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Main Wedding / Engagement</strong></td>
+            <td>Kanchipuram Korvai Pattu</td>
+            <td>Structured royal pleats &amp; heirloom gold zari</td>
+          </tr>
+          <tr>
+            <td><strong>Grihapravesham / Homam</strong></td>
+            <td>Banarasi Silk Cotton / Soft Silk</td>
+            <td>Breathable sheen suited for morning warmth</td>
+          </tr>
+          <tr>
+            <td><strong>Seemantham / Baby Shower</strong></td>
+            <td>Soft Mulberry Silk / Pastel Pattu</td>
+            <td>Weightless waist drape with auspicious hues</td>
+          </tr>
+          <tr>
+            <td><strong>Temple Puja / Daily Rituals</strong></td>
+            <td>Mangalagiri &amp; Chettinad Cotton</td>
+            <td>Crisp, cool organic cotton with temple borders</td>
+          </tr>
+          <tr>
+            <td><strong>Evening Reception / Sangeet</strong></td>
+            <td>Tissue Silk &amp; Katan Brocade</td>
+            <td>Luminous metallic shimmer under evening lights</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>5 Essential Tips Before Selecting Sarees for Functions</h2>
+      <ol>
+        <li><strong>Prioritize Ceremony Duration:</strong> If hosting guests for six to eight hours straight, pick soft silk or silk-cotton blends over heavy all-over gold brocades.</li>
+        <li><strong>Look for Authentic Temple Motifs:</strong> Borders featuring <em>mayil</em> (peacock), <em>annapakshi</em> (mythical swan), <em>rudraksha</em>, and stepped temple spires elevate ceremonial significance.</li>
+        <li><strong>Pair with Thoughtful Blouse Tailoring:</strong> Contrast elbow-length blouses finished with subtle antique <em>aari</em> embroidery or temple coin edging frame heirloom necklaces gracefully.</li>
+        <li><strong>Coordinate Heritage Jewellery &amp; Florals:</strong> Complete your look with a matte gold <em>kasu malai</em> necklace, carved jhumkas, glass bangles, and fresh jasmine (<em>malli poo</em>) tucked neatly into a braided bun.</li>
+        <li><strong>Include Breathable Cotton Alternatives:</strong> For summer family gatherings or elderly relatives, consider our <a href="/blogs/best-handmade-cotton-sarees-for-women" class="font-semibold underline text-[#800F17]">handmade cotton sarees for women</a> for effortless all-day elegance.</li>
+      </ol>
+
+      <h2>Guest vs. Host Dressing Etiquette at Indian Ceremonies</h2>
+      <p>
+        Understanding whether you are hosting or attending helps you strike the ideal visual tone. As a host or immediate family member at a wedding, Upanayanam, or Seemantham, rich vermilion, turmeric gold, or royal peacock Kanchipuram pattu drapes paired with traditional temple necklaces establish warm ceremonial leadership. When attending as a cherished guest or family friend, lighter Banarasi silk-cottons, Arani soft silks, and pastel jewel tones look festive and respectful without overshadowing the bride or guest of honor. Pairing thoughtful blouse necklines and minimal pearl or kemp accents ensures effortless grace across both intimate home pujas and grand hall celebrations.
+      </p>
+
+      <h2>Post-Function Care for Pure Ceremonial Silks</h2>
+      <p>
+        After every joyous gathering, give your cherished drapes mindful attention so they remain radiant for future milestones. Hang the saree in a shaded, airy room for two hours before folding to release ambient moisture. Inspect borders for tiny flower-petal marks, wrap each pure silk weave individually in unbleached cotton or muslin cloth away from plastic bags, refold along alternate creases every few months, and entrust pure silks exclusively to professional dry cleaners.
+      </p>
+
+      <h2>Shop Auspicious Traditional Function Sarees at Thoranam</h2>
+      <p>
+        Honor every sacred family gathering in handwoven artistry crafted to become tomorrow's heirloom. Explore our <a href="/blogs/traditional-sarees-for-women" class="font-semibold underline text-[#800F17]">traditional saree styling guide</a> or browse Thoranam Boutique's curated <strong>traditional function sarees</strong> online at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with insured express shipping across India and worldwide.
+      </p>
+    `,
+  },
+  {
     slug: "silk-sarees-online",
     title: "Silk Sarees Online: Authentic Kanchipuram, Banarasi, Mysore & Tussar Weave Guide",
     seoTitle: "Silk Sarees Online | Pure Kanchipuram & Banarasi - Thoranam",
