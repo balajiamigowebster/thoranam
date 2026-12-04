@@ -1,5 +1,186 @@
 export const BLOG_POSTS = [
   {
+    slug: "silk-sarees-online",
+    title: "Silk Sarees Online: Authentic Kanchipuram, Banarasi, Mysore & Tussar Weave Guide",
+    seoTitle: "Silk Sarees Online | Pure Kanchipuram & Banarasi - Thoranam",
+    seoDescription:
+      "Discover pure silk sarees online at Thoranam Boutique. Shop Silk Mark certified Kanchipuram, Banarasi, Tussar & soft silk drapes with global delivery.",
+    category: "PURE SILK ENCYCLOPEDIA & SHOPPING",
+    readTime: "10 min read",
+    publishedAt: "2026-12-04",
+    author: {
+      name: "Thoranam Heritage Weavers Guild",
+      role: "Master Silk & Loom Curators",
+    },
+    image: "/images/blogs/silk-sarees-online.jpg",
+    imageAlt: "Silk Sarees Online - Radiant Indian woman wearing a royal emerald green and crimson gold Kanchipuram silk saree beside folded Banarasi, Tussar, and Mysore silk sarees",
+    product: {
+      id: 42,
+      url: "https://thoranam.co/products",
+      title: "Pure Handloom Indian Silk Sarees Collection",
+      price: "₹ 3,499.00 - ₹ 35,000.00",
+      category: "Silk Sarees Online",
+      color: "Royal Emerald Green, Crimson Gold, Champagne Tussar & Sapphire Blue",
+      fabric: "100% Silk Mark Certified Mulberry, Katan, Tussar & Soft Silk",
+      inStock: true,
+    },
+    excerpt:
+      "Explore India's finest silk sarees online with Thoranam Boutique. Compare pure Kanchipuram pattu, Banarasi katan brocades, Mysore crepe, and wild Tussar weaves alongside Silk Mark verification and expert bridal styling.",
+    tags: [
+      "Silk Sarees Online",
+      "Pure Silk Sarees Online",
+      "Kanchipuram Silk Sarees Online",
+      "Banarasi Silk Sarees Online",
+      "Mysore Silk Sarees Online",
+      "Tussar Silk Sarees Online",
+      "Bridal Silk Sarees",
+      "Silk Mark Certified Sarees",
+      "Soft Silk Sarees Online",
+      "Handloom Silk Sarees India",
+      "Designer Silk Sarees",
+      "Thoranam Silk Boutique",
+    ],
+    faqs: [
+      {
+        question: "What are the top regional varieties available when browsing silk sarees online?",
+        answer:
+          "India's premier silk weaves include heavy 3-ply Kanchipuram pattu with Korvai borders from Tamil Nadu, ornate Banarasi Katan and Kadwa brocades from Uttar Pradesh, fluid minimalist Mysore crepe silks from Karnataka, earthy golden Tussar silks from Bhagalpur and Champa, and airy Chanderi silk weaves from Madhya Pradesh.",
+      },
+      {
+        question: "How can I verify that silk sarees online are genuine pure mulberry silk?",
+        answer:
+          "Check for official Silk Mark India certification, confirm clear fiber disclosures (such as 100% pure mulberry silk or Katan silk rather than vague 'art silk' labels), inspect close-up photos of the reverse weave and zari border joints, and buy from direct-from-weaver ateliers like Thoranam Boutique.",
+      },
+      {
+        question: "Which silk saree weave suits Indian weddings vs. daytime pujas?",
+        answer:
+          "For wedding muhurthams, Kanchipuram Korvai pattu in emerald, crimson, or mustard delivers unmatched structure and bridal brilliance. For sangeets and receptions, Banarasi brocades or liquid tissue silks shine brightly, while lightweight Mysore crepe, Arani soft silk, and Tussar weaves keep daytime pujas comfortable.",
+      },
+      {
+        question: "What is the difference between pure zari and tested zari on silk sarees?",
+        answer:
+          "Pure zari uses silver wire electroplated with genuine gold spun over a pure silk core, prized for heirloom bridal keepsakes. Tested zari combines copper alloy electroplated with gold/silver over silk thread, offering authentic metallic luster at more accessible festive pricing without plastic glitter.",
+      },
+      {
+        question: "How should pure silk sarees be stored after wearing?",
+        answer:
+          "Air out the saree in shade for a couple of hours, wrap it individually inside unbleached cotton or soft muslin bags, refold along alternate creases every four to six months to protect zari threads, keep alcohol perfumes away from woven borders, and dry clean only.",
+      },
+    ],
+    content: `
+      <h2>The Heritage &amp; Craft Behind India's Finest Silk Sarees Online</h2>
+      <p>
+        Silk occupies a sacred place in Indian culture—woven into wedding vows, auspicious temple festivals, and cherished family heirlooms passed lovingly from mother to daughter. Whether admiring the crisp Korvai border of a Kanchipuram drape or the Mughal floral lattice of a Varanasi weave, exploring <strong>silk sarees online</strong> connects today's connoisseurs directly with India's living handloom heritage.
+      </p>
+      <p>
+        At <strong>Thoranam Boutique</strong>, every piece in our digital collection is thoughtfully curated from master weaver clusters, verified for authentic yarn purity, and photographed under natural daylight so patrons everywhere can browse <strong>silk sarees online</strong> with complete confidence.
+      </p>
+
+      <h2>6 Iconic Indian Silk Weaves Every Collector Should Know</h2>
+      <p>
+        Understanding the regional DNA behind each silk weave helps you choose the exact weight, drape, and metallic sheen suited to your celebration:
+      </p>
+
+      <h3>1. Kanchipuram Pattu (Tamil Nadu)</h3>
+      <p>
+        Celebrated as South India's sovereign bridal weave, <a href="/blogs/kanchipuram-silk-sarees" class="font-semibold underline text-[#800F17]">pure Kanchipuram silk sarees</a> use tightly twisted 3-ply mulberry silk yarn (<em>murukku pattu</em>). Hand-interlocked Korvai borders in rich emerald, crimson, and antique gold deliver structural pleat precision that endures for decades.
+      </p>
+
+      <h3>2. Banarasi Katan &amp; Kadwa Brocade (Varanasi)</h3>
+      <p>
+        Woven along the historic ghats of Varanasi, Banarasi Katan silk combines lustrous two-ply twisted mulberry warp with dense silver-gilt zari motifs—paisleys, <em>shikargah</em> patterns, and floral diamond jaal—making it quintessential for evening receptions and Diwali celebrations.
+      </p>
+
+      <h3>3. Mysore Crepe Silk (Karnataka)</h3>
+      <p>
+        Prized for liquid fluidity and minimalist sophistication, Mysore silk features fine hard-twisted mulberry threads paired with crisp gold kasavu borders. Its wrinkle-resistant, featherlight drape glides effortlessly across formal dinners and daytime events.
+      </p>
+
+      <h3>4. Wild Golden Tussar &amp; Ghicha Silk (Bihar &amp; Chhattisgarh)</h3>
+      <p>
+        Known as <em>kosa</em> silk, Tussar carries an unmistakable earthy honey-gold sheen and organic slubbed texture. Lighter and cooler against skin than dense bridal brocades, it excels at daytime pujas, literary gatherings, and artistic celebrations.
+      </p>
+
+      <h3>5. Arani &amp; Soft Silk Drapes</h3>
+      <p>
+        Crafted without heavy starch or dense metallic weft, soft silks combine pure silk radiance with airy, effortless comfort—ideal for bridesmaids, long festive ceremonies, and warm coastal climates.
+      </p>
+
+      <h3>6. Liquid Tissue Silk &amp; Organza Blends</h3>
+      <p>
+        When evening celebrations call for contemporary shimmer, woven tissue sarees featured in our <a href="/blogs/party-wear-sarees-online" class="font-semibold underline text-[#800F17]">party wear sarees online guide</a> blend delicate metallic zari with translucent silk for unmistakable cocktail elegance.
+      </p>
+
+      <h2>Comparing Major Indian Silk Sarees Side by Side</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Silk Variety</th>
+            <th>Signature Texture &amp; Drape</th>
+            <th>Best Occasions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Kanchipuram Pattu</strong></td>
+            <td>Structured, rich weight, crisp Korvai pleats</td>
+            <td>Bridal muhurtham &amp; grand family weddings</td>
+          </tr>
+          <tr>
+            <td><strong>Banarasi Katan</strong></td>
+            <td>Luminous floral brocade, regal zari fall</td>
+            <td>Sangeets, evening receptions &amp; Diwali</td>
+          </tr>
+          <tr>
+            <td><strong>Mysore Crepe</strong></td>
+            <td>Fluid, sleek, naturally wrinkle-resistant</td>
+            <td>Formal galas, concerts &amp; refined gifting</td>
+          </tr>
+          <tr>
+            <td><strong>Tussar / Kosa Silk</strong></td>
+            <td>Organic matte gold sheen, breathable weave</td>
+            <td>Daytime pujas, brunches &amp; workwear luxury</td>
+          </tr>
+          <tr>
+            <td><strong>Soft Silk / Silk-Cotton</strong></td>
+            <td>Featherlight movement &amp; comfortable drape</td>
+            <td>Festive gatherings &amp; all-day celebrations</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Understanding Zari Purity &amp; Silk Ply Grades</h2>
+      <p>
+        Not all pure silks drape or age identically. Knowing two technical weaving terms—yarn ply and zari composition—empowers you to evaluate quality effortlessly across digital boutiques. Heavy Kanchipuram bridal drapes rely on three-ply twisted mulberry silk warp (<em>murukku pattu</em>), yielding crisp pleats and heirloom durability spanning fifty years or more. Lighter two-ply weaves such as Arani and Mysore crepes drape fluidly around the body, making them ideal for warm weather and multi-hour receptions. Similarly, pure silver-gold electroplated zari delivers subtle heirloom warmth, whereas tested zari uses copper-core metallic plating for radiant festive sparkle at accessible everyday pricing.
+      </p>
+
+      <h2>How to Distinguish Pure Mulberry Silk from Artificial Imitations</h2>
+      <p>
+        Before finalizing any order of <strong>silk sarees online</strong>, verify these five authenticity markers:
+      </p>
+      <ol>
+        <li><strong>Silk Mark India Certification:</strong> Pure natural silk sarees carry an official numbered Silk Mark hologram guaranteeing 100% genuine cocoon silk rather than polyester or viscose.</li>
+        <li><strong>Transparent Term Usage:</strong> Watch out for ambiguous labels like "art silk", "semi-silk", or "bangalore silk blend" when seeking authentic mulberry silk.</li>
+        <li><strong>Handloom Seam Irregularities:</strong> Real pit-loom weaves show subtle weaver-hand rhythm and hand-tied Korvai border joints rather than flat machine uniformity.</li>
+        <li><strong>Zari Core Inspection:</strong> Genuine pure or tested zari reveals a warm golden luster wrapped around dyed silk thread—never harsh plastic foil.</li>
+        <li><strong>Curated Boutique Provenance:</strong> Ordering directly from heritage boutiques like Thoranam ensures fair weaver partnerships and verified loom quality.</li>
+      </ol>
+
+      <h2>Styling &amp; Preservation Tips for Pure Silk Collectors</h2>
+      <ul>
+        <li><strong>Jewellery Harmony:</strong> Pair emerald and crimson Kanchipuram silks with antique temple <em>kasu malai</em> necklaces, while minimalist Mysore crepes shine alongside classic South Sea pearls or diamond studs.</li>
+        <li><strong>Tailored Blouse Contrast:</strong> Contrast borders come alive when paired with elbow-length raw silk or delicate brocade blouses matched carefully to the pallu shade.</li>
+        <li><strong>Breathable Muslin Storage:</strong> Keep pure silks wrapped individually inside unbleached cotton or muslin bags away from plastic covers that trap coastal humidity.</li>
+        <li><strong>Periodic Refolding:</strong> Unfurl and change fold creases every four to six months so delicate gold zari lines never become brittle over time.</li>
+      </ul>
+
+      <h2>Explore Certified Silk Sarees Online at Thoranam</h2>
+      <p>
+        Whether building an heirloom bridal trousseau or selecting a timeless festive gift, experience Indian handloom mastery with complete peace of mind. Read our practical <a href="/blogs/buy-silk-sarees-online" class="font-semibold underline text-[#800F17]">silk saree buying checklist</a> and <a href="/blogs/traditional-sarees-for-women" class="font-semibold underline text-[#800F17]">traditional saree weave guide</a>, or explore our curated <strong>silk sarees online</strong> directly at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with insured worldwide delivery.
+      </p>
+    `,
+  },
+  {
     slug: "affordable-sarees-online",
     title: "Affordable Sarees Online: Handloom Cottons, Soft Silks & Budget-Friendly Luxury Guide",
     seoTitle: "Affordable Sarees Online | Handloom & Soft Silks - Thoranam",
