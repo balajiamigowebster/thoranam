@@ -1,5 +1,177 @@
 export const BLOG_POSTS = [
   {
+    slug: "festival-wear-sarees",
+    title: "Festival Wear Sarees: Diwali, Navratri, Pongal & Onam Handloom Style Guide",
+    seoTitle: "Festival Wear Sarees | Diwali, Pongal & Silk - Thoranam",
+    seoDescription:
+      "Shop vibrant festival wear sarees online at Thoranam Boutique. Explore Banarasi brocades, Kanchipuram silks & festive cottons with worldwide delivery.",
+    category: "FESTIVAL FASHION & CELEBRATION",
+    readTime: "10 min read",
+    publishedAt: "2026-12-04",
+    author: {
+      name: "Thoranam Textile Studio",
+      role: "Festive Couture & Handloom Curators",
+    },
+    image: "/images/blogs/festival-wear-sarees.jpg",
+    imageAlt: "Festival Wear Sarees - Radiant Indian woman in a royal magenta and gold Banarasi silk saree amid glowing Diwali clay diyas and brass lanterns",
+    product: {
+      id: 48,
+      url: "https://thoranam.co/products",
+      title: "Festive Banarasi, Kanchipuram & Handloom Saree Collection",
+      price: "₹ 2,199.00 - ₹ 32,000.00",
+      category: "Festival Wear Sarees",
+      color: "Royal Magenta, Marigold Saffron, Emerald Green & Ivory Kasavu",
+      fabric: "Pure Banarasi Katan, Kanchipuram Silk, Silk Cotton & Temple Handloom",
+      inStock: true,
+    },
+    excerpt:
+      "Celebrate India's grandest holidays in luminous style with festival wear sarees from Thoranam Boutique. Discover radiant Diwali Banarasi brocades, Navratri jewel shades, Pongal pattu drapes, and Onam classics delivered globally.",
+    tags: [
+      "Festival Wear Sarees",
+      "Festive Sarees Online",
+      "Diwali Sarees for Women",
+      "Navratri Special Sarees",
+      "Pongal Silk Sarees",
+      "Onam Kasavu Sarees",
+      "Festive Banarasi Silk Sarees",
+      "Festive Silk Cotton Sarees",
+      "Indian Festival Sarees Online",
+      "Celebration Sarees for Women",
+      "Puja Wear Sarees Online",
+      "Thoranam Festive Sarees",
+    ],
+    faqs: [
+      {
+        question: "Which fabrics are most popular for festival wear sarees across India?",
+        answer:
+          "Festive wardrobes shine brightest in pure Banarasi Katan brocades for Diwali lamp lighting, Banarasi silk-cotton blends for nine-night Navratri celebrations, vibrant Kanchipuram pattu for Pongal and Tamil New Year, and crisp ivory-gold handloom weaves for Onam and Vishu.",
+      },
+      {
+        question: "What colors are best for Diwali and Navratri festival sarees?",
+        answer:
+          "Jewel tones such as royal magenta pink, vermilion crimson, peacock blue, emerald green, and marigold saffron glow vividly beside warm clay diyas and brass lanterns. During Navratri, women often curate nine distinct shades from turmeric yellow and royal blue to crimson red and pearl white.",
+      },
+      {
+        question: "How do I choose comfortable festival sarees for all-day pujas and hosting?",
+        answer:
+          "Pick breathable fabrics like Banarasi silk-cotton, Arani soft silk, or high-count Mangalagiri cotton with metallic Nizam borders. These deliver ceremonial zari sparkle while keeping you cool around kitchen festivities, rangoli art, and evening guest visits.",
+      },
+      {
+        question: "How can I style festive sarees to look fresh across multiple celebrations?",
+        answer:
+          "Swap blouse textures and jewelry tones: pair a magenta Banarasi silk with antique temple gold for morning Lakshmi puja, then switch to an elbow-length velvet or raw silk blouse with uncut polki earrings for an evening Diwali card party.",
+      },
+      {
+        question: "Does Thoranam deliver festival wear sarees worldwide ahead of major holidays?",
+        answer:
+          "Yes. Thoranam Boutique (https://thoranam.co) offers tracked, insured express delivery across India and internationally to the USA, UK, Canada, Australia, Singapore, Malaysia, and the UAE so your festive drapes arrive well before celebrations begin.",
+      },
+    ],
+    content: `
+      <h2>Illuminating Every Celebration with Festival Wear Sarees</h2>
+      <p>
+        From the soft flicker of earthen clay diyas lining sandstone steps on Diwali night to joyful harvest mornings on Pongal and vibrant Navratri golu visits, Indian festivals awaken the senses in color, music, and sacred tradition. At the heart of every holiday memory stands the timeless silhouette of <strong>festival wear sarees</strong>—textiles woven not merely to be worn, but to celebrate heritage, gratitude, and radiant community spirit.
+      </p>
+      <p>
+        At <strong>Thoranam Boutique</strong>, we curate vibrant handlooms crafted for every seasonal celebration across India and the global diaspora. Whether looking for luminous Banarasi floral brocades or breezy silk-cottons suited to sunlit temple mornings, our handpicked <strong>festival wear sarees</strong> bring authentic artistry straight to your celebration wardrobe.
+      </p>
+
+      <h2>The Indian Festival Calendar: Best Weaves for Every Holiday</h2>
+      <p>
+        Each festival carries distinct rituals, lighting, and seasonal climates—making thoughtful fabric and color selection effortless:
+      </p>
+
+      <h3>1. Diwali &amp; Karthigai Deepam (Dusk Lamps &amp; Jewel Tones)</h3>
+      <p>
+        When homes glow with brass lanterns and flower rangolis, rich jewel tones come alive. Royal magenta pink, wine plum, sapphire blue, and antique gold Banarasi Katan brocades reflect warm lamplight magnificently—offering effortless splendour for Lakshmi Puja and evening family dinners.
+      </p>
+
+      <h3>2. Navratri &amp; Dussehra (Nine Nights of Color &amp; Golu Hospitality)</h3>
+      <p>
+        Hosting neighbors for golu displays or attending evening garba and classical recitals calls for breathable glamour. Featherlight Banarasi silk-cotton blends, soft silks, and expressive <a href="/blogs/party-wear-sarees-online" class="font-semibold underline text-[#800F17]">party wear sarees online</a> keep you radiant across nine vibrant themed nights.
+      </p>
+
+      <h3>3. Pongal, Makar Sankranti &amp; Tamil New Year (Harvest Sun &amp; Pattu)</h3>
+      <p>
+        Morning harvest ceremonies under bright winter sun honor crisp <a href="/blogs/kanchipuram-silk-sarees" class="font-semibold underline text-[#800F17]">pure Kanchipuram silk sarees</a> in turmeric mustard, emerald green, and sugarcane coral—complete with temple borders celebrating nature's abundance.
+      </p>
+
+      <h3>4. Onam, Vishu &amp; Morning Temple Pujas</h3>
+      <p>
+        Minimalist ivory-and-gold kasavu drapes and breathable <a href="/blogs/best-handmade-cotton-sarees-for-women" class="font-semibold underline text-[#800F17]">handmade cotton sarees for women</a> capture serene daytime purity alongside jasmine garlands and brass <em>urli</em> floral arrangements.
+      </p>
+
+      <h2>Choosing Between Festive Silks, Silk-Cottons &amp; Handloom Cottons</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Festive Setting</th>
+            <th>Ideal Fabric Weave</th>
+            <th>Why It Excels</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Diwali Evening &amp; Card Parties</strong></td>
+            <td>Banarasi Katan / Tissue Silk</td>
+            <td>Luminous gold floral zari gleams under warm diyas</td>
+          </tr>
+          <tr>
+            <td><strong>Navratri Golu &amp; Multi-Day Visits</strong></td>
+            <td>Banarasi Silk Cotton / Soft Silk</td>
+            <td>Featherlight drape with crisp all-day pleat hold</td>
+          </tr>
+          <tr>
+            <td><strong>Pongal &amp; Morning Pujas</strong></td>
+            <td>Kanchipuram Pattu / Temple Cotton</td>
+            <td>Auspicious traditional motifs &amp; sunny radiance</td>
+          </tr>
+          <tr>
+            <td><strong>Summer Festivals &amp; Vishu</strong></td>
+            <td>Mangalagiri &amp; Kasavu Handloom</td>
+            <td>Airy combed cotton keeps warm mornings comfortable</td>
+          </tr>
+          <tr>
+            <td><strong>Family Gatherings &amp; Gifting</strong></td>
+            <td>Arani Soft Silk &amp; Linen Zari</td>
+            <td>Versatile hues loved across all age groups</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>5 Styling Secrets to Shine Across Every Festive Evening</h2>
+      <ol>
+        <li><strong>Play with Contrasting Jewel Blouses:</strong> Pair vibrant magenta or marigold sarees with deep emerald, antique gold brocade, or velvet blouses for instant editorial depth.</li>
+        <li><strong>Match Jewelry to Zari Warmth:</strong> Classic antique gold jhumkas and <em>kasu malai</em> necklaces flatter warm golden borders, while uncut polki chokers elevate evening Banarasi drapes.</li>
+        <li><strong>Anchor Pleats for Active Hosting:</strong> Pin shoulder pleats neatly behind the collarbone so your hands stay completely free for lighting diyas, serving sweets, and greeting guests.</li>
+        <li><strong>Celebrate Fresh Floral Accents:</strong> Tucking fresh fragrant jasmine (<em>malli poo</em>) or small rosebuds into a soft low bun completes every traditional festive silhouette effortlessly.</li>
+        <li><strong>Coordinate Family &amp; Trousseau Looks:</strong> Browse our dedicated guide to <a href="/blogs/traditional-function-sarees" class="font-semibold underline text-[#800F17]">traditional function sarees</a> to harmonize family outfits seamlessly for milestone celebrations.</li>
+      </ol>
+
+      <h2>Smart Gifting Ideas for Festive Return Gifts &amp; Loved Ones</h2>
+      <p>
+        Festivals are equally about sharing abundance. Lightweight silk-cottons, pastel tissue weaves, and handwoven Mangalagiri cotton drapes make deeply appreciated gifts for mothers, sisters, newlywed brides, and valued elders. Ordering well ahead of peak holiday dates ensures calm blouse tailoring and stress-free arrival for loved ones living across cities or overseas.
+      </p>
+
+      <h2>Draping &amp; Comfort Hacks for Active Festival Mornings</h2>
+      <p>
+        Holiday mornings often combine greeting early visitors, preparing sweet offerings, lighting courtyard lamps, and welcoming family portraits. Steam-press your pleats evenly the evening before and secure inner petticoat tucks neatly along the waist so movement remains effortless. Opting for crisp elbow-length raw silk or cotton-lined brocade blouses prevents chafing during warm daytime hours, while pairing lightweight antique bangles and comfortable embellished kolhapuris keeps you energized from early morning <em>aarti</em> to midnight celebrations.
+      </p>
+
+      <h2>Post-Festival Care to Protect Zari &amp; Natural Silk</h2>
+      <ul>
+        <li><strong>Air Before Storing:</strong> Hang festive silks indoors in a cool, shaded room for two hours after celebrations to let warmth and ambient humidity evaporate.</li>
+        <li><strong>Guard Against Lamp Oil &amp; Kumkum:</strong> Handle diyas and floral trays with an easily pinned pallu, and address any delicate spots promptly through an experienced silk dry cleaner.</li>
+        <li><strong>Wrap in Breathable Muslin:</strong> Store pure silks separately in unbleached cotton or soft muslin cloth bags, refolding every few months so zari borders never crease permanently.</li>
+      </ul>
+
+      <h2>Discover Handcrafted Festival Wear Sarees at Thoranam</h2>
+      <p>
+        Make every festival unforgettable in pure Indian craftsmanship designed to glow across generations. Explore our complete <a href="/blogs/silk-sarees-online" class="font-semibold underline text-[#800F17]">silk sarees online encyclopedia</a> or shop Thoranam Boutique's latest <strong>festival wear sarees</strong> today at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with insured express delivery worldwide.
+      </p>
+    `,
+  },
+  {
     slug: "traditional-function-sarees",
     title: "Traditional Function Sarees: Muhurtham Pattu, Grihapravesham & Festive Draping Guide",
     seoTitle: "Traditional Function Sarees | Pattu & Festive - Thoranam",
