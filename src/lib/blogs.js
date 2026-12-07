@@ -1,5 +1,185 @@
 export const BLOG_POSTS = [
   {
+    slug: "handloom-silk-sarees",
+    title: "Handloom Silk Sarees: Pit-Loom Weaving, Silk Mark Purity & Artisan Heritage Guide",
+    seoTitle: "Handloom Silk Sarees | Pure Pit-Loom & Zari - Thoranam",
+    seoDescription:
+      "Discover pure handloom silk sarees at Thoranam Boutique. Shop pit-loom Kanchipuram, Banarasi & Arani weaves with Silk Mark guarantee and global shipping.",
+    category: "ARTISAN HANDLOOMS & WEAVER LORE",
+    readTime: "10 min read",
+    publishedAt: "2026-12-07",
+    author: {
+      name: "Thoranam Heritage Weavers Guild",
+      role: "Handloom Conservation & Silk Curators",
+    },
+    image: "/images/blogs/handloom-silk-sarees.webp",
+    imageAlt: "Handloom Silk Sarees - Close-up of an emerald green and crimson pure handloom silk saree showing hand-woven gold zari paisleys, meenakari accents, and hand-twisted tassels",
+    product: {
+      id: 55,
+      url: "https://thoranam.co/products",
+      title: "Pure Pit-Loom Handwoven Silk Saree Collection",
+      price: "₹ 4,499.00 - ₹ 35,000.00",
+      category: "Handloom Silk Sarees",
+      color: "Forest Emerald Green, Crimson Red, Meenakari Purple & Antique Gold",
+      fabric: "100% Handloom Pure Mulberry Silk (Silk Mark & Handloom Mark Standards)",
+      inStock: true,
+    },
+    excerpt:
+      "Discover why handloom silk sarees remain India's most treasured textile heirloom. Explore wooden pit-loom weaving, hand-twisted kuchu tassels, Silk Mark & Handloom Mark verification, and direct-from-weaver craftsmanship at Thoranam Boutique.",
+    tags: [
+      "Handloom Silk Sarees",
+      "Pure Handloom Silk Sarees",
+      "Handloom Pattu Sarees",
+      "Handloom Silk Sarees Online",
+      "Original Handloom Silk Sarees",
+      "Kanchipuram Handloom Silks",
+      "Banarasi Handloom Silk Sarees",
+      "Handloom Mark Silk Sarees",
+      "Silk Mark Certified Sarees",
+      "Traditional Handwoven Sarees",
+      "Indian Artisan Sarees",
+      "Thoranam Handloom Sarees",
+    ],
+    faqs: [
+      {
+        question: "What makes handloom silk sarees superior to powerloom silk sarees?",
+        answer:
+          "Handloom silk sarees are woven slowly on traditional wooden pit or throw-shuttle looms by skilled artisans who control yarn tension by hand. This produces richer fabric breathability, authentic interlocking Korvai borders, organic textural depth, and multi-decade heirloom strength that high-speed industrial powerlooms cannot replicate.",
+      },
+      {
+        question: "How can I identify genuine handloom silk sarees at home?",
+        answer:
+          "Check for official Silk Mark and Handloom Mark tags, examine the reverse weave for subtle handmade shuttle turns and clean meenakari thread floats, inspect the contrasting border seam for interlocking Korvai stitches, and feel the hand-twisted silk tassels along the pallu edge.",
+      },
+      {
+        question: "Which regions in India are famous for pure handloom silk weaving?",
+        answer:
+          "Renowned handloom silk hubs include Kanchipuram and Arani in Tamil Nadu (famous for 3-ply Korvai pattu), Varanasi in Uttar Pradesh (Kadwa Katan brocade), Yeola in Maharashtra (Paithani tapestry weaves), Gadwal and Pochampally in Telangana, and Dharmavaram in Andhra Pradesh.",
+      },
+      {
+        question: "How long does it take artisans to weave a single pure handloom silk saree?",
+        answer:
+          "Depending on zari complexity, motif density, and whether two weavers perform Korvai border interlocking simultaneously, weaving one authentic handloom silk saree typically takes between 7 days and 4 weeks of dedicated hand labor.",
+      },
+      {
+        question: "Does buying handloom silk sarees from Thoranam support weaver communities directly?",
+        answer:
+          "Yes. Thoranam Boutique (https://thoranam.co) sources directly from master weaver cooperatives across India, ensuring fair artisan remuneration, transparent provenance, and insured worldwide delivery across India, the USA, UK, Singapore, Canada, and Australia.",
+      },
+    ],
+    content: `
+      <h2>The Living Soul of Indian Craft: Handloom Silk Sarees</h2>
+      <p>
+        Every authentic Indian handwoven saree carries the rhythmic heartbeat of a wooden pit loom. Long before industrial factories churned out uniform synthetic textiles in minutes, master weaving families across India spent weeks tying thousands of fine mulberry warp threads by hand, passing bamboo shuttles back and forth to create luminous <strong>handloom silk sarees</strong> cherished as lifelong family treasures.
+      </p>
+      <p>
+        At <strong>Thoranam Boutique</strong>, preserving traditional loom artistry stands at the core of our mission. Each piece in our collection celebrates real human skill—from crisp hand-tied pallu tassels and intricate meenakari color accents to rich tested zari borders—empowering patrons worldwide to wear authentic <strong>handloom silk sarees</strong> with genuine pride.
+      </p>
+
+      <h2>Inside the Loom: Why Pit-Loom Silk Feels &amp; Drapes Differently</h2>
+      <p>
+        High-speed electric powerlooms pull yarn mechanically under harsh tension, flattening silk filaments and stripping away natural resilience. Traditional wooden handlooms operate gently, imparting unmistakable physical qualities:
+      </p>
+      <ul>
+        <li><strong>Natural Breathability &amp; Softness:</strong> Hand-controlled tension preserves tiny organic air spaces between warp and weft threads, keeping pure silk comfortable across warm ceremonies.</li>
+        <li><strong>Architectural Pleat Memory:</strong> Tightly spun 2-ply and 3-ply mulberry yarns hold razor-sharp waist and shoulder pleats gracefully from morning rituals until midnight.</li>
+        <li><strong>True Hand-Interlocked Borders:</strong> Authentic Korvai and Petni techniques join contrasting border hues seamlessly onto the body without coarse machine overlock stitches.</li>
+        <li><strong>Zero Electricity Footprint:</strong> Traditional pit-loom weaving relies entirely on artisan skill and pedal rhythm, standing among fashion's oldest sustainable traditions.</li>
+      </ul>
+
+      <h2>5 Iconic Handloom Silk Traditions Across India</h2>
+
+      <h3>1. Kanchipuram Korvai Pattu (Tamil Nadu)</h3>
+      <p>
+        Celebrated globally as South India's sovereign heirloom weave, <a href="/blogs/kanchipuram-silk-sarees" class="font-semibold underline text-[#800F17]">Kanchipuram silk sarees</a> unite heavy 3-ply mulberry silk with dual-shuttle Korvai borders featuring temple spires, peacocks, and tested gold zari.
+      </p>
+
+      <h3>2. Varanasi Kadwa &amp; Katan Brocades (Uttar Pradesh)</h3>
+      <p>
+        Using individual tiny spools (<em>tilli</em>) for each floral motif, Kadwa handloom weavers create seamless Mughal-inspired brocades on pure Katan silk—prized for festive evenings and bridal receptions without loose snagging threads on the reverse.
+      </p>
+
+      <h3>3. Arani &amp; Dharmavaram Lightweight Silks</h3>
+      <p>
+        Famed for supple drapeability and balanced border proportions, Arani and Dharmavaram handlooms deliver festive radiance suited to bridesmaids, classical concerts, and extended family ceremonies.
+      </p>
+
+      <h3>4. Paithani, Gadwal &amp; Pochampally Heritage Weaves</h3>
+      <p>
+        From Maharashtra's tapestry-woven oblique square borders to Telangana's geometric double-ikat silk patterns and Kuttu borders, regional pit-loom traditions showcase breathtaking textile diversity.
+      </p>
+
+      <h3>5. Handloom Silk-Cotton &amp; Organic Cotton Companions</h3>
+      <p>
+        For everyday office wear and sunny morning rituals, artisans apply the exact same shuttle discipline to <a href="/blogs/best-handmade-cotton-sarees-for-women" class="font-semibold underline text-[#800F17]">handmade cotton sarees for women</a> and breezy silk-cottons.
+      </p>
+
+      <h2>Understanding Handloom Dyeing &amp; Loom Preparation</h2>
+      <p>
+        Before a single shuttle moves, weaving families spend days degumming raw silk skeins, hand-dyeing warp and weft bundles in steaming copper vats, and patiently twisting thousands of silk filaments onto bamboo beams. Sun-drying dyed hanks in open courtyards locks rich jewel pigments—such as deep forest emerald, kumkum crimson, and peacock blue—deep inside the yarn core rather than coating only the surface. This unhurried preparation explains why genuine pit-loom drapes retain saturated luminosity across decades without looking faded or brittle.
+      </p>
+
+      <h2>Pit-Loom Handwoven Silk vs. Powerloom Replicas</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Inspection Point</th>
+            <th>Authentic Handloom Silk (Thoranam)</th>
+            <th>Machine Powerloom Replica</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Weave Texture</strong></td>
+            <td>Organic micro-slubs &amp; living tactile depth</td>
+            <td>Flat, repetitive, overly uniform surface</td>
+          </tr>
+          <tr>
+            <td><strong>Border Joint</strong></td>
+            <td>Hand-interlocked Korvai or Kuttu knot seam</td>
+            <td>Continuous machine strip or glued edge</td>
+          </tr>
+          <tr>
+            <td><strong>Pallu Tassels</strong></td>
+            <td>Hand-twisted &amp; knotted silk warp threads</td>
+            <td>Stitched synthetic fringe or plain hem</td>
+          </tr>
+          <tr>
+            <td><strong>Certification</strong></td>
+            <td>Silk Mark &amp; Handloom Mark provenance</td>
+            <td>Unverified blends sold as "pure silk"</td>
+          </tr>
+          <tr>
+            <td><strong>Artisan Impact</strong></td>
+            <td>Sustains multi-generation weaver cooperatives</td>
+            <td>Industrial mass production without artisans</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>5 Quick Ways to Verify Pure Handloom Silk Before You Buy</h2>
+      <ol>
+        <li><strong>Look for Handloom Mark &amp; Silk Mark Tags:</strong> Dual verification confirms both 100% pure natural silk content and genuine handloom weaving origin.</li>
+        <li><strong>Inspect the Reverse Side of Zari Motifs:</strong> Hand-shuttled weaves show clean, deliberate thread turns and neatly trimmed meenakari color pickups rather than messy industrial backing.</li>
+        <li><strong>Check Pallu Edge Tassels (Kuchus):</strong> Real handloom sarees finish naturally with leftover warp strands twisted by hand into graceful tassels.</li>
+        <li><strong>Feel Zari Warmth:</strong> Pure or tested metallic zari emits warm, antique luster wrapped around dyed silk thread—never harsh plastic foil.</li>
+        <li><strong>Consult Trusted Curated Guides:</strong> Cross-check weave traits inside our <a href="/blogs/silk-sarees-online" class="font-semibold underline text-[#800F17]">silk sarees online guide</a> and <a href="/blogs/designer-silk-sarees" class="font-semibold underline text-[#800F17]">designer silk sarees edit</a>.</li>
+      </ol>
+
+      <h2>Archival Care for Multi-Generational Handlooms</h2>
+      <ul>
+        <li><strong>Breathable Muslin Storage:</strong> Keep pure silks wrapped separately inside unbleached cotton or soft muslin bags away from plastic covers that trap dampness.</li>
+        <li><strong>Refold Every Four to Six Months:</strong> Rotating fold lines prevents dense zari borders from weakening along fixed creases over decades.</li>
+        <li><strong>Dry Clean Exclusively:</strong> Never machine wash or wring natural mulberry silk; entrust cherished drapes strictly to experienced silk dry cleaners.</li>
+      </ul>
+
+      <h2>Support Master Weavers &amp; Shop Handloom Silk Sarees at Thoranam</h2>
+      <p>
+        Every handloom purchase preserves an irreplaceable Indian art form for the next generation. Explore our <a href="/blogs/traditional-sarees-for-women" class="font-semibold underline text-[#800F17]">traditional sarees for women collection</a> or shop certified <strong>handloom silk sarees</strong> directly at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with insured worldwide delivery.
+      </p>
+    `,
+  },
+  {
     slug: "designer-silk-sarees",
     title: "Designer Silk Sarees: Couture Kalamkari, Tissue Zari & Bespoke Weave Guide",
     seoTitle: "Designer Silk Sarees | Couture & Handcrafted - Thoranam",
