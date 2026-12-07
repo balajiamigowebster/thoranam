@@ -1,5 +1,178 @@
 export const BLOG_POSTS = [
   {
+    slug: "designer-silk-sarees",
+    title: "Designer Silk Sarees: Couture Kalamkari, Tissue Zari & Bespoke Weave Guide",
+    seoTitle: "Designer Silk Sarees | Couture & Handcrafted - Thoranam",
+    seoDescription:
+      "Explore designer silk sarees online at Thoranam Boutique. Shop bespoke Kalamkari silks, tissue organzas & handcrafted zari drapes with global delivery.",
+    category: "COUTURE SILKS & DESIGNER EDITS",
+    readTime: "10 min read",
+    publishedAt: "2026-12-07",
+    author: {
+      name: "Thoranam Textile Studio",
+      role: "Couture Saree & Bespoke Weave Curators",
+    },
+    image: "/images/blogs/designer-silk-sarees.jpg",
+    imageAlt: "Designer Silk Sarees - Bespoke sapphire blue and crimson silk saree featuring intricate Kalamkari royal procession artwork and peacock gold zari border",
+    product: {
+      id: 52,
+      url: "https://thoranam.co/products",
+      title: "Bespoke Kalamkari & Couture Designer Silk Saree Collection",
+      price: "₹ 5,999.00 - ₹ 38,500.00",
+      category: "Designer Silk Sarees",
+      color: "Royal Sapphire Blue, Antique Maroon, Champagne Tissue & Jewel Hues",
+      fabric: "100% Pure Mulberry Silk, Kalamkari Hand-Painted Silk & Tissue Organza",
+      inStock: true,
+    },
+    excerpt:
+      "Step beyond ordinary mass prints with curated designer silk sarees from Thoranam Boutique. Discover artisanal Kalamkari silk fusions, scalloped zardozi borders, liquid tissue drapes, and bespoke bridal reception silhouettes.",
+    tags: [
+      "Designer Silk Sarees",
+      "Designer Silk Sarees Online",
+      "Boutique Designer Sarees",
+      "Kalamkari Designer Silk Sarees",
+      "Couture Silk Sarees for Wedding",
+      "Reception Designer Sarees",
+      "Handcrafted Designer Sarees",
+      "Luxury Silk Sarees Online",
+      "Party Wear Designer Silk Sarees",
+      "Tissue Designer Sarees",
+      "Modern Silk Sarees for Women",
+      "Thoranam Designer Collection",
+    ],
+    faqs: [
+      {
+        question: "What makes designer silk sarees different from standard traditional silk sarees?",
+        answer:
+          "While standard traditional silks stick to classic repetitive checks and conventional temple borders, designer silk sarees merge heritage handloom silk bases with bespoke artistic interventions—such as hand-painted Kalamkari storytelling panels, scalloped resham-zardozi borders, unexpected dual-tone colorways, and contemporary pallu compositions.",
+      },
+      {
+        question: "Which designer silk saree styles are best for wedding receptions and sangeets?",
+        answer:
+          "For receptions and sangeets, liquid tissue silks in champagne or rose gold, sapphire Kalamkari Kanchipuram fusions, and midnight Banarasi organzas embroidered with antique gold zari create high-fashion statement glamour under evening lighting.",
+      },
+      {
+        question: "Are designer silk sarees crafted on pure silk handlooms?",
+        answer:
+          "Authentic boutique designer sarees use genuine mulberry silk, Katan silk, or silk-organza bases rather than stiff polyester. At Thoranam Boutique (https://thoranam.co), every couture piece prioritizes pure natural silk fibers paired with fine artisan detailing.",
+      },
+      {
+        question: "How should I style jewelry and blouses with a heavily detailed designer silk saree?",
+        answer:
+          "Let the saree's bespoke pallu or border artistry remain the visual focal point. Pair intricate Kalamkari or embroidered sarees with a solid raw silk blouse featuring clean tailoring and one balanced jewelry accent—such as uncut polki drop earrings or a single sculptural gold cuff.",
+      },
+      {
+        question: "Does Thoranam ship bespoke designer silk sarees internationally?",
+        answer:
+          "Yes. Thoranam Boutique offers protective archival-ready packaging and insured global express delivery across India, the USA, UK, Canada, Australia, Singapore, Malaysia, and the UAE.",
+      },
+    ],
+    content: `
+      <h2>Where Heritage Looms Meet Couture Artistry</h2>
+      <p>
+        Modern women increasingly seek drapes that tell an unmistakable personal story—textiles rooted in centuries-old Indian handloom craft yet elevated with contemporary visual imagination. That exact intersection defines the world of <strong>designer silk sarees</strong>. Rather than repeating mass-produced patterns seen at every banquet hall, bespoke boutique weaves combine pure mulberry silk foundations with exquisite narrative art, sculpted borders, and daring color pairings.
+      </p>
+      <p>
+        At <strong>Thoranam Boutique</strong>, our couture curation celebrates artisans who push handloom boundaries respectfully. From sapphire silk panels painted with royal Kalamkari elephant processions to luminous metallic tissue organzas, our curated <strong>designer silk sarees</strong> empower you to step into every milestone event wearing museum-worthy elegance.
+      </p>
+
+      <h2>5 Signature Craft Techniques Defining Couture Silk Drapes</h2>
+      <p>
+        Understanding the specialized surface techniques behind bespoke silk drapes helps you appreciate their craftsmanship and choose a statement piece tailored to your occasion:
+      </p>
+
+      <h3>1. Hand-Painted Kalamkari &amp; Kanchipuram Zari Fusions</h3>
+      <p>
+        Merging Srikalahasti pen-drawn natural-dye storytelling with classic Kanchipuram peacock zari borders produces breathtaking wearable canvases. Royal processions, mythological flora, and temple vignettes transform the pallu and pleats into true heirloom art.
+      </p>
+
+      <h3>2. Scalloped Resham, Cutwork &amp; Zardozi Borders</h3>
+      <p>
+        Delicate hand-embroidered scallops along translucent tissue or soft silk borders add romantic architectural fluidity—ideal for outdoor garden engagements and twilight receptions.
+      </p>
+
+      <h3>3. Liquid Metallic Tissue &amp; Pastel Organza</h3>
+      <p>
+        Combining woven silver-gold zari filaments with pure silk warp yields a soft, reflective sheen that photographs effortlessly across candlelit dinners and modern <a href="/blogs/party-wear-sarees-online" class="font-semibold underline text-[#800F17]">party wear sarees online</a> celebrations.
+      </p>
+
+      <h3>4. Unconventional Dual-Tone &amp; Jewel Color Blocking</h3>
+      <p>
+        Instead of predictable primary reds and greens, contemporary designers pair sapphire blue with antique maroon, mocha brown with heritage gold, or muted sage with rose copper to flatter modern bridal trousseaus.
+      </p>
+
+      <h3>5. Contemporary Minimalist Checks &amp; Woven Buttas</h3>
+      <p>
+        Clean woven geometric micro-checks paired with oversized heirloom peacock medallions deliver crisp <a href="/blogs/kanchipuram-silk-sarees" class="font-semibold underline text-[#800F17]">Kanchipuram silk saree</a> structure with modern editorial restraint.
+      </p>
+
+      <h2>Comparing Classic Heritage Silks vs. Boutique Designer Silks</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Design Aspect</th>
+            <th>Conventional Traditional Silk</th>
+            <th>Boutique Designer Silk (Thoranam)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Motif Style</strong></td>
+            <td>Standard symmetrical checks &amp; classic stripes</td>
+            <td>Kalamkari storytelling, custom floral jaal &amp; cutwork</td>
+          </tr>
+          <tr>
+            <td><strong>Color Direction</strong></td>
+            <td>Traditional auspicious crimson, yellow &amp; green</td>
+            <td>Sapphire, wine plum, mocha, sage &amp; dual-tone jewels</td>
+          </tr>
+          <tr>
+            <td><strong>Production Volume</strong></td>
+            <td>Woven in larger seasonal runs</td>
+            <td>Small-batch limited editions &amp; one-of-one palettes</td>
+          </tr>
+          <tr>
+            <td><strong>Blouse Styling</strong></td>
+            <td>Matching running fabric</td>
+            <td>Tailored contrast raw silk, brocade or aari silhouettes</td>
+          </tr>
+          <tr>
+            <td><strong>Ideal Occasions</strong></td>
+            <td>Morning wedding muhurthams &amp; temple rituals</td>
+            <td>Receptions, sangeets, cocktails &amp; milestone galas</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>How to Choose Authentic Couture Silk Without Overpaying</h2>
+      <ol>
+        <li><strong>Inspect Base Fabric Purity First:</strong> True luxury begins with pure mulberry, Katan, or tissue silk—avoid heavy embroidery layered over cheap synthetic satin that traps heat.</li>
+        <li><strong>Check Handwork Finishing Along Reverse Seams:</strong> Neat backing stitches, clean zardozi knots, and balanced border weight ensure the saree hangs evenly without pulling down pleats.</li>
+        <li><strong>Verify Authentic Natural Dyes &amp; Artistry:</strong> Genuine Kalamkari silk shows subtle organic brush lines and rich earthy vegetable tones rather than flat digital sublimation prints.</li>
+        <li><strong>Match Blouse Cuts to Pallu Complexity:</strong> When wearing an ornate pallu or Kalamkari border, keep the blouse neckline sleek and refined so the ensemble feels cohesive rather than cluttered.</li>
+        <li><strong>Explore Verified Silk Guides:</strong> Cross-check yarn purity tips in our <a href="/blogs/silk-sarees-online" class="font-semibold underline text-[#800F17]">silk sarees online encyclopedia</a> before finalizing bespoke reception purchases.</li>
+      </ol>
+
+      <h2>Custom Blouse Silhouettes That Elevate Couture Drapes</h2>
+      <p>
+        Even the rarest handloom silk shines brighter when paired with a thoughtfully tailored blouse. When draping heavily illustrated Kalamkari borders or intricate zardozi pallus, consider sleek raw silk blouses in contrasting maroon, antique gold, or deep emerald with structured boat necklines, refined keyhole backs, or elbow-length sleeves trimmed with delicate piping. For translucent pastel organzas and liquid tissue silks, sleeveless sweetheart cuts or sheer embroidered sleeves balance airy elegance without visual clutter—letting your handcrafted drape command effortless admiration from every camera angle.
+      </p>
+
+      <h2>Editorial Styling &amp; Archival Care for Couture Silks</h2>
+      <ul>
+        <li><strong>Balanced Statement Jewellery:</strong> Pair blue-and-maroon Kalamkari designer silks with antique gold jhumkas and a sleek temple cuff, or match pastel embroidered tissues with delicate South Sea pearl drops.</li>
+        <li><strong>Open vs. Pleated Pallu Draping:</strong> Pin narrow pleats to showcase intricate border medallions cleanly, or drape an open floating pallu when wearing hand-painted storytelling panels.</li>
+        <li><strong>Acid-Free Muslin Storage:</strong> Wrap embroidered or painted <strong>designer silk sarees</strong> individually in unbleached soft cotton or tissue-lined muslin bags so metallic zardozi never snags neighboring weaves.</li>
+        <li><strong>Specialized Dry Cleaning Only:</strong> Avoid home soaking or direct steam ironing over painted Kalamkari panels and metallic zari; entrust care strictly to trusted silk dry cleaners.</li>
+      </ul>
+
+      <h2>Shop Limited-Edition Designer Silk Sarees at Thoranam</h2>
+      <p>
+        Invest in bespoke Indian craftsmanship designed for unforgettable entrances and lifelong admiration. Browse our <a href="/blogs/festival-wear-sarees" class="font-semibold underline text-[#800F17]">festival wear sarees guide</a> and <a href="/blogs/traditional-function-sarees" class="font-semibold underline text-[#800F17]">traditional function sarees collection</a>, or explore our handpicked <strong>designer silk sarees</strong> directly at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with insured worldwide express delivery.
+      </p>
+    `,
+  },
+  {
     slug: "festival-wear-sarees",
     title: "Festival Wear Sarees: Diwali, Navratri, Pongal & Onam Handloom Style Guide",
     seoTitle: "Festival Wear Sarees | Diwali, Pongal & Silk - Thoranam",
