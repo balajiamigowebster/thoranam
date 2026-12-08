@@ -1,5 +1,180 @@
 export const BLOG_POSTS = [
   {
+    slug: "bridal-kanchipuram-silk-sarees",
+    title: "Bridal Kanchipuram Silk Sarees: Muhurtham Korvai Pattu, Zari & Trousseau Guide",
+    seoTitle: "Bridal Kanchipuram Silk Sarees | Muhurtham Pattu - Thoranam",
+    seoDescription:
+      "Shop bridal Kanchipuram silk sarees online at Thoranam Boutique. Explore pure mulberry Korvai pattu, pure zari & muhurtham drapes with global shipping.",
+    category: "BRIDAL MUHURTHAM & TROUSSEAU",
+    readTime: "10 min read",
+    publishedAt: "2026-12-08",
+    author: {
+      name: "Thoranam Bridal Studio",
+      role: "Master Kanchipuram & Bridal Trousseau Curators",
+    },
+    image: "/images/blogs/bridal-kanchipuram-silk-sarees.jpg",
+    imageAlt: "Bridal Kanchipuram Silk Sarees - Radiant South Indian bride in a crimson red and antique gold zari Korvai Kanchipuram silk saree inside a temple mandapam",
+    product: {
+      id: 60,
+      url: "https://thoranam.co/products",
+      title: "Royal Muhurtham Korvai Kanchipuram Bridal Silk Collection",
+      price: "₹ 14,500.00 - ₹ 48,000.00",
+      category: "Bridal Kanchipuram Silk Sarees",
+      color: "Auspicious Bridal Crimson, Kumkum Red, Mustard Gold & Emerald Korvai",
+      fabric: "100% Pure 3-Ply Mulberry Silk (Murukku Pattu) with Certified Pure/Tested Zari",
+      inStock: true,
+    },
+    excerpt:
+      "Walk down the mandapam wrapped in royal heritage with bridal Kanchipuram silk sarees from Thoranam Boutique. Explore sacred Korvai borders, pure gold zari brocades, temple jewellery pairing, and Silk Mark certified wedding heirlooms.",
+    tags: [
+      "Bridal Kanchipuram Silk Sarees",
+      "Kanchipuram Bridal Pattu Sarees",
+      "Muhurtham Silk Sarees",
+      "Wedding Kanchipuram Sarees",
+      "Pure Zari Bridal Pattu",
+      "Korvai Bridal Silk Sarees",
+      "South Indian Bridal Sarees",
+      "Red Kanchipuram Bridal Saree",
+      "Kanchipuram Wedding Trousseau",
+      "Bridal Madisar Sarees",
+      "Silk Mark Bridal Sarees",
+      "Thoranam Bridal Sarees",
+    ],
+    faqs: [
+      {
+        question: "What makes bridal Kanchipuram silk sarees ideal for South Indian muhurthams?",
+        answer:
+          "Bridal Kanchipuram silk sarees are woven from heavy 3-ply twisted mulberry silk (Murukku Pattu) paired with real silver-gold electroplated zari. Their firm structural body holds crisp pleats cleanly throughout hours of Vedic rituals, while sacred temple borders radiate unmatched brilliance under mandapam lamps.",
+      },
+      {
+        question: "Which colors are most auspicious for a bride's main Kanchipuram muhurtham saree?",
+        answer:
+          "Classic crimson red, kumkum maroon, turmeric mustard gold, deep emerald green, and bright coral pink remain the most cherished bridal muhurtham colors—symbolizing marital bliss, prosperity, and sacred joy across South Indian weddings.",
+      },
+      {
+        question: "How many Kanchipuram silk sarees should a South Indian bridal trousseau include?",
+        answer:
+          "A balanced bridal trousseau usually includes three to five curated pieces: one grand pure zari Korvai pattu for the main muhurtham, one contrasting Madisar or Koorai pattu for sacred ceremonies, one reception brocade or tissue silk, and one lighter soft silk for post-wedding family visits.",
+      },
+      {
+        question: "How can brides check pure gold zari and Silk Mark authenticity before purchasing?",
+        answer:
+          "Always confirm the numbered Silk Mark India certification tag, check the inner border join for hand-interlocked Korvai stitches rather than machine seams, inspect the zari core for warm red silk filaments beneath metallic luster, and purchase from trusted heritage ateliers like Thoranam.",
+      },
+      {
+        question: "Does Thoranam deliver bridal Kanchipuram silk sarees globally for NRI weddings?",
+        answer:
+          "Yes. Thoranam Boutique (https://thoranam.co) offers live natural-light video consultations for brides worldwide along with insured express shipping across India, the USA, UK, Canada, Singapore, Malaysia, Australia, and the UAE.",
+      },
+    ],
+    content: `
+      <h2>The Sacred Majesty of Muhurtham Wedding Pattu</h2>
+      <p>
+        For a South Indian bride, choosing her wedding saree is far more than a fashion appointment—it is an emotional family milestone steeped in memory, blessing, and reverence. As sacred Vedic chants echo beneath carved temple pillars and fragrant marigold garlands frame the mandapam, nothing embodies bridal grace quite like authentic <strong>bridal Kanchipuram silk sarees</strong>. Handcrafted in the historic weaving town of Kanchipuram, each drape intertwines three-ply mulberry silk and gleaming zari into a living heirloom worthy of your vows.
+      </p>
+      <p>
+        At <strong>Thoranam Boutique</strong>, we partner directly with master pit-loom guilds to curate extraordinary wedding drapes free from middlemen markups or artificial blends. Whether envisioning auspicious kumkum crimson, golden turmeric, or jewel-toned Korvai contrasts, our collection of <strong>bridal Kanchipuram silk sarees</strong> honors every sacred ritual on your wedding calendar.
+      </p>
+
+      <h2>4 Iconic Kanchipuram Weaves for Every Wedding Ceremony</h2>
+      <p>
+        From early-morning <em>vratham</em> pujas to the evening reception stage, each wedding ritual calls for a distinct expression of <a href="/blogs/kanchipuram-silk-sarees" class="font-semibold underline text-[#800F17]">pure Kanchipuram silk artistry</a>:
+      </p>
+
+      <h3>1. Muhurtham Korvai Pattu (Main Wedding Ceremony)</h3>
+      <p>
+        Woven simultaneously by two master weavers working separate shuttles, Korvai borders lock luminous gold zari and contrasting colors seamlessly onto a rich crimson or maroon body. Heavy temple <em>gopuram</em> borders, <em>mayil</em> (peacock) medallions, and dense floral brocades frame bridal portraits with sovereign splendor.
+      </p>
+
+      <h3>2. Koorai &amp; Nine-Yard Bridal Madisar Pattu</h3>
+      <p>
+        Created specifically for traditional nine-yard bridal draping during auspicious Vedic vows, authentic Madisar weaves balance substantial silk tensile strength with supple foldability so every ritual tuck stays secure and comfortable.
+      </p>
+
+      <h3>3. Grand Full-Brocade &amp; Tissue Bridal Silks</h3>
+      <p>
+        When brides desire luminous metallic shimmer across evening receptions or engagement stages, woven gold-and-silver brocade pallus and liquid tissue silks capture candlelight dramatically without requiring heavy sequins.
+      </p>
+
+      <h3>4. Pastel &amp; Soft Silk Engagement Drapes</h3>
+      <p>
+        For pre-wedding ceremonies, <em>nalangu</em> mornings, and intimate engagements, lighter soft silks in rose blush, champagne gold, and seafoam teal deliver graceful movement alongside refined zari borders.
+      </p>
+
+      <h2>Planning Your Complete Bridal Trousseau Matrix</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Wedding Ritual</th>
+            <th>Ideal Kanchipuram Style</th>
+            <th>Recommended Color Palette</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Engagement / Nichayathartham</strong></td>
+            <td>Light Zari Checks / Pastel Soft Pattu</td>
+            <td>Blush Rose, Peacock Blue &amp; Champagne</td>
+          </tr>
+          <tr>
+            <td><strong>Vratham &amp; Morning Haldi</strong></td>
+            <td>Temple Border Kanchipuram Silk</td>
+            <td>Turmeric Mustard, Mango Yellow &amp; Green</td>
+          </tr>
+          <tr>
+            <td><strong>Main Muhurtham Vows</strong></td>
+            <td>Heavy 3-Ply Korvai Pure Zari Pattu</td>
+            <td>Vermilion Crimson, Kumkum &amp; Antique Gold</td>
+          </tr>
+          <tr>
+            <td><strong>Wedding Reception</strong></td>
+            <td>Full Brocade or Liquid Tissue Kanchipuram</td>
+            <td>Wine Plum, Emerald, Mocha &amp; Metallic Gold</td>
+          </tr>
+          <tr>
+            <td><strong>Post-Wedding Visits</strong></td>
+            <td>Classic Butta Handloom Silk</td>
+            <td>Coral Peach, Royal Purple &amp; Ivory</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Bridal Styling Guide: Temple Jewellery, Blouses &amp; Floral Hair</h2>
+      <p>
+        Completing the classic South Indian bridal look depends on harmonizing heritage ornaments, tailored blouse needlework, and fresh fragrant florals:
+      </p>
+      <ul>
+        <li><strong>Layered Temple Gold Ornaments:</strong> Anchor high-neck or sweetheart blouses with a traditional <em>kasu malai</em> coin necklace, <em>manga malai</em> mango haram, carved gold <em>oddiyanam</em> waist belt, <em>vanki</em> armlets, and pearl-drop <em>netti chutti</em> headpiece.</li>
+        <li><strong>Bespoke Aari &amp; Zardozi Blouses:</strong> Elevate matching or contrasting elbow-length silk blouses with delicate hand-worked <em>aari</em> embroidery, temple border cuffs, and antique gold bead tassels along the back neckline.</li>
+        <li><strong>Jasmine (Malli Poo) &amp; Marigold Braids:</strong> A long traditional braid wrapped cleanly in fragrant white jasmine buds and vibrant <em>rakodi</em> hair ornaments frames rich crimson-gold pallus effortlessly.</li>
+      </ul>
+
+      <h2>5 Verification Checks Before Buying Bridal Silk Online</h2>
+      <ol>
+        <li><strong>Confirm Silk Mark Certification:</strong> Genuine mulberry silk drapes carry a numbered Silk Mark India hologram guaranteeing 100% pure natural cocoon silk.</li>
+        <li><strong>Inspect Handloom Korvai Seams:</strong> Examine reverse border joins for interlocking thread knots rather than straight industrial sewing stitches—a key mark of authentic <a href="/blogs/handloom-silk-sarees" class="font-semibold underline text-[#800F17]">handloom silk sarees</a>.</li>
+        <li><strong>Evaluate Pure vs. Tested Zari:</strong> Pure zari uses silver wire dipped in genuine gold over silk thread for generational heirloom value, while tested zari offers authentic metallic warmth at accessible pricing.</li>
+        <li><strong>Review Unedited Natural-Light Galleries:</strong> Request daylight photos or live video previews to verify how crimson, maroon, or mustard hues read outside artificial showroom LEDs.</li>
+        <li><strong>Plan Early Trousseau Coordination:</strong> Cross-reference local consultations via our <a href="/blogs/traditional-saree-shop-in-chennai" class="font-semibold underline text-[#800F17]">traditional saree shop in Chennai guide</a> and <a href="/blogs/traditional-function-sarees" class="font-semibold underline text-[#800F17]">traditional function sarees guide</a> well ahead of blouse tailoring deadlines.</li>
+      </ol>
+
+      <h2>Travel &amp; Destination Wedding Tips for NRI Brides</h2>
+      <p>
+        Brides flying to destination temples or overseas venues should pack wedding pattu carefully to protect crisp zari borders during transit. Fold each saree individually inside soft unbleached muslin inside carry-on cabin luggage rather than checked baggage, place silica-free lavender sachets away from direct silk contact, and steam gently from the reverse side using a clean cotton pressing cloth once unpacked. Pre-stitching neat waist pleats or booking a local professional draper ensures effortless comfort throughout early morning ceremonies.
+      </p>
+
+      <h2>Preserving Your Wedding Pattu as a Lifelong Heirloom</h2>
+      <p>
+        After wedding celebrations conclude, air your cherished saree in a cool shaded room for several hours before folding so dampness never settles into silk fibers. Wrap pure mulberry wedding drapes individually inside unbleached cotton or soft muslin bags rather than plastic covers, refold along opposite creases every four to six months to keep pure zari supple, keep perfumes off woven borders, and rely strictly on experienced silk dry cleaners.
+      </p>
+
+      <h2>Shop Certified Bridal Kanchipuram Silk Sarees at Thoranam</h2>
+      <p>
+        Step into your wedding mandapam draped in authentic Tamil weaving excellence crafted to bless generations ahead. Explore Thoranam Boutique's curated collection of <strong>bridal Kanchipuram silk sarees</strong> today at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with personalized video consultations and insured express delivery worldwide.
+      </p>
+    `,
+  },
+  {
     slug: "handloom-silk-sarees",
     title: "Handloom Silk Sarees: Pit-Loom Weaving, Silk Mark Purity & Artisan Heritage Guide",
     seoTitle: "Handloom Silk Sarees | Pure Pit-Loom & Zari - Thoranam",
