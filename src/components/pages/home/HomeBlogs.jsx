@@ -112,6 +112,29 @@ export default function HomeBlogs() {
             </article>
           ))}
         </div>
+
+        {/* Essential Cornerstone Guides for Direct Internal Linking */}
+        <div className="mt-8 pt-6 border-t border-stone-200/70 dark:border-stone-800 flex flex-wrap items-center justify-center sm:justify-between gap-3">
+          <span className="text-xs font-bold tracking-wider uppercase text-stone-500 dark:text-stone-400">
+            Popular Saree Guides:
+          </span>
+          <div className="flex flex-wrap items-center justify-center gap-2">
+            {[
+              { href: "/blogs/buy-silk-sarees-online", label: "Buy Silk Sarees Online" },
+              { href: "/blogs/kanchipuram-silk-sarees", label: "Kanchipuram Silk Sarees" },
+              { href: "/blogs/best-handmade-cotton-sarees-for-women", label: "Handmade Cotton Sarees" },
+              { href: "/blogs/beautiful-traditional-sarees-for-women", label: "Traditional Sarees Guide" },
+            ].map((guide) => (
+              <Link
+                key={guide.href}
+                href={guide.href}
+                className="text-xs font-semibold px-3.5 py-1.5 rounded-full bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 text-stone-700 dark:text-stone-300 hover:border-[#800F17] hover:text-[#800F17] transition-colors"
+              >
+                {guide.label}
+              </Link>
+            ))}
+          </div>
+        </div>
       </Container>
     </section>
   );

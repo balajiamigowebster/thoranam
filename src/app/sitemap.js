@@ -44,9 +44,9 @@ export default async function sitemap() {
     if (Array.isArray(blogs)) {
       blogRoutes = blogs.map((b) => ({
         url: `${baseUrl}/blogs/${b.slug}`,
-        lastModified: b.publishedAt ? new Date(b.publishedAt) : new Date(),
+        lastModified: b.updatedAt || b.publishedAt ? new Date(b.updatedAt || b.publishedAt) : new Date(),
         changeFrequency: "weekly",
-        priority: 0.8,
+        priority: b.updatedAt ? 0.9 : 0.8,
       }));
     }
   } catch (err) {

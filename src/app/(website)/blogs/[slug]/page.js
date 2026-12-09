@@ -68,7 +68,7 @@ export async function generateMetadata({ params }) {
       url,
       type: "article",
       publishedTime: blog.publishedAt,
-      modifiedTime: blog.publishedAt,
+      modifiedTime: blog.updatedAt || blog.publishedAt,
       authors: [blog.author.name],
       siteName: "Thoranam Luxury Saree Boutique",
       locale: "en_IN",
@@ -104,6 +104,13 @@ async function BlogPostContent({ paramsPromise }) {
   const fullArticleUrl = `${baseUrl}/blogs/${blog.slug}`;
   const fullImageUrl = blog.image.startsWith("http") ? blog.image : `${baseUrl}${blog.image}`;
 
+  const plainTextWords = String(blog.content || "")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\s+/g, " ")
+    .trim()
+    .split(" ")
+    .filter(Boolean).length;
+
   // Structured Data Schemas for Google (BlogPosting, Product, FAQPage, BreadcrumbList)
   const jsonLdGraph = [
     {
@@ -113,7 +120,15 @@ async function BlogPostContent({ paramsPromise }) {
       description: blog.excerpt,
       image: [fullImageUrl],
       datePublished: blog.publishedAt,
-      dateModified: blog.publishedAt,
+      dateModified: blog.updatedAt || blog.publishedAt,
+      inLanguage: "en-IN",
+      articleSection: blog.category,
+      wordCount: plainTextWords,
+      isPartOf: {
+        "@type": "Blog",
+        "@id": `${baseUrl}/blogs#blog`,
+        name: "The Saree Journal & Guides | Thoranam Boutique",
+      },
       mainEntityOfPage: {
         "@type": "WebPage",
         "@id": fullArticleUrl,

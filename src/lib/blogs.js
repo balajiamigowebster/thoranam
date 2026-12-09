@@ -2131,12 +2131,13 @@ export const BLOG_POSTS = [
   {
     slug: "beautiful-traditional-sarees-for-women",
     title: "Beautiful Traditional Sarees for Women: Iconic Indian Handlooms, Festive Styling & Buying Guide",
-    seoTitle: "Beautiful Traditional Sarees for Women | Handloom Pattu & Silk - Thoranam",
+    seoTitle: "Beautiful Traditional Sarees for Women | Silks - Thoranam",
     seoDescription:
-      "Explore beautiful traditional sarees for women at Thoranam Boutique. Handwoven pure Kanchipuram silk, Banarasi brocades, and festive drapes with Silk Mark guarantee.",
+      "Explore beautiful traditional sarees for women at Thoranam Boutique. Shop pure Kanchipuram silk, Banarasi brocades & festive drapes with global delivery.",
     category: "TRADITIONAL SAREES & FESTIVE WEAR",
-    readTime: "9 min read",
+    readTime: "10 min read",
     publishedAt: "2026-11-30",
+    updatedAt: "2026-12-09",
     author: {
       name: "Thoranam Heritage Weavers Guild",
       role: "Traditional Handloom Conservators",
@@ -2209,22 +2210,27 @@ export const BLOG_POSTS = [
 
       <h3>1. Heirloom Kanchipuram Silk Sarees (The Sovereign Bridal Drape)</h3>
       <p>
-        Revered as the crown jewel of South India, authentic Kanchipuram sarees are woven from heavy 3-ply twisted mulberry silk (murukku pattu). Defined by their signature Korvai technique—where contrasting body and borders are hand-interlocked by two artisans on a pit loom—they feature sacred motifs like the <em>Mayil</em> (peacock), <em>Yali</em> (temple guardian), and stepped temple gopuram borders.
+        Revered as the crown jewel of South India, authentic <a href="/blogs/kanchipuram-silk-sarees" class="font-semibold underline text-[#800F17]">Kanchipuram silk sarees</a> are woven from heavy 3-ply twisted mulberry silk (murukku pattu). Defined by their signature Korvai technique—where contrasting body and borders are hand-interlocked by two artisans on a pit loom—they feature sacred motifs like the <em>Mayil</em> (peacock), <em>Yali</em> (temple guardian), and stepped temple gopuram borders.
       </p>
 
       <h3>2. Regal Banarasi Brocades &amp; Kadiyal Weaves</h3>
       <p>
-        Hailing from the sacred banks of Varanasi, Banarasi sarees capture the opulence of royal Indian courts. Known for dense floral diamond jaal (lattice patterns), intricate silver-gilt zari bel, and delicate Mina work, they are the quintessential choice for festive sangeets, royal receptions, and Diwali soirees.
+        Hailing from the sacred banks of Varanasi, Banarasi sarees capture the opulence of royal Indian courts. Known for dense floral diamond jaal (lattice patterns), intricate silver-gilt zari bel, and delicate Mina work, they are the quintessential choice for <a href="/blogs/festival-wear-sarees" class="font-semibold underline text-[#800F17]">festival wear sarees</a>, sangeets, royal receptions, and Diwali soirees.
       </p>
 
       <h3>3. Sacred Temple Border Cottons &amp; Silk-Cotton Blends</h3>
       <p>
-        For daytime poojas, Vratham ceremonies, and classical concerts, traditional lightweight weaves like Mangalagiri, Chettinad, and Banaras silk-cotton provide regal elegance without the cumbersome weight of heavy bridal silks, keeping you comfortable from sunrise to dusk.
+        For daytime poojas, Vratham ceremonies, and classical concerts, traditional lightweight weaves like Mangalagiri, Chettinad, and <a href="/blogs/best-handmade-cotton-sarees-for-women" class="font-semibold underline text-[#800F17]">handmade cotton sarees for women</a> provide regal elegance without the cumbersome weight of heavy bridal silks, keeping you comfortable from sunrise to dusk.
       </p>
 
       <h3>4. Contemporary Soft Silks &amp; Pastel Pattu</h3>
       <p>
         Blending classic traditional iconography with modern color sensibilities, our soft silk drapes in blush rose, powder blue, and sage mint offer versatile ease for contemporary brides and bridesmaids seeking weightless luxury.
+      </p>
+
+      <h2>Choosing Heritage Drapes Across India's Weaving Regions</h2>
+      <p>
+        Every Indian state adds distinct storytelling to classic festive wardrobes. In Tamil Nadu and Andhra Pradesh, families cherish temple borders and auspicious turmeric-crimson contrasts suited for morning Vedic ceremonies. Maharashtra celebrates Paithani tapestry weaves adorned with dancing peacock pallus, while Gujarat and Rajasthan shine with intricate hand-tied Bandhani and double-ikat Patola motifs. Selecting direct-from-loom textiles ensures rich natural sheen, durable border seams, and fair livelihoods for generational artisan households.
       </p>
 
       <h2>Traditional Sarees vs. Fast-Fashion Synthetic Replicas</h2>
@@ -2285,19 +2291,20 @@ export const BLOG_POSTS = [
 
       <h2>Shop Beautiful Traditional Sarees for Women at Thoranam</h2>
       <p>
-        Step into an authentic world of handcrafted magnificence. Explore our complete collection of <strong>beautiful traditional sarees for women</strong> online at <a href="https://thoranam.co" class="font-bold underline text-[#800F17]">https://thoranam.co</a> with insured worldwide doorstep delivery.
+        Step into an authentic world of handcrafted magnificence. Discover more heirloom options in our <a href="/blogs/traditional-sarees-for-women" class="font-semibold underline text-[#800F17]">traditional sarees for women style guide</a> and <a href="/blogs/buy-silk-sarees-online" class="font-semibold underline text-[#800F17]">online silk saree shopping guide</a>, or explore our complete collection of <strong>beautiful traditional sarees for women</strong> online at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with insured worldwide doorstep delivery.
       </p>
     `,
   },
   {
     slug: "best-handmade-cotton-sarees-for-women",
     title: "Best Handmade Cotton Sarees for Women: Pure Handloom Weaves, Styling & Buying Guide",
-    seoTitle: "Best Handmade Cotton Sarees for Women | Pure Handloom - Thoranam Boutique",
+    seoTitle: "Best Handmade Cotton Sarees for Women | Pure Loom - Thoranam",
     seoDescription:
-      "Discover the best handmade cotton sarees for women at Thoranam Boutique. Explore authentic Mangalagiri, Chettinad, Mulmul & Jamdani handloom cotton drapes with all-day comfort.",
+      "Shop the best handmade cotton sarees for women at Thoranam. Explore breathable Mangalagiri, Chettinad, Mulmul & Jamdani handloom drapes with global delivery.",
     category: "HANDLOOM COTTON & DAILY ELEGANCE",
-    readTime: "8 min read",
+    readTime: "10 min read",
     publishedAt: "2026-11-30",
+    updatedAt: "2026-12-09",
     author: {
       name: "Thoranam Textile Studio",
       role: "Lead Handloom & Sustainable Fashion Curators",
@@ -2399,6 +2406,11 @@ export const BLOG_POSTS = [
         Offering a subtle luminous shimmer without sacrificing cotton's breezy breathability. Ideal for women who desire the majestic appeal of silk combined with the featherweight ease of cotton for evening gatherings.
       </p>
 
+      <h2>Understanding Thread Counts: 80s, 100s &amp; 120s Combed Cotton</h2>
+      <p>
+        When comparing pure handloom cotton sarees online, yarn count directly shapes comfort and pleat structure. Higher counts such as 100s and 120s spun cotton feel whisper-soft and airy against sensitive skin, making them ideal for humid coastal afternoons and travel. Slightly thicker 80s count combed yarns, common in Chettinad and temple-border drapes, deliver crisp, architectural pleats that stay spotless through long boardroom meetings, academic lectures, and cultural concerts.
+      </p>
+
       <h2>Handmade Cotton Sarees vs. Powerloom / Synthetic Mill Prints</h2>
       <table>
         <thead>
@@ -2457,19 +2469,20 @@ export const BLOG_POSTS = [
 
       <h2>Shop the Best Handmade Cotton Sarees at Thoranam</h2>
       <p>
-        Indulge in breathable luxury and empower indigenous artisan traditions. Discover Thoranam’s coveted collection of <strong>handmade cotton sarees for women</strong> online at <a href="https://thoranam.co" class="font-bold underline text-[#800F17]">https://thoranam.co</a> with worldwide insured shipping to your doorstep.
+        Indulge in breathable luxury and empower indigenous artisan traditions. Browse budget-friendly everyday weaves in our <a href="/blogs/affordable-sarees-online" class="font-semibold underline text-[#800F17]">affordable sarees online guide</a>, explore local heritage styles via our <a href="/blogs/saree-shop-in-chennai" class="font-semibold underline text-[#800F17]">Chennai saree boutique guide</a>, or shop Thoranam’s coveted collection of <strong>handmade cotton sarees for women</strong> online at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with worldwide insured shipping to your doorstep.
       </p>
     `,
   },
   {
     slug: "kanchipuram-silk-sarees",
     title: "Kanchipuram Silk Sarees: Pure Handloom Bridal Pattu, Korvai Weaving & Authenticity Guide",
-    seoTitle: "Kanchipuram Silk Sarees | Pure Handloom Pattu & Bridal Silk - Thoranam",
+    seoTitle: "Kanchipuram Silk Sarees | Pure Handloom Pattu - Thoranam",
     seoDescription:
-      "Explore authentic Kanchipuram silk sarees at Thoranam Boutique. Handwoven pure mulberry silk with korvai borders, pure gold zari motifs, and Silk Mark guarantee.",
+      "Explore authentic Kanchipuram silk sarees at Thoranam Boutique. Shop pure mulberry Korvai pattu, tested zari weaves & bridal drapes with Silk Mark guarantee.",
     category: "BRIDAL PATTU & HERITAGE WEAVES",
-    readTime: "9 min read",
+    readTime: "10 min read",
     publishedAt: "2026-11-27",
+    updatedAt: "2026-12-09",
     author: {
       name: "Thoranam Heritage Weavers Guild",
       role: "Traditional Handloom Conservators",
@@ -2548,6 +2561,27 @@ export const BLOG_POSTS = [
         <li><strong>Certified Pure &amp; Tested Zari:</strong> Authentic Kanchipuram borders are embellished with genuine silver threads electroplated with pure 24-karat gold, creating a warm, non-tarnishing metallic luminescence that endures through generations.</li>
       </ul>
 
+      <h2>Popular Types of Kanchipuram Silk Weaves</h2>
+      <h3>1. Muhurtham Korvai Bridal Pattu</h3>
+      <p>
+        Handwoven with heavy contrasting borders interlocked by two weavers, <a href="/blogs/bridal-kanchipuram-silk-sarees" class="font-semibold underline text-[#800F17]">bridal Kanchipuram silk sarees</a> in crimson, turmeric mustard, and royal peacock remain South India's most revered wedding heirlooms.
+      </p>
+
+      <h3>2. Classic Butta &amp; Checks Kanchi Silks</h3>
+      <p>
+        Featuring delicate geometric checks (<em>katam</em>) or gold coin dots scattered across vibrant jewel grounds, these lighter drapes transition gracefully across engagements, Navratri festivities, and family receptions.
+      </p>
+
+      <h3>3. Tissue &amp; Full-Brocade Festive Silks</h3>
+      <p>
+        Blending lustrous gold or silver zari threads across the weft, brocade and tissue Kanchipuram weaves radiate opulent shimmer beneath evening reception and Diwali lights.
+      </p>
+
+      <h3>4. Traditional Nine-Yard Madisar Drapes</h3>
+      <p>
+        Tailored specifically for Vedic wedding rituals and Grihapravesham ceremonies, nine-yard Madisar silks maintain crisp pleat grip and temple-border symmetry throughout long celebrations.
+      </p>
+
       <h2>Auspicious Motifs and Sacred Symbols</h2>
       <p>
         Every motif handwoven into a Kanchipuram drape draws inspiration from Chola and Pallava temple architecture and Hindu cosmology:
@@ -2607,19 +2641,20 @@ export const BLOG_POSTS = [
 
       <h2>Discover Certified Kanchipuram Silk Sarees at Thoranam</h2>
       <p>
-        Whether you are a bride preparing for your sacred muhurtham, a mother curating an heirloom gift, or an admirer of timeless Indian handlooms, experience genuine Kanchipuram weaving at its zenith. Browse Thoranam Boutique’s handpicked bridal and heritage collection online at <a href="https://thoranam.co" class="font-bold underline text-[#800F17]">https://thoranam.co</a> with express doorstep delivery worldwide.
+        Whether you are a bride preparing for your sacred muhurtham, a mother curating an heirloom gift, or an admirer of timeless Indian handlooms, explore authentic <a href="/blogs/handloom-silk-sarees" class="font-semibold underline text-[#800F17]">handloom silk sarees</a> and our <a href="/blogs/buy-silk-sarees-online" class="font-semibold underline text-[#800F17]">online silk buying guide</a>, or browse Thoranam Boutique’s handpicked bridal and heritage collection online at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with express doorstep delivery worldwide.
       </p>
     `,
   },
   {
     slug: "buy-silk-sarees-online",
     title: "Buy Silk Sarees Online: Authentic Handloom Pattu, Bridal Weaves & Worldwide Delivery Guide",
-    seoTitle: "Buy Silk Sarees Online | Pure Handloom Pattu & Bridal Silk Sarees - Thoranam",
+    seoTitle: "Buy Silk Sarees Online | Pure Handloom Pattu - Thoranam",
     seoDescription:
-      "Buy pure silk sarees online at Thoranam Boutique. Explore authentic Kanchipuram silk, Banarasi pattu, soft silks, and bridal weaves with Silk Mark guarantee & worldwide shipping.",
+      "Buy silk sarees online at Thoranam Boutique. Explore Silk Mark certified Kanchipuram, Banarasi & soft silk drapes with insured worldwide shipping.",
     category: "ONLINE SHOPPING & SILK GUIDE",
-    readTime: "8 min read",
+    readTime: "10 min read",
     publishedAt: "2026-11-27",
+    updatedAt: "2026-12-09",
     author: {
       name: "Thoranam Textile Studio",
       role: "Lead Handloom & Bridal Curators",
@@ -2704,7 +2739,7 @@ export const BLOG_POSTS = [
 
       <h3>1. Heirloom Kanchipuram Pattu (Bridal &amp; Muhurtham)</h3>
       <p>
-        Woven with tightly twisted 3-ply and 4-ply mulberry silk yarns (murukku pattu), these iconic South Indian drapes feature contrasting Korvai borders, pure gold/silver zari, and auspicious motifs like <em>Mayil</em> (peacock), <em>Rudraksha</em>, and temple gopurams.
+        Woven with tightly twisted 3-ply and 4-ply mulberry silk yarns (murukku pattu), authentic <a href="/blogs/kanchipuram-silk-sarees" class="font-semibold underline text-[#800F17]">Kanchipuram silk sarees</a> feature contrasting Korvai borders, pure gold/silver zari, and auspicious motifs like <em>Mayil</em> (peacock), <em>Rudraksha</em>, and temple gopurams.
       </p>
 
       <h3>2. Contemporary Checkered &amp; Soft Silk Sarees</h3>
@@ -2719,7 +2754,12 @@ export const BLOG_POSTS = [
 
       <h3>4. Ethereal Tissue &amp; Organza Silks</h3>
       <p>
-        Perfect for cocktail soirees, sangeet evenings, and contemporary wedding receptions, featuring translucent body textures with radiant metallic threadwork.
+        Perfect for cocktail soirees, sangeet evenings, and contemporary wedding receptions, featuring translucent body textures with radiant metallic threadwork explored further in our <a href="/blogs/designer-silk-sarees" class="font-semibold underline text-[#800F17]">designer silk sarees guide</a>.
+      </p>
+
+      <h2>Understanding Zari Grades, Shipping Protection &amp; Blouse Lengths</h2>
+      <p>
+        Before placing any online wedding or festive silk order, evaluate three practical details: zari quality, blouse dimensions, and insured courier transit. Pure silver-gold electroplated zari delivers generations-long heirloom warmth, while tested zari offers gleaming festive sheen at accessible pricing. Every authentic drape should arrive with 80cm to 1 meter of matching unstitched blouse fabric sealed in moisture-resistant protective wrapping for safe domestic and overseas delivery.
       </p>
 
       <h2>Why Buy Silk Sarees Online at Thoranam Boutique?</h2>
@@ -2772,7 +2812,7 @@ export const BLOG_POSTS = [
 
       <h2>Begin Your Handloom Journey Today</h2>
       <p>
-        Experience the joy of handloom luxury delivered right to your doorstep. Browse our exclusive collection to <strong>buy silk sarees online</strong> at <a href="https://thoranam.co" class="font-bold underline text-[#800F17]">https://thoranam.co</a> and celebrate the enduring majesty of authentic Indian heritage.
+        Experience the joy of handloom luxury delivered right to your doorstep. Compare regional weaves in our <a href="/blogs/silk-sarees-online" class="font-semibold underline text-[#800F17]">silk sarees online encyclopedia</a> and <a href="/blogs/handloom-silk-sarees" class="font-semibold underline text-[#800F17]">handloom silk sarees guide</a>, or browse our exclusive collection to <strong>buy silk sarees online</strong> at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> and celebrate the enduring majesty of authentic Indian heritage.
       </p>
     `,
   },
@@ -3428,5 +3468,31 @@ export function getBlogBySlug(slug) {
 }
 
 export function getRelatedBlogs(currentSlug, limit = 3) {
-  return BLOG_POSTS.filter((b) => b.slug !== currentSlug).slice(0, limit);
+  const current = getBlogBySlug(currentSlug);
+  const candidates = BLOG_POSTS.filter((b) => b.slug !== currentSlug);
+  if (!current) return candidates.slice(0, limit);
+
+  const currentTokens = new Set(
+    `${current.title} ${current.category} ${(current.tags || []).join(" ")}`
+      .toLowerCase()
+      .split(/[^a-z0-9]+/)
+      .filter((w) => w.length > 2)
+  );
+
+  return candidates
+    .map((candidate, index) => {
+      const tokens = `${candidate.title} ${candidate.category} ${(candidate.tags || []).join(" ")}`
+        .toLowerCase()
+        .split(/[^a-z0-9]+/)
+        .filter((w) => w.length > 2);
+      let score = 0;
+      for (const token of tokens) {
+        if (currentTokens.has(token)) score += 1;
+      }
+      if (candidate.updatedAt) score += 2;
+      return { candidate, score, index };
+    })
+    .sort((a, b) => b.score - a.score || a.index - b.index)
+    .slice(0, limit)
+    .map((entry) => entry.candidate);
 }
