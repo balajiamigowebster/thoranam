@@ -111,7 +111,9 @@ async function BlogPostContent({ paramsPromise }) {
     .split(" ")
     .filter(Boolean).length;
 
-  // Structured Data Schemas for Google (BlogPosting, Product, FAQPage, BreadcrumbList)
+  const isChennaiBlog = blog.slug.includes("chennai");
+
+  // Structured Data Schemas for Google (BlogPosting, Product, FAQPage, BreadcrumbList, ClothingStore)
   const jsonLdGraph = [
     {
       "@type": "BlogPosting",
@@ -124,6 +126,10 @@ async function BlogPostContent({ paramsPromise }) {
       inLanguage: "en-IN",
       articleSection: blog.category,
       wordCount: plainTextWords,
+      spatialCoverage: {
+        "@type": "Place",
+        name: isChennaiBlog ? "Chennai, Tamil Nadu, India" : "India",
+      },
       isPartOf: {
         "@type": "Blog",
         "@id": `${baseUrl}/blogs#blog`,
@@ -219,6 +225,33 @@ async function BlogPostContent({ paramsPromise }) {
               name: "Thoranam Luxury Saree Boutique",
             },
           },
+    });
+  }
+
+  // If blog targets Chennai local shopping intent, add ClothingStore LocalBusiness schema
+  if (isChennaiBlog) {
+    jsonLdGraph.push({
+      "@type": "ClothingStore",
+      "@id": `${baseUrl}/#store`,
+      name: "Thoranam Luxury Saree Boutique",
+      url: baseUrl,
+      image: `${baseUrl}/images/desktop-logo.png`,
+      email: "enquiry@thoranamsarees.com",
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Chennai",
+        addressRegion: "Tamil Nadu",
+        addressCountry: "IN",
+      },
+      areaServed: [
+        { "@type": "City", name: "Chennai" },
+        { "@type": "State", name: "Tamil Nadu" },
+        { "@type": "Country", name: "India" },
+      ],
+      sameAs: [
+        "https://www.instagram.com/thoranamsarees",
+        "https://www.facebook.com/share/1A7dvCzRpC/",
+      ],
     });
   }
 

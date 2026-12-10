@@ -123,7 +123,11 @@ export default function HomeBlogs() {
               { href: "/blogs/buy-silk-sarees-online", label: "Buy Silk Sarees Online" },
               { href: "/blogs/kanchipuram-silk-sarees", label: "Kanchipuram Silk Sarees" },
               { href: "/blogs/best-handmade-cotton-sarees-for-women", label: "Handmade Cotton Sarees" },
-              { href: "/blogs/beautiful-traditional-sarees-for-women", label: "Traditional Sarees Guide" },
+              { href: "/blogs/beautiful-traditional-sarees-for-women", label: "Beautiful Traditional Sarees" },
+              { href: "/blogs/indian-ethnic-wear-online", label: "Indian Ethnic Wear Online" },
+              { href: "/blogs/traditional-sarees-for-women", label: "Traditional Sarees for Women" },
+              { href: "/blogs/saree-shop-in-chennai", label: "Saree Shop in Chennai" },
+              { href: "/blogs/traditional-saree-shop-in-chennai", label: "Traditional Saree Shop in Chennai" },
             ].map((guide) => (
               <Link
                 key={guide.href}

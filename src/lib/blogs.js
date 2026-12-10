@@ -1416,6 +1416,7 @@ export const BLOG_POSTS = [
     category: "TRADITIONAL CHENNAI BOUTIQUE",
     readTime: "10 min read",
     publishedAt: "2026-12-02",
+    updatedAt: "2026-12-10",
     author: {
       name: "Thoranam Heritage Weavers Guild",
       role: "Chennai Traditional Silk Curators",
@@ -1589,6 +1590,7 @@ export const BLOG_POSTS = [
     category: "CHENNAI SAREE SHOPPING GUIDE",
     readTime: "10 min read",
     publishedAt: "2026-12-02",
+    updatedAt: "2026-12-10",
     author: {
       name: "Thoranam Textile Studio",
       role: "Chennai Handloom & Bridal Curators",
@@ -1685,6 +1687,11 @@ export const BLOG_POSTS = [
         When brides and wedding guests want luminous zari sparkle without heavy silk stiffness, Banarasi silk-cotton blends and soft metallic tissue sarees strike the ideal equilibrium for sangeets, receptions, and Diwali celebrations.
       </p>
 
+      <h3>4. Traditional Arani Silks &amp; Temple Madisar Weaves</h3>
+      <p>
+        For auspicious family pujas, classical Margazhi concerts, and Vedic rituals, lightweight Arani silks and nine-yard Madisar drapes blend heritage motifs with effortless comfort—explored further in our <a href="/blogs/traditional-saree-shop-in-chennai" class="font-semibold underline text-[#800F17]">Chennai traditional silk guide</a> and <a href="/blogs/traditional-sarees-for-women" class="font-semibold underline text-[#800F17]">traditional sarees for women collection</a>.
+      </p>
+
       <h2>Chennai's Seasonal Saree Shopping Calendar</h2>
       <p>
         Knowing when master weavers release fresh looms helps you discover rare colorways at any time of year:
@@ -1763,6 +1770,7 @@ export const BLOG_POSTS = [
     category: "TRADITIONAL WEAVES & HERITAGE",
     readTime: "10 min read",
     publishedAt: "2026-12-01",
+    updatedAt: "2026-12-10",
     author: {
       name: "Thoranam Heritage Weavers Guild",
       role: "Master Handloom & Bridal Curators",
@@ -1948,6 +1956,7 @@ export const BLOG_POSTS = [
     category: "INDIAN ETHNIC WEAR & LUXURY GUIDE",
     readTime: "10 min read",
     publishedAt: "2026-12-01",
+    updatedAt: "2026-12-10",
     author: {
       name: "Thoranam Textile Studio",
       role: "Lead Heritage Fashion & Ethnic Wear Curators",
@@ -2119,7 +2128,7 @@ export const BLOG_POSTS = [
 
       <h2>Explore Curated Guides Across Every Occasion</h2>
       <p>
-        Whether you are shortlisting shimmering <a href="/blogs/party-wear-sarees-online" class="font-semibold underline text-[#800F17]">party wear sarees online</a> for receptions, seeking everyday <a href="/blogs/affordable-sarees-online" class="font-semibold underline text-[#800F17]">affordable sarees online</a> for office wear, or preserving heritage <a href="/blogs/traditional-sarees-for-women" class="font-semibold underline text-[#800F17]">traditional sarees for women</a>, our curated journals help you select every drape with confidence.
+        Whether you are shortlisting shimmering <a href="/blogs/party-wear-sarees-online" class="font-semibold underline text-[#800F17]">party wear sarees online</a> for receptions, seeking everyday <a href="/blogs/affordable-sarees-online" class="font-semibold underline text-[#800F17]">affordable sarees online</a> for office wear, visiting a trusted <a href="/blogs/saree-shop-in-chennai" class="font-semibold underline text-[#800F17]">saree shop in Chennai</a> or <a href="/blogs/traditional-saree-shop-in-chennai" class="font-semibold underline text-[#800F17]">Chennai traditional silk boutique</a>, or preserving heritage <a href="/blogs/traditional-sarees-for-women" class="font-semibold underline text-[#800F17]">traditional sarees for women</a>, our curated journals help you select every drape with confidence.
       </p>
 
       <h2>Shop Curated Ethnic Luxury at Thoranam</h2>
