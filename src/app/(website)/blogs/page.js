@@ -35,9 +35,34 @@ export async function generateMetadata() {
 
 export default function BlogsPage() {
   const blogs = getAllBlogs();
+  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || "https://thoranam.co";
+
+  const collectionJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": `${baseUrl}/blogs#blog`,
+    url: `${baseUrl}/blogs`,
+    name: "The Saree Journal & Weavers' Lore | Thoranam Boutique",
+    description:
+      "Explore masterclasses on silk sarees online, Kanchipuram bridal pattu, affordable sarees, traditional function drapes, and festival wear sarees by Thoranam Boutique.",
+    inLanguage: "en-IN",
+    mainEntity: {
+      "@type": "ItemList",
+      itemListElement: blogs.map((blog, idx) => ({
+        "@type": "ListItem",
+        position: idx + 1,
+        url: `${baseUrl}/blogs/${blog.slug}`,
+        name: blog.title,
+      })),
+    },
+  };
 
   return (
     <div className="bg-[#FAF7F2] dark:bg-stone-950/70 min-h-screen py-12 sm:py-16">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionJsonLd) }}
+      />
       <Container>
         {/* Header Section */}
         <div className="text-center max-w-3xl mx-auto space-y-4 pb-12 sm:pb-16">

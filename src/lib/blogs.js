@@ -536,6 +536,7 @@ export const BLOG_POSTS = [
     category: "FESTIVAL FASHION & CELEBRATION",
     readTime: "10 min read",
     publishedAt: "2026-12-04",
+    updatedAt: "2026-12-11",
     author: {
       name: "Thoranam Textile Studio",
       role: "Festive Couture & Handloom Curators",
@@ -695,7 +696,7 @@ export const BLOG_POSTS = [
 
       <h2>Discover Handcrafted Festival Wear Sarees at Thoranam</h2>
       <p>
-        Make every festival unforgettable in pure Indian craftsmanship designed to glow across generations. Explore our complete <a href="/blogs/silk-sarees-online" class="font-semibold underline text-[#800F17]">silk sarees online encyclopedia</a> or shop Thoranam Boutique's latest <strong>festival wear sarees</strong> today at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with insured express delivery worldwide.
+        Make every festival unforgettable in pure Indian craftsmanship designed to glow across generations. Explore our complete <a href="/blogs/silk-sarees-online" class="font-semibold underline text-[#800F17]">silk sarees online encyclopedia</a> and budget-friendly <a href="/blogs/affordable-sarees-online" class="font-semibold underline text-[#800F17]">affordable sarees online collection</a>, or shop Thoranam Boutique's latest <strong>festival wear sarees</strong> today at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with insured express delivery worldwide.
       </p>
     `,
   },
@@ -708,6 +709,7 @@ export const BLOG_POSTS = [
     category: "FESTIVE & CEREMONIAL SAREES",
     readTime: "10 min read",
     publishedAt: "2026-12-04",
+    updatedAt: "2026-12-11",
     author: {
       name: "Thoranam Heritage Weavers Guild",
       role: "Ceremonial & Temple Silk Curators",
@@ -868,7 +870,7 @@ export const BLOG_POSTS = [
 
       <h2>Shop Auspicious Traditional Function Sarees at Thoranam</h2>
       <p>
-        Honor every sacred family gathering in handwoven artistry crafted to become tomorrow's heirloom. Explore our <a href="/blogs/traditional-sarees-for-women" class="font-semibold underline text-[#800F17]">traditional saree styling guide</a> or browse Thoranam Boutique's curated <strong>traditional function sarees</strong> online at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with insured express shipping across India and worldwide.
+        Honor every sacred family gathering in handwoven artistry crafted to become tomorrow's heirloom. Explore our <a href="/blogs/festival-wear-sarees" class="font-semibold underline text-[#800F17]">festival wear sarees guide</a>, <a href="/blogs/party-wear-sarees-online" class="font-semibold underline text-[#800F17]">party wear sarees online collection</a>, and <a href="/blogs/traditional-sarees-for-women" class="font-semibold underline text-[#800F17]">traditional saree styling guide</a>, or browse Thoranam Boutique's curated <strong>traditional function sarees</strong> online at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with insured express shipping across India and worldwide.
       </p>
     `,
   },
@@ -881,6 +883,7 @@ export const BLOG_POSTS = [
     category: "PURE SILK ENCYCLOPEDIA & SHOPPING",
     readTime: "10 min read",
     publishedAt: "2026-12-04",
+    updatedAt: "2026-12-11",
     author: {
       name: "Thoranam Heritage Weavers Guild",
       role: "Master Silk & Loom Curators",
@@ -1049,7 +1052,7 @@ export const BLOG_POSTS = [
 
       <h2>Explore Certified Silk Sarees Online at Thoranam</h2>
       <p>
-        Whether building an heirloom bridal trousseau or selecting a timeless festive gift, experience Indian handloom mastery with complete peace of mind. Read our practical <a href="/blogs/buy-silk-sarees-online" class="font-semibold underline text-[#800F17]">silk saree buying checklist</a> and <a href="/blogs/traditional-sarees-for-women" class="font-semibold underline text-[#800F17]">traditional saree weave guide</a>, or explore our curated <strong>silk sarees online</strong> directly at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with insured worldwide delivery.
+        Whether building an heirloom bridal trousseau or selecting a timeless festive gift, experience Indian handloom mastery with complete peace of mind. Read our practical <a href="/blogs/buy-silk-sarees-online" class="font-semibold underline text-[#800F17]">silk saree buying checklist</a>, <a href="/blogs/traditional-function-sarees" class="font-semibold underline text-[#800F17]">traditional function sarees guide</a>, and <a href="/blogs/festival-wear-sarees" class="font-semibold underline text-[#800F17]">festival wear sarees collection</a>, or explore our curated <strong>silk sarees online</strong> directly at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with insured worldwide delivery.
       </p>
     `,
   },
@@ -1062,6 +1065,7 @@ export const BLOG_POSTS = [
     category: "BUDGET LUXURY & DAILY HANDLOOMS",
     readTime: "9 min read",
     publishedAt: "2026-12-03",
+    updatedAt: "2026-12-11",
     author: {
       name: "Thoranam Textile Studio",
       role: "Value Handloom & Everyday Saree Curators",
@@ -1222,7 +1226,7 @@ export const BLOG_POSTS = [
 
       <h2>Shop Curated Affordable Sarees Online at Thoranam</h2>
       <p>
-        Experience thoughtful Indian handloom craftsmanship designed for real wardrobes and honest budgets. Explore our <a href="/blogs/buy-silk-sarees-online" class="font-semibold underline text-[#800F17]">silk saree buying guide</a> or shop our handpicked <strong>affordable sarees online</strong> today at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with reliable doorstep delivery worldwide.
+        Experience thoughtful Indian handloom craftsmanship designed for real wardrobes and honest budgets. Explore our <a href="/blogs/festival-wear-sarees" class="font-semibold underline text-[#800F17]">festival wear sarees guide</a> and <a href="/blogs/silk-sarees-online" class="font-semibold underline text-[#800F17]">silk sarees online encyclopedia</a>, or shop our handpicked <strong>affordable sarees online</strong> today at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with reliable doorstep delivery worldwide.
       </p>
     `,
   },
@@ -1235,6 +1239,7 @@ export const BLOG_POSTS = [
     category: "PARTY WEAR & DESIGNER DRAPES",
     readTime: "9 min read",
     publishedAt: "2026-12-03",
+    updatedAt: "2026-12-11",
     author: {
       name: "Thoranam Textile Studio",
       role: "Evening Couture & Saree Stylists",
@@ -1403,7 +1408,7 @@ export const BLOG_POSTS = [
 
       <h2>Explore Designer Party Wear Sarees Online at Thoranam</h2>
       <p>
-        Make your next evening celebration truly unforgettable with handpicked silhouettes built for spotlight moments. Discover more styling inspiration in our <a href="/blogs/indian-ethnic-wear-online" class="font-semibold underline text-[#800F17]">Indian ethnic wear online guide</a> and <a href="/blogs/buy-silk-sarees-online" class="font-semibold underline text-[#800F17]">silk saree buying guide</a>, or browse our latest <strong>party wear sarees online</strong> directly at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with insured worldwide delivery.
+        Make your next evening celebration truly unforgettable with handpicked silhouettes built for spotlight moments. Discover more styling inspiration in our <a href="/blogs/festival-wear-sarees" class="font-semibold underline text-[#800F17]">festival wear sarees guide</a>, <a href="/blogs/affordable-sarees-online" class="font-semibold underline text-[#800F17]">affordable sarees online collection</a>, and <a href="/blogs/silk-sarees-online" class="font-semibold underline text-[#800F17]">silk sarees online guide</a>, or browse our latest <strong>party wear sarees online</strong> directly at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with insured worldwide delivery.
       </p>
     `,
   },

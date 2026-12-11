@@ -43,6 +43,17 @@ export default function Footer() {
     { label: "Bridal Blouse", href: "/products?cat=bridal-blouse" },
   ];
 
+  const popularGuides = [
+    { label: "Party Wear Sarees Online", href: "/blogs/party-wear-sarees-online" },
+    { label: "Affordable Sarees Online", href: "/blogs/affordable-sarees-online" },
+    { label: "Silk Sarees Online", href: "/blogs/silk-sarees-online" },
+    { label: "Traditional Function Sarees", href: "/blogs/traditional-function-sarees" },
+    { label: "Festival Wear Sarees", href: "/blogs/festival-wear-sarees" },
+    { label: "Bridal Kanchipuram Silk Sarees", href: "/blogs/bridal-kanchipuram-silk-sarees" },
+    { label: "Handloom Silk Sarees", href: "/blogs/handloom-silk-sarees" },
+    { label: "Designer Silk Sarees", href: "/blogs/designer-silk-sarees" },
+  ];
+
   return (
     <footer className="w-full bg-[#800F17] text-[#FAF4EB] border-t border-rose-900/60 mt-auto selection:bg-amber-400 selection:text-[#800F17]">
       <Container className="py-14 sm:py-16">
@@ -174,6 +185,25 @@ export default function Footer() {
                   {item.label}
                 </Link>
                 {idx < popularSearches.length - 1 && (
+                  <span className="mx-2 text-stone-400/50">|</span>
+                )}
+              </span>
+            ))}
+          </div>
+
+          <h4 className="pt-4 text-xs sm:text-[13px] font-bold tracking-[0.2em] uppercase text-amber-200/90">
+            SAREE BUYING GUIDES
+          </h4>
+          <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1.5 text-[11px] sm:text-xs text-stone-200/80 leading-relaxed max-w-5xl mx-auto">
+            {popularGuides.map((guide, idx) => (
+              <span key={guide.href} className="inline-flex items-center">
+                <Link
+                  href={guide.href}
+                  className="hover:text-amber-200 transition-colors"
+                >
+                  {guide.label}
+                </Link>
+                {idx < popularGuides.length - 1 && (
                   <span className="mx-2 text-stone-400/50">|</span>
                 )}
               </span>
