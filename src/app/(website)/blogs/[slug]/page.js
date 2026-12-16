@@ -118,6 +118,7 @@ async function BlogPostContent({ paramsPromise }) {
     {
       "@type": "BlogPosting",
       "@id": `${fullArticleUrl}#article`,
+      url: fullArticleUrl,
       headline: blog.title,
       description: blog.excerpt,
       image: [fullImageUrl],
@@ -126,6 +127,10 @@ async function BlogPostContent({ paramsPromise }) {
       inLanguage: "en-IN",
       articleSection: blog.category,
       wordCount: plainTextWords,
+      about: (blog.tags || []).slice(0, 4).map((tag) => ({
+        "@type": "Thing",
+        name: tag,
+      })),
       spatialCoverage: {
         "@type": "Place",
         name: isChennaiBlog ? "Chennai, Tamil Nadu, India" : "India",
@@ -149,6 +154,10 @@ async function BlogPostContent({ paramsPromise }) {
         "@type": "Organization",
         name: "Thoranam Luxury Saree Boutique",
         url: baseUrl,
+        sameAs: [
+          "https://www.instagram.com/thoranamsarees",
+          "https://www.facebook.com/share/1A7dvCzRpC/",
+        ],
         logo: {
           "@type": "ImageObject",
           url: `${baseUrl}/images/desktop-logo.png`,

@@ -44,14 +44,16 @@ export default function Footer() {
   ];
 
   const popularGuides = [
+    { label: "Designer Silk Sarees", href: "/blogs/designer-silk-sarees" },
+    { label: "Bridal Kanchipuram Silk Sarees", href: "/blogs/bridal-kanchipuram-silk-sarees" },
+    { label: "Buy Silk Sarees Online", href: "/blogs/buy-silk-sarees-online" },
+    { label: "Kanchipuram Silk Sarees", href: "/blogs/kanchipuram-silk-sarees" },
     { label: "Party Wear Sarees Online", href: "/blogs/party-wear-sarees-online" },
     { label: "Affordable Sarees Online", href: "/blogs/affordable-sarees-online" },
     { label: "Silk Sarees Online", href: "/blogs/silk-sarees-online" },
     { label: "Traditional Function Sarees", href: "/blogs/traditional-function-sarees" },
     { label: "Festival Wear Sarees", href: "/blogs/festival-wear-sarees" },
-    { label: "Bridal Kanchipuram Silk Sarees", href: "/blogs/bridal-kanchipuram-silk-sarees" },
     { label: "Handloom Silk Sarees", href: "/blogs/handloom-silk-sarees" },
-    { label: "Designer Silk Sarees", href: "/blogs/designer-silk-sarees" },
   ];
 
   return (

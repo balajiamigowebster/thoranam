@@ -8,6 +8,7 @@ export const BLOG_POSTS = [
     category: "BRIDAL MUHURTHAM & TROUSSEAU",
     readTime: "10 min read",
     publishedAt: "2026-12-08",
+    updatedAt: "2026-12-16",
     author: {
       name: "Thoranam Bridal Studio",
       role: "Master Kanchipuram & Bridal Trousseau Curators",
@@ -170,7 +171,7 @@ export const BLOG_POSTS = [
 
       <h2>Shop Certified Bridal Kanchipuram Silk Sarees at Thoranam</h2>
       <p>
-        Step into your wedding mandapam draped in authentic Tamil weaving excellence crafted to bless generations ahead. Explore Thoranam Boutique's curated collection of <strong>bridal Kanchipuram silk sarees</strong> today at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with personalized video consultations and insured express delivery worldwide.
+        Step into your wedding mandapam draped in authentic Tamil weaving excellence crafted to bless generations ahead. Compare couture reception weaves in our <a href="/blogs/designer-silk-sarees" class="font-semibold underline text-[#800F17]">designer silk sarees guide</a> and review shipping steps in our <a href="/blogs/buy-silk-sarees-online" class="font-semibold underline text-[#800F17]">buy silk sarees online guide</a>, or explore Thoranam Boutique's curated collection of <strong>bridal Kanchipuram silk sarees</strong> today at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with personalized video consultations and insured express delivery worldwide.
       </p>
     `,
   },
@@ -363,6 +364,7 @@ export const BLOG_POSTS = [
     category: "COUTURE SILKS & DESIGNER EDITS",
     readTime: "10 min read",
     publishedAt: "2026-12-07",
+    updatedAt: "2026-12-16",
     author: {
       name: "Thoranam Textile Studio",
       role: "Couture Saree & Bespoke Weave Curators",
@@ -523,7 +525,7 @@ export const BLOG_POSTS = [
 
       <h2>Shop Limited-Edition Designer Silk Sarees at Thoranam</h2>
       <p>
-        Invest in bespoke Indian craftsmanship designed for unforgettable entrances and lifelong admiration. Browse our <a href="/blogs/festival-wear-sarees" class="font-semibold underline text-[#800F17]">festival wear sarees guide</a> and <a href="/blogs/traditional-function-sarees" class="font-semibold underline text-[#800F17]">traditional function sarees collection</a>, or explore our handpicked <strong>designer silk sarees</strong> directly at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with insured worldwide express delivery.
+        Invest in bespoke Indian craftsmanship designed for unforgettable entrances and lifelong admiration. Browse our <a href="/blogs/bridal-kanchipuram-silk-sarees" class="font-semibold underline text-[#800F17]">bridal Kanchipuram silk sarees guide</a>, <a href="/blogs/buy-silk-sarees-online" class="font-semibold underline text-[#800F17]">buy silk sarees online checklist</a>, and <a href="/blogs/festival-wear-sarees" class="font-semibold underline text-[#800F17]">festival wear sarees guide</a>, or explore our handpicked <strong>designer silk sarees</strong> directly at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with insured worldwide express delivery.
       </p>
     `,
   },
@@ -2496,7 +2498,7 @@ export const BLOG_POSTS = [
     category: "BRIDAL PATTU & HERITAGE WEAVES",
     readTime: "10 min read",
     publishedAt: "2026-11-27",
-    updatedAt: "2026-12-09",
+    updatedAt: "2026-12-16",
     author: {
       name: "Thoranam Heritage Weavers Guild",
       role: "Traditional Handloom Conservators",
@@ -2653,9 +2655,14 @@ export const BLOG_POSTS = [
         <li><strong>Professional Dry Clean Only:</strong> Never machine wash or hand-soak your pure silk saree; always choose professional dry cleaning.</li>
       </ul>
 
+      <h2>Color &amp; Blouse Styling for Heritage Kanchipuram Pattu</h2>
+      <p>
+        Choosing the right color pairing and blouse silhouette transforms classic Kanchipuram weaves across every generation. For temple weddings, vibrant vermilion crimson, turmeric mustard, and deep emerald with pure gold borders radiate auspicious warmth, whereas contemporary receptions welcome copper rose gold, wine plum, and pastel pearl hues. Pair heirloom weaves with tailored elbow-length raw silk or delicate <em>aari</em>-embroidered blouses, traditional <em>kasu malai</em> temple necklaces, and fresh jasmine braids.
+      </p>
+
       <h2>Discover Certified Kanchipuram Silk Sarees at Thoranam</h2>
       <p>
-        Whether you are a bride preparing for your sacred muhurtham, a mother curating an heirloom gift, or an admirer of timeless Indian handlooms, explore authentic <a href="/blogs/handloom-silk-sarees" class="font-semibold underline text-[#800F17]">handloom silk sarees</a> and our <a href="/blogs/buy-silk-sarees-online" class="font-semibold underline text-[#800F17]">online silk buying guide</a>, or browse Thoranam Boutique’s handpicked bridal and heritage collection online at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with express doorstep delivery worldwide.
+        Whether you are a bride preparing for your sacred muhurtham, a mother curating an heirloom gift, or an admirer of timeless Indian handlooms, explore authentic <a href="/blogs/handloom-silk-sarees" class="font-semibold underline text-[#800F17]">handloom silk sarees</a>, couture <a href="/blogs/designer-silk-sarees" class="font-semibold underline text-[#800F17]">designer silk sarees</a>, and our <a href="/blogs/buy-silk-sarees-online" class="font-semibold underline text-[#800F17]">online silk buying guide</a>, or browse Thoranam Boutique’s handpicked bridal and heritage collection online at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with express doorstep delivery worldwide.
       </p>
     `,
   },
@@ -2668,7 +2675,7 @@ export const BLOG_POSTS = [
     category: "ONLINE SHOPPING & SILK GUIDE",
     readTime: "10 min read",
     publishedAt: "2026-11-27",
-    updatedAt: "2026-12-09",
+    updatedAt: "2026-12-16",
     author: {
       name: "Thoranam Textile Studio",
       role: "Lead Handloom & Bridal Curators",
@@ -2824,9 +2831,14 @@ export const BLOG_POSTS = [
         <li><strong>Hair &amp; Floral Accents:</strong> A neat low bun adorned with fresh fragrant jasmine (malli poo) or baby's breath flowers complements traditional silk drapes impeccably.</li>
       </ul>
 
+      <h2>Storing &amp; Caring for Silk Sarees Delivered Worldwide</h2>
+      <p>
+        Once your silk drape arrives, unbox and air it in a cool shaded room before storing in an unbleached cotton or soft muslin bag rather than plastic sleeves. Refold heirloom silks along alternate crease lines every four to six months to preserve delicate metallic zari threads, avoid spraying perfumes directly onto borders, and rely strictly on experienced silk dry cleaners for lasting brilliance.
+      </p>
+
       <h2>Begin Your Handloom Journey Today</h2>
       <p>
-        Experience the joy of handloom luxury delivered right to your doorstep. Compare regional weaves in our <a href="/blogs/silk-sarees-online" class="font-semibold underline text-[#800F17]">silk sarees online encyclopedia</a> and <a href="/blogs/handloom-silk-sarees" class="font-semibold underline text-[#800F17]">handloom silk sarees guide</a>, or browse our exclusive collection to <strong>buy silk sarees online</strong> at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> and celebrate the enduring majesty of authentic Indian heritage.
+        Experience the joy of handloom luxury delivered right to your doorstep. Compare regional weaves in our <a href="/blogs/silk-sarees-online" class="font-semibold underline text-[#800F17]">silk sarees online encyclopedia</a>, <a href="/blogs/bridal-kanchipuram-silk-sarees" class="font-semibold underline text-[#800F17]">bridal Kanchipuram silk sarees guide</a>, and <a href="/blogs/handloom-silk-sarees" class="font-semibold underline text-[#800F17]">handloom silk sarees guide</a>, or browse our exclusive collection to <strong>buy silk sarees online</strong> at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> and celebrate the enduring majesty of authentic Indian heritage.
       </p>
     `,
   },
