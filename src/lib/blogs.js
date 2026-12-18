@@ -1,5 +1,184 @@
 export const BLOG_POSTS = [
   {
+    slug: "cotton-silk-sarees-online",
+    title: "Cotton Silk Sarees Online: Banarasi, Chanderi & Mangalagiri Handloom Guide",
+    seoTitle: "Cotton Silk Sarees Online | Banarasi & Chanderi - Thoranam",
+    seoDescription:
+      "Shop cotton silk sarees online at Thoranam Boutique. Discover breathable Banarasi, Chanderi & Mangalagiri silk-cotton drapes with worldwide shipping.",
+    category: "SILK COTTON BLENDS & DAILY LUXURY",
+    readTime: "10 min read",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    author: {
+      name: "Thoranam Textile Studio",
+      role: "Handloom & Silk-Cotton Weave Curators",
+    },
+    image: "/images/blogs/cotton-silk-sarees-online.jpg",
+    imageAlt: "Cotton Silk Sarees Online - Poised Indian woman in a dusty-rose pink cotton silk saree with gold temple border beside sage, blue, and ivory cotton silk sarees",
+    product: {
+      id: 65,
+      url: "https://thoranam.co/products",
+      title: "Pastel & Temple Zari Cotton Silk Saree Collection",
+      price: "₹ 2,499.00 - ₹ 12,999.00",
+      category: "Cotton Silk Sarees Online",
+      color: "Dusty Rose, Sage Mint, Powder Blue, Ivory Gold & Mocha",
+      fabric: "Pure Mulberry Silk Warp & Combed Natural Cotton Weft with Tested Zari",
+      inStock: true,
+    },
+    excerpt:
+      "Experience featherweight radiance with curated cotton silk sarees online from Thoranam Boutique. Explore breathable Banarasi silk-cottons, sheer Chanderi weaves, and Mangalagiri temple-border drapes crafted for workwear, pujas, and warm-weather celebrations.",
+    tags: [
+      "Cotton Silk Sarees Online",
+      "Silk Cotton Sarees Online",
+      "Banarasi Cotton Silk Sarees",
+      "Chanderi Cotton Silk Sarees",
+      "Mangalagiri Silk Cotton Sarees",
+      "Lightweight Silk Cotton Sarees",
+      "Pastel Cotton Silk Sarees",
+      "Office Wear Silk Cotton Sarees",
+      "Summer Festive Sarees Online",
+      "Handloom Silk Cotton Sarees",
+      "Pure Silk Cotton Sarees",
+      "Thoranam Cotton Silk Boutique",
+    ],
+    faqs: [
+      {
+        question: "What makes cotton silk sarees so comfortable compared to pure heavy silk?",
+        answer:
+          "Cotton silk sarees weave a luminous pure mulberry silk warp together with a fine, breathable natural cotton weft. This structural blend delivers silk's soft metallic glow and crisp pleat hold while permitting continuous air circulation—keeping you cool and comfortable across warm ceremonies and long workdays.",
+      },
+      {
+        question: "Which regional cotton silk weaves are most popular when shopping online?",
+        answer:
+          "Leading varieties include Banarasi silk cottons with floral diamond jaal motifs, sheer gossamer Chanderi cotton-silks from Madhya Pradesh, crisp Mangalagiri silk-cottons with Nizam borders, Gadwal kuttu-border blends, and Maheshwari striped reversible-border drapes.",
+      },
+      {
+        question: "Where can I buy authentic cotton silk sarees online with verified quality?",
+        answer:
+          "You can shop authentic, direct-from-weaver cotton silk sarees online at Thoranam Boutique (https://thoranam.co), where every drape is photographed under natural daylight, checked for silk-to-cotton yarn balance and tested zari finishing, and shipped worldwide.",
+      },
+      {
+        question: "Are cotton silk sarees suitable for weddings, receptions, and office wear?",
+        answer:
+          "Yes. Pastel dusty-rose, sage, and ivory cotton silk weaves with refined temple borders look effortlessly poised at daytime corporate conferences, morning wedding pujas, Grihapravesham ceremonies, and destination garden receptions.",
+      },
+      {
+        question: "How should I wash and maintain pure cotton silk sarees?",
+        answer:
+          "Because cotton silk combines delicate mulberry silk filaments with natural cotton and metallic zari, professional dry cleaning is recommended for the first few washes and for heavy zari-bordered pieces. Store wrapped in unbleached muslin away from harsh sunlight and direct perfumes.",
+      },
+    ],
+    content: `
+      <h2>The Best of Both Worlds: Breathable Silk-Cotton Luxury</h2>
+      <p>
+        Every saree lover eventually faces a familiar wardrobe dilemma: pure bridal silk radiates royal shimmer yet can feel warm during sunny afternoon ceremonies, while everyday plain cotton keeps you cool yet lacks festive luminosity. Enter the textile genius of silk-cotton blends. By combining a lustrous mulberry silk warp with a crisp, airy cotton weft, <strong>cotton silk sarees online</strong> deliver effortless elegance tailored for modern Indian climates and active schedules.
+      </p>
+      <p>
+        At <strong>Thoranam Boutique</strong>, our handloom curation celebrates subtle pastel palettes—dusty rose pink, sage green, powder sky blue, ivory cream, and earthy mocha—framed by classic temple spires and delicate zari edges. Whether dressing for an executive presentation, a morning temple puja, or a summer engagement brunch, exploring <strong>cotton silk sarees online</strong> unlocks featherlight versatility with unmistakable artisan grace.
+      </p>
+
+      <h2>4 Iconic Cotton Silk Weaves Across India</h2>
+      <p>
+        India's weaving clusters each put a distinct regional signature on silk-cotton craftsmanship:
+      </p>
+
+      <h3>1. Banarasi Silk Cotton (Varanasi)</h3>
+      <p>
+        Woven with delicate floral diamond jaal, leafy creepers, and antique gold zari borders—as showcased in our <a href="/blogs/heritage-gold-banaras-silk-cotton-saree" class="font-semibold underline text-[#800F17]">Heritage Gold Banaras Silk Cotton Saree</a>—Banarasi silk-cotton captures Mughal court elegance without heavy brocade bulk.
+      </p>
+
+      <h3>2. Chanderi Cotton Silk (Madhya Pradesh)</h3>
+      <p>
+        Renowned for gossamer translucence and delicate coin or floral <em>butis</em> scattered across pastel fields, Chanderi drapes float effortlessly around the silhouette, making them favorites for daytime garden celebrations and festive summer pujas.
+      </p>
+
+      <h3>3. Mangalagiri &amp; Gadwal Cotton Silks (Andhra &amp; Telangana)</h3>
+      <p>
+        Featuring high-count combed cotton blended with lustrous silk threads and signature metallic Nizam or Korvai temple borders, Mangalagiri weaves hold razor-sharp waist pleats cleanly from morning meetings through evening gatherings.
+      </p>
+
+      <h3>4. Maheshwari &amp; Soft Pastel Temple Weaves</h3>
+      <p>
+        Inspired by Narmada riverfront fort architecture, Maheshwari silk-cottons showcase clean geometric <em>leheriya</em> or <em>chameli</em> borders, offering understated refinement alongside breathable everyday ease.
+      </p>
+
+      <h2>Comparing Pure Cotton, Cotton Silk &amp; Heavy Pure Silk</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Textile Attribute</th>
+            <th>Pure Handloom Cotton</th>
+            <th>Cotton Silk Blend (Thoranam)</th>
+            <th>Heavy 3-Ply Bridal Silk</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Luster &amp; Sheen</strong></td>
+            <td>Matte organic finish</td>
+            <td>Soft jewel-like satin glow</td>
+            <td>High ceremonial metallic radiance</td>
+          </tr>
+          <tr>
+            <td><strong>Tropical Breathability</strong></td>
+            <td>Maximum airflow</td>
+            <td>High breathability with crisp fall</td>
+            <td>Best suited for cooler venues</td>
+          </tr>
+          <tr>
+            <td><strong>Pleat Retention</strong></td>
+            <td>Crisp (benefits from light starch)</td>
+            <td>Naturally structured all-day hold</td>
+            <td>Architectural heavyweight precision</td>
+          </tr>
+          <tr>
+            <td><strong>Best Occasions</strong></td>
+            <td>Daily office &amp; casual wear</td>
+            <td>Daytime pujas, work, festive &amp; travel</td>
+            <td>Main bridal muhurtham &amp; grand weddings</td>
+          </tr>
+          <tr>
+            <td><strong>Price Accessibility</strong></td>
+            <td>Budget-friendly daily staple</td>
+            <td>Mid-range accessible luxury</td>
+            <td>Heirloom investment tier</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>5 Smart Checks Before Buying Silk-Cotton Drapes Digitally</h2>
+      <ol>
+        <li><strong>Check Warp-and-Weft Composition:</strong> Confirm authentic natural silk warp paired with combed cotton weft—avoid synthetic "art silk cotton" polyester imitations that trap body heat.</li>
+        <li><strong>Inspect Temple Border &amp; Zari Detailing:</strong> Look closely at natural-light photos to verify clean tested zari weaving rather than printed metallic foil stripes.</li>
+        <li><strong>Evaluate Drape Opacity &amp; Weight:</strong> Chanderi silk-cotton feels sheer and ethereal, while Banarasi and Mangalagiri blends offer firmer, opaque coverage ideal for corporate settings.</li>
+        <li><strong>Verify Included Blouse Fabric:</strong> Ensure every drape comes with a coordinated 80cm to 1-meter unstitched blouse length matched cleanly to the border tone.</li>
+        <li><strong>Compare Pure Silk &amp; Cotton Alternatives:</strong> Browse our <a href="/blogs/best-handmade-cotton-sarees-for-women" class="font-semibold underline text-[#800F17]">handmade cotton sarees guide</a> and <a href="/blogs/silk-sarees-online" class="font-semibold underline text-[#800F17]">silk sarees online encyclopedia</a> to pick the exact yarn balance for your climate.</li>
+      </ol>
+
+      <h2>Effortless Styling Ideas for Pastel &amp; Festive Silk-Cottons</h2>
+      <ul>
+        <li><strong>Corporate &amp; Academic Poise:</strong> Style dusty-rose or powder-blue cotton silk drapes with a tailored elbow-length matching blouse, minimalist pearl studs, and structured neutral pumps.</li>
+        <li><strong>Daytime Puja &amp; Grihapravesham:</strong> Pair ivory-gold or sage green weaves with antique matte gold chokers, sleek gold bangles, and fresh jasmine flowers tucked into a low bun.</li>
+        <li><strong>Travel-Friendly Wedding Guest Looks:</strong> Fold lightweight cotton-silks neatly inside cabin luggage for destination brunches and haldi mornings—resisting deep transit wrinkles far better than heavy starched cottons.</li>
+      </ul>
+
+      <h2>Seasonal Pastel Palettes for Summer &amp; Monsoon Wardrobes</h2>
+      <p>
+        Silk-cotton weaves come alive in luminous, daylight-friendly shades that heavy bridal brocades rarely explore. Dusty rose pink, misty sage green, powder sky blue, warm almond ivory, and champagne taupe create calm elegance under bright morning sunlight without looking harsh or overly formal. Because natural cotton fibers absorb soft botanical tints deeply while mulberry warp adds a subtle pearl sheen, pastel silk-cotton borders flatter diverse skin tones effortlessly across corporate meetings, festive brunches, and intimate family pujas throughout the year.
+      </p>
+
+      <h2>Simple Care Rules to Preserve Silk-Cotton Luster</h2>
+      <p>
+        Treat your hybrid weaves gently so both silk glow and cotton crispness endure for years. Always air out your saree in shade after wearing before folding. Entrust zari-bordered pieces to reliable silk dry cleaners—especially for initial cleans—and never wring or soak dyed borders in hot water. Store individual drapes wrapped cleanly inside unbleached cotton muslin bags away from direct sunlight and alcohol-based perfumes.
+      </p>
+
+      <h2>Shop Curated Cotton Silk Sarees Online at Thoranam</h2>
+      <p>
+        Elevate everyday elegance and warm-weather celebrations with handloom craftsmanship designed for effortless comfort. Explore budget-friendly staples in our <a href="/blogs/affordable-sarees-online" class="font-semibold underline text-[#800F17]">affordable sarees online guide</a>, or browse Thoranam Boutique's curated <strong>cotton silk sarees online</strong> today at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with insured express shipping worldwide.
+      </p>
+    `,
+  },
+  {
     slug: "bridal-kanchipuram-silk-sarees",
     title: "Bridal Kanchipuram Silk Sarees: Muhurtham Korvai Pattu, Zari & Trousseau Guide",
     seoTitle: "Bridal Kanchipuram Silk Sarees | Muhurtham Pattu - Thoranam",
