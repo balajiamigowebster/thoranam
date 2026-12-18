@@ -1,5 +1,178 @@
 export const BLOG_POSTS = [
   {
+    slug: "bridal-silk-sarees-online",
+    title: "Bridal Silk Sarees Online: Kanchipuram, Banarasi & Paithani Trousseau Guide",
+    seoTitle: "Bridal Silk Sarees Online | Pure Wedding Pattu - Thoranam",
+    seoDescription:
+      "Shop bridal silk sarees online at Thoranam Boutique. Explore Silk Mark certified Kanchipuram, Banarasi & Paithani wedding drapes with global delivery.",
+    category: "BRIDAL SILK TROUSSEAU & SHOPPING",
+    readTime: "10 min read",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    author: {
+      name: "Thoranam Bridal Studio",
+      role: "Bridal Silk & Wedding Trousseau Curators",
+    },
+    image: "/images/blogs/bridal-silk-sarees-online.jpg",
+    imageAlt: "Bridal Silk Sarees Online - Plum wine Banarasi floral zari bridal silk saree folded beside an antique pearl-gold bangle and jasmine buds",
+    product: {
+      id: 72,
+      url: "https://thoranam.co/products",
+      title: "Heirloom Pan-Indian Bridal Silk Saree Collection",
+      price: "₹ 12,500.00 - ₹ 48,000.00",
+      category: "Bridal Silk Sarees Online",
+      color: "Wine Plum, Bridal Crimson, Emerald Gold & Royal Magenta",
+      fabric: "100% Pure Mulberry, Katan & Korvai Silk with Certified Pure/Tested Zari",
+      inStock: true,
+    },
+    excerpt:
+      "Curate your dream wedding trousseau with certified bridal silk sarees online from Thoranam Boutique. Compare Kanchipuram Korvai pattu, Banarasi Katan brocades, Paithani weaves, and live video shopping with insured worldwide delivery.",
+    tags: [
+      "Bridal Silk Sarees Online",
+      "Buy Bridal Silk Sarees Online",
+      "Wedding Silk Sarees Online",
+      "Banarasi Bridal Silk Sarees",
+      "Kanchipuram Bridal Silk Sarees",
+      "Paithani Bridal Sarees Online",
+      "Pure Zari Bridal Sarees",
+      "Indian Bridal Trousseau Online",
+      "Reception Silk Sarees Online",
+      "Muhurtham Pattu Sarees Online",
+      "Silk Mark Bridal Sarees",
+      "Thoranam Bridal Collection",
+    ],
+    faqs: [
+      {
+        question: "How can brides safely shop for bridal silk sarees online without visiting a showroom?",
+        answer:
+          "Choose curated heritage boutiques like Thoranam (https://thoranam.co) that offer numbered Silk Mark India tags, unedited natural-daylight close-ups of weave seams and zari borders, live WhatsApp video previews, and insured tracked delivery worldwide.",
+      },
+      {
+        question: "Which Indian silk saree weaves are best for a complete bridal trousseau?",
+        answer:
+          "Most brides blend multiple regional weaves across ceremonies: 3-ply Kanchipuram Korvai pattu for the sacred muhurtham, Banarasi Katan floral brocade for the sangeet or evening reception, Maharashtra Paithani or Gadwal kuttu silk for family rituals, and soft Arani silks for post-wedding visits.",
+      },
+      {
+        question: "How far in advance should NRI and local brides order bridal silk sarees online?",
+        answer:
+          "Order wedding drapes at least 6 to 10 weeks before your ceremony date. That leaves comfortable breathing room for insured international courier transit, custom blouse measurements, hand-worked aari embroidery, and final drape fittings.",
+      },
+      {
+        question: "What differentiates pure zari from tested zari on wedding silk sarees?",
+        answer:
+          "Pure zari wraps pure silver electroplated with genuine 24k gold around a silk core for lifetime heirloom preservation, while tested zari electroplates gold/silver over fine copper wire to deliver authentic metallic warmth at a more accessible budget.",
+      },
+      {
+        question: "Does Thoranam deliver bridal silk sarees internationally with protective packaging?",
+        answer:
+          "Yes. Thoranam Boutique ships wedding sarees wrapped inside protective acid-free tissue and breathable cotton pouches across India, the USA, UK, Canada, Australia, Singapore, Malaysia, and the UAE with door-to-door tracking.",
+      },
+    ],
+    content: `
+      <h2>Curating Your Wedding Trousseau Digitally with Confidence</h2>
+      <p>
+        Planning an Indian wedding today often spans cities, time zones, and packed work schedules. Yet choosing the centerpiece of your wedding look should feel joyful rather than rushed beneath harsh mall lights. Exploring <strong>bridal silk sarees online</strong> lets modern brides, mothers, and families compare India's finest regional handlooms quietly from home—studying real daylight hues, zari craftsmanship, and weave provenance before making an heirloom investment.
+      </p>
+      <p>
+        At <strong>Thoranam Boutique</strong>, our digital bridal lounge brings together master-woven treasures across Tamil Nadu, Varanasi, and Maharashtra. Backed by direct artisan sourcing and transparent fabric disclosures, shopping for <strong>bridal silk sarees online</strong> offers showroom-level intimacy alongside effortless global convenience.
+      </p>
+
+      <h2>4 Iconic Wedding Silk Traditions to Explore for Your Big Day</h2>
+      <p>
+        Every Indian ceremony celebrates distinct textures, zari motifs, and color harmonies:
+      </p>
+
+      <h3>1. Kanchipuram Korvai Pattu (South Indian Muhurtham Royalty)</h3>
+      <p>
+        Handwoven from heavy 3-ply twisted mulberry silk (<em>murukku pattu</em>), <a href="/blogs/bridal-kanchipuram-silk-sarees" class="font-semibold underline text-[#800F17]">bridal Kanchipuram silk sarees</a> interlock contrasting borders seamlessly by hand—anchoring crisp temple pleats from morning rituals through family portraits.
+      </p>
+
+      <h3>2. Banarasi Katan &amp; Kadwa Floral Brocades (Varanasi)</h3>
+      <p>
+        Rich wine plum, vermilion crimson, and emerald Banarasi brocades woven with golden leafy <em>bel</em> and paisley borders gleam effortlessly at sangeets, evening receptions, and North-South fusion weddings without heavy metallic stiffness.
+      </p>
+
+      <h3>3. Paithani &amp; Gadwal Heritage Weaves</h3>
+      <p>
+        Maharashtra's iconic Paithani peacock pallus and Telangana's lightweight Gadwal kuttu-bordered silks offer jewel-toned contrast ideal for engagements, <em>mehendi</em> ceremonies, and intimate family blessings.
+      </p>
+
+      <h3>4. Liquid Tissue &amp; Couture Reception Drapes</h3>
+      <p>
+        Brides seeking luminous evening silhouettes can explore sculpted metallic organzas and illustrated Kalamkari silks featured in our <a href="/blogs/designer-silk-sarees" class="font-semibold underline text-[#800F17]">designer silk sarees guide</a>.
+      </p>
+
+      <h2>Bridal Silk Comparison: Matching Weave to Ceremony</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Wedding Event</th>
+            <th>Recommended Silk Weave</th>
+            <th>Ideal Color Palette</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Engagement / Sangeet</strong></td>
+            <td>Banarasi Katan or Tissue Silk</td>
+            <td>Wine Plum, Rose Copper &amp; Champagne</td>
+          </tr>
+          <tr>
+            <td><strong>Haldi / Vratham Morning</strong></td>
+            <td>Light Kanchipuram Temple Silk</td>
+            <td>Turmeric Mustard, Mango &amp; Coral</td>
+          </tr>
+          <tr>
+            <td><strong>Main Muhurtham Vows</strong></td>
+            <td>3-Ply Korvai Pure Zari Pattu</td>
+            <td>Kumkum Crimson, Maroon &amp; Emerald</td>
+          </tr>
+          <tr>
+            <td><strong>Evening Reception</strong></td>
+            <td>Kadwa Brocade or Couture Kalamkari</td>
+            <td>Royal Sapphire, Midnight Plum &amp; Gold</td>
+          </tr>
+          <tr>
+            <td><strong>Post-Wedding Rituals</strong></td>
+            <td>Arani Soft Silk or Gadwal Kuttu</td>
+            <td>Peacock Blue, Peach &amp; Dusty Rose</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>5 Verification Steps Before Finalizing Your Wedding Order</h2>
+      <ol>
+        <li><strong>Confirm Silk Mark Certification:</strong> Genuine pure wedding silks carry an official Silk Mark India hologram verifying 100% natural mulberry or katan silk yarn.</li>
+        <li><strong>Book a Live Daylight Video Preview:</strong> Examine how metallic zari and deep wine or crimson hues shift under natural light before confirming dispatch.</li>
+        <li><strong>Verify Unstitched Blouse Measurements:</strong> Confirm 80cm to 1 meter of matching or contrast blouse yardage so tailors have ample fabric for elbow-length <em>aari</em> sleeves.</li>
+        <li><strong>Check Handloom Border Seams:</strong> Real pit-loom silks reveal neat interlocking stitches along borders rather than glued edges—detailed further in our <a href="/blogs/buy-silk-sarees-online" class="font-semibold underline text-[#800F17]">buy silk sarees online checklist</a>.</li>
+        <li><strong>Compare Seasonal Arrivals:</strong> Browse fresh color harmonies inside our <a href="/blogs/latest-traditional-silk-saree-designs" class="font-semibold underline text-[#800F17]">latest traditional silk saree designs edit</a> before locking your trousseau colors.</li>
+      </ol>
+
+      <h2>Coordinating Jewellery, Blouses &amp; Post-Wedding Storage</h2>
+      <ul>
+        <li><strong>Heirloom Gold &amp; Pearl Layering:</strong> Pair deep wine-plum Banarasi silks with antique pearl-gold bangles and uncut polki chokers, while crimson Kanchipuram weaves shine alongside traditional <em>kasu malai</em> temple necklaces.</li>
+        <li><strong>Blouse Tailoring Balance:</strong> Choose structured sweetheart, boat, or jewel necklines with delicate border piping along elbow sleeves so heavy necklaces rest smoothly.</li>
+        <li><strong>Archival Muslin Preservation:</strong> Air out wedding silks indoors after celebrations, wrap individually inside unbleached cotton muslin bags away from plastic covers, and refold every few months to keep zari supple.</li>
+      </ul>
+
+      <h2>Trousseau Budgeting &amp; Pure vs. Tested Zari Selection</h2>
+      <p>
+        Allocating a wedding trousseau budget thoughtfully ensures every ceremony shines without financial strain. Reserve your primary pure silver-gold zari budget for the sacred muhurtham saree, where close-up rituals and family heirlooms demand generational durability. For sangeet nights, pre-wedding haldi pujas, and cousin gifting, tested-zari Banarasi brocades and lightweight Gadwal silks provide authentic metallic luster and crisp handloom structure at half the cost, allowing you to invest simultaneously in tailored hand-embroidered blouses and versatile temple jewellery.
+      </p>
+
+      <h2>International Shipping &amp; Customs Checklist for NRI Brides</h2>
+      <p>
+        Overseas brides ordering wedding weaves to the USA, UK, Canada, Australia, or Singapore should place orders at least eight weeks ahead of wedding dates. Verify moisture-sealed muslin packaging, request digital high-resolution daylight swatches before dispatch, confirm custom tailoring timelines locally, and track insured express air courier shipments cleanly from weaver workshop to doorstep.
+      </p>
+
+      <h2>Shop Certified Bridal Silk Sarees Online at Thoranam</h2>
+      <p>
+        Begin your lifelong heirloom story in authentic Indian handloom mastery. Explore regional weaves in our <a href="/blogs/kanchipuram-silk-sarees" class="font-semibold underline text-[#800F17]">Kanchipuram silk sarees guide</a>, or browse Thoranam Boutique's curated <strong>bridal silk sarees online</strong> today at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with personalized consultations and insured global delivery.
+      </p>
+    `,
+  },
+  {
     slug: "latest-traditional-silk-saree-designs",
     title: "Latest Traditional Silk Saree Designs: Trending Pattu Borders, Colors & Weaves",
     seoTitle: "Latest Traditional Silk Saree Designs | New Pattu - Thoranam",
