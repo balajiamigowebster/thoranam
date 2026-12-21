@@ -1,5 +1,178 @@
 export const BLOG_POSTS = [
   {
+    slug: "lightweight-soft-silk-sarees",
+    title: "Lightweight Soft Silk Sarees: Arani, Mysore & Borderless Pattu Guide",
+    seoTitle: "Lightweight Soft Silk Sarees | Pure Arani Silk - Thoranam",
+    seoDescription:
+      "Shop lightweight soft silk sarees at Thoranam Boutique. Explore fluid two-ply Arani silk, Mysore crepe & borderless pattu drapes with global shipping.",
+    category: "SOFT SILKS & EFFORTLESS DRAPES",
+    readTime: "10 min read",
+    publishedAt: "2026-12-21",
+    updatedAt: "2026-12-21",
+    author: {
+      name: "Thoranam Heritage Weavers Guild",
+      role: "Soft Silk & Contemporary Handloom Curators",
+    },
+    image: "/images/blogs/lightweight-soft-silk-sarees.jpg",
+    imageAlt: "Lightweight Soft Silk Sarees - Smiling Indian woman wearing a supple royal blue checked soft silk saree with magenta gold border and fresh jasmine",
+    product: {
+      id: 82,
+      url: "https://thoranam.co/products",
+      title: "Buttery Two-Ply Arani & Kanchipuram Soft Silk Collection",
+      price: "₹ 4,499.00 - ₹ 18,500.00",
+      category: "Lightweight Soft Silk Sarees",
+      color: "Royal Cobalt & Magenta, Dusty Rose, Lavender Plum & Mint",
+      fabric: "100% Pure 2-Ply Degummed Mulberry Silk (Silk Mark Certified)",
+      inStock: true,
+    },
+    excerpt:
+      "Enjoy pure silk luxury without heavy stiffness with lightweight soft silk sarees from Thoranam Boutique. Explore buttery two-ply Arani weaves, fluid Mysore crepes, borderless checks, and effortless styling for bridesmaids and all-day festivities.",
+    tags: [
+      "Lightweight Soft Silk Sarees",
+      "Soft Silk Sarees Online",
+      "Light Weight Pure Silk Sarees",
+      "Arani Soft Silk Sarees",
+      "Kanchipuram Soft Silk Sarees",
+      "Borderless Soft Silk Sarees",
+      "Mysore Soft Silk Sarees",
+      "Bridesmaid Soft Silk Sarees",
+      "Daily Festive Soft Silk",
+      "Easy Drape Pure Silk Sarees",
+      "Silk Mark Soft Silk Sarees",
+      "Thoranam Soft Silk Boutique",
+    ],
+    faqs: [
+      {
+        question: "What makes lightweight soft silk sarees feel so supple and comfortable compared to regular pattu?",
+        answer:
+          "Lightweight soft silk sarees are woven using finer two-ply degummed mulberry silk yarns without heavy starch sizing or dense metallic weft across the body. This leaves the drape buttery-soft, airy against skin, and free from shoulder fatigue across long weddings and receptions.",
+      },
+      {
+        question: "Which regional Indian looms produce the finest lightweight soft silk sarees?",
+        answer:
+          "Arani and Kanchipuram in Tamil Nadu lead South India's pure two-ply soft silk looms (including borderless and checked soft silks), while Mysore in Karnataka is famed for fluid crepe silks and Dharmavaram weaves rich dual-tone soft pattu drapes.",
+      },
+      {
+        question: "How heavy is a pure soft silk saree compared to bridal Korvai Kanchipuram silk?",
+        answer:
+          "A traditional bridal Korvai Kanchipuram pattu typically weighs 750 to 1,000+ grams due to 3-ply twisted yarn and dense gold zari, whereas lightweight soft silk sarees weigh around 450 to 620 grams—delivering pure mulberry sheen with roughly half the weight.",
+      },
+      {
+        question: "Are lightweight soft silk sarees suitable for bridesmaids, wedding receptions, and travel?",
+        answer:
+          "Yes. Their smooth fall, compact foldability inside carry-on luggage, and effortless pleating make soft silks top favorites for bridesmaids, mothers of the bride, destination weddings, Navratri evenings, and formal festive dinners.",
+      },
+      {
+        question: "How should I care for and store pure lightweight soft silk sarees?",
+        answer:
+          "Air your soft silk drape in shade for two hours after wearing, avoid spraying perfumes directly onto tested zari borders, rely strictly on experienced silk dry cleaners, and store each piece wrapped in breathable unbleached muslin cloth away from direct sunlight.",
+      },
+    ],
+    content: `
+      <h2>Buttery Pure Silk Without the Weight: Supple Mulberry Luxury</h2>
+      <p>
+        Many women adore the unmistakable glow of genuine mulberry silk yet hesitate before wearing heavy ceremonial pattu across eight-hour weddings, humid evening receptions, or long work celebrations. Fortunately, pure silk does not have to feel rigid or cumbersome. Woven from finer two-ply threads with minimal starch and graceful weft spacing, <strong>lightweight soft silk sarees</strong> deliver authentic silk radiance paired with cloud-like movement and effortless comfort.
+      </p>
+      <p>
+        At <strong>Thoranam Boutique</strong>, our handloom collection highlights vibrant cobalt-and-magenta checks, pastel rose-gold hues, and sleek borderless silhouettes designed specifically for modern movement. Whether you are a bridesmaid dancing at a sangeet or a guest traveling across cities, curated <strong>lightweight soft silk sarees</strong> make pure mulberry luxury delightfully wearable.
+      </p>
+
+      <h2>4 Iconic Soft Silk Styles Loved Across India</h2>
+      <p>
+        Today's looms craft soft silk drapes in distinct structural finishes tailored for varied personalities and events:
+      </p>
+
+      <h3>1. Arani &amp; Kanchipuram Two-Ply Soft Silk</h3>
+      <p>
+        Woven by master artisans across Tamil Nadu using degummed two-ply mulberry silk, these classics eliminate stiff zari bulk across the body while preserving rich woven <em>buttas</em>, fine gold <em>katam</em> checks, and luminous temple or contrast borders.
+      </p>
+
+      <h3>2. Minimalist Borderless &amp; Zari-Selvedge Drapes</h3>
+      <p>
+        Instead of wide four-inch borders, modern borderless soft silks finish with slender woven metallic edges, allowing the fluid body hue to elongate your frame—a favorite look for cocktail receptions and contemporary styling.
+      </p>
+
+      <h3>3. Fluid Mysore Crepe Silk</h3>
+      <p>
+        Renowned for high-twist crepe texture and liquid fall, Mysore soft silks resist deep creasing in transit and hug the silhouette smoothly—making them dependable companions for international conferences and formal dinners explored in our <a href="/blogs/silk-sarees-online" class="font-semibold underline text-[#800F17]">silk sarees online encyclopedia</a>.
+      </p>
+
+      <h3>4. Dual-Tone Shot-Color Soft Pattu</h3>
+      <p>
+        By weaving contrasting warp and weft threads—such as cobalt blue crossed with magenta or emerald crossed with copper—shot-color soft silks shimmer dynamically as you walk beneath warm evening lights.
+      </p>
+
+      <h2>Soft Silk vs. Heavy Kanchipuram vs. Cotton Silk</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Lightweight Soft Silk (Thoranam)</th>
+            <th>Heavy 3-Ply Bridal Pattu</th>
+            <th>Lightweight Cotton Silk</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Fiber &amp; Ply</strong></td>
+            <td>100% Pure 2-Ply Degummed Silk</td>
+            <td>100% 3-Ply Twisted Mulberry Silk</td>
+            <td>Silk Warp + Natural Cotton Weft</td>
+          </tr>
+          <tr>
+            <td><strong>Typical Weight</strong></td>
+            <td>450g – 620g</td>
+            <td>780g – 1,050g</td>
+            <td>320g – 480g</td>
+          </tr>
+          <tr>
+            <td><strong>Drape &amp; Fall</strong></td>
+            <td>Buttery, fluid &amp; effortlessly supple</td>
+            <td>Architectural, stiff temple structure</td>
+            <td>Crisp, airy &amp; breathable</td>
+          </tr>
+          <tr>
+            <td><strong>Best Occasions</strong></td>
+            <td>Receptions, bridesmaids &amp; festivals</td>
+            <td>Main bridal muhurtham vows</td>
+            <td>Summer office wear &amp; morning pujas</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>5 Easy Styling &amp; Draping Tips for Supple Pure Silks</h2>
+      <ol>
+        <li><strong>Use a Soft Satin or Cotton-Lycra Underskirt:</strong> Fluid two-ply silk glides most smoothly over tailored petticoats that keep pleats tidy around the ankles without bunching.</li>
+        <li><strong>Experiment with Open Pallu Drapes:</strong> Lightweight soft silks look effortless worn with an open pleated-free pallu over the arm, highlighting rich border checks and temple motifs.</li>
+        <li><strong>Contrast Your Blouse Texture:</strong> Pair cobalt-and-magenta checked weaves with an elbow-length magenta brocade or tailored raw silk blouse—avoiding bulky padding so the drape rests sleekly.</li>
+        <li><strong>Balance Heritage &amp; Modern Jewellery:</strong> Style rich jewel tones with layered antique gold <em>kasu malai</em> chains and fresh jasmine, or opt for delicate South Sea pearl drops with pastel soft silks.</li>
+        <li><strong>Compare Hybrid Light Options:</strong> If packing for peak tropical heat or daily commutes, browse our <a href="/blogs/lightweight-cotton-silk-sarees" class="font-semibold underline text-[#800F17]">lightweight cotton silk sarees guide</a> alongside our <a href="/blogs/party-wear-sarees-online" class="font-semibold underline text-[#800F17]">party wear sarees online edit</a>.</li>
+      </ol>
+
+      <h2>Why Bridesmaids &amp; Frequent Travelers Love Supple Silk</h2>
+      <p>
+        Organizing synchronized bridesmaid looks or packing three sarees into one carry-on suitcase becomes effortless with pure soft silk. Unlike heavily starched fabrics that demand steaming before every wear, degummed two-ply silk relaxes naturally on a hanger overnight. Its forgiving drape flatters diverse heights and body types without flaring at the waist—making <strong>lightweight soft silk sarees</strong> equally popular among college graduates, working executives, and mothers hosting long wedding weekends.
+      </p>
+
+      <h2>Daytime vs. Evening Color Choices for Supple Silk Drapes</h2>
+      <p>
+        Matching hue intensity to the hour of celebration ensures every photograph looks radiant. For morning engagements, naming ceremonies, and sunlit brunches, soft rose gold, lavender plum, seafoam mint, and ivory silk with muted champagne zari create gentle luminosity without overwhelming bright natural light. For evening sangeets, wedding receptions, and Diwali dinners, deep cobalt blue, ruby magenta, forest emerald, and wine dual-tones catch chandelier light vividly—pairing effortlessly with antique temple necklaces or sleek pearl-gold chokers.
+      </p>
+
+      <h2>Preserving Pure Soft Silk &amp; Zari for Decades</h2>
+      <ul>
+        <li><strong>Silk Mark Verification:</strong> Always confirm genuine Silk Mark India certification so you invest in pure mulberry silk rather than synthetic satin blends—further detailed in our <a href="/blogs/buy-silk-sarees-online" class="font-semibold underline text-[#800F17]">buy silk sarees online checklist</a>.</li>
+        <li><strong>Dry Clean Exclusively:</strong> Entrust fine soft silk exclusively to experienced dry cleaners; home soaking can relax natural degummed sheen unevenly.</li>
+        <li><strong>Breathable Muslin Storage:</strong> Wrap each drape individually inside unbleached cotton muslin bags, refolding every four to six months to protect woven zari lines from permanent creasing.</li>
+      </ul>
+
+      <h2>Shop Lightweight Soft Silk Sarees at Thoranam Boutique</h2>
+      <p>
+        Experience pure mulberry richness engineered for effortless all-day grace. Explore timeless festive options in our <a href="/blogs/festival-wear-sarees" class="font-semibold underline text-[#800F17]">festival wear sarees guide</a>, or browse Thoranam Boutique's curated <strong>lightweight soft silk sarees</strong> today at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with insured express shipping worldwide.
+      </p>
+    `,
+  },
+  {
     slug: "lightweight-cotton-silk-sarees",
     title: "Lightweight Cotton Silk Sarees: Breezy Chanderi, Organza & Summer Office Guide",
     seoTitle: "Lightweight Cotton Silk Sarees | Airy Summer - Thoranam",
