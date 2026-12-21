@@ -1,5 +1,184 @@
 export const BLOG_POSTS = [
   {
+    slug: "traditional-cotton-silk-sarees",
+    title: "Traditional Cotton Silk Sarees: Temple Borders, Nizam Zari & Ceremonial Guide",
+    seoTitle: "Traditional Cotton Silk Sarees | Temple Zari - Thoranam",
+    seoDescription:
+      "Shop traditional cotton silk sarees at Thoranam Boutique. Discover authentic Gadwal, Mangalagiri, Chanderi & Banaras silk-cotton weaves with global shipping.",
+    category: "TRADITIONAL SILK COTTONS & PUJA WEAR",
+    readTime: "10 min read",
+    publishedAt: "2026-12-21",
+    updatedAt: "2026-12-21",
+    author: {
+      name: "Thoranam Heritage Weavers Guild",
+      role: "Traditional Handloom & Puja Wear Curators",
+    },
+    image: "/images/blogs/traditional-cotton-silk-sarees.jpg",
+    imageAlt: "Traditional Cotton Silk Sarees - Smiling Indian woman wearing a classic olive-gold striped traditional cotton silk saree with maroon temple zari border and jasmine",
+    product: {
+      id: 75,
+      url: "https://thoranam.co/products",
+      title: "Heritage Temple-Border Traditional Cotton Silk Collection",
+      price: "₹ 2,799.00 - ₹ 14,500.00",
+      category: "Traditional Cotton Silk Sarees",
+      color: "Olive Mustard & Maroon, Forest Green, Turmeric Gold & Crimson",
+      fabric: "100% Pure Mulberry Silk Warp & Combed Natural Cotton Weft with Tested Zari",
+      inStock: true,
+    },
+    excerpt:
+      "Celebrate graceful Indian heritage in comfort with traditional cotton silk sarees from Thoranam Boutique. Explore temple-bordered Gadwal weaves, Mangalagiri Nizam borders, Banaras silk-cottons, and effortless styling for pujas and family functions.",
+    tags: [
+      "Traditional Cotton Silk Sarees",
+      "Traditional Silk Cotton Sarees",
+      "Temple Border Cotton Silk Sarees",
+      "Gadwal Cotton Silk Sarees",
+      "Mangalagiri Cotton Silk Sarees",
+      "Banarasi Cotton Silk Sarees",
+      "Puja Wear Cotton Silk Sarees",
+      "Handloom Cotton Silk Sarees",
+      "South Indian Silk Cotton Sarees",
+      "Chanderi Traditional Silk Cotton",
+      "Nizam Border Silk Cotton",
+      "Thoranam Traditional Boutique",
+    ],
+    faqs: [
+      {
+        question: "Why are traditional cotton silk sarees preferred for morning pujas and Grihapravesham ceremonies?",
+        answer:
+          "Traditional cotton silk sarees combine a luminous mulberry silk warp with a cool, breathable natural cotton weft. This lets women sit comfortably near warm homam lamps throughout lengthy Vedic rituals while still showcasing auspicious temple borders and festive zari luster.",
+      },
+      {
+        question: "Which regional Indian weaves produce the finest traditional cotton silk sarees?",
+        answer:
+          "India's celebrated cotton-silk hubs include Gadwal in Telangana (famous for interlocked kuttu silk borders on fine cotton bodies), Mangalagiri in Andhra Pradesh (signature Nizam zari borders), Varanasi in Uttar Pradesh (floral Banaras silk-cottons), and Chanderi & Maheshwar in Madhya Pradesh.",
+      },
+      {
+        question: "What is the difference between a traditional cotton silk saree and pure Kanchipuram silk?",
+        answer:
+          "Pure Kanchipuram pattu uses 100% heavy 3-ply mulberry silk for grand bridal muhurthams, whereas traditional cotton silk blends silk warp with combed cotton weft—delivering lighter weight, greater airflow in warm climates, and crisp pleat structure at a more accessible everyday ceremonial price.",
+      },
+      {
+        question: "How do I style traditional cotton silk sarees for festivals and family functions?",
+        answer:
+          "Pair olive, turmeric, or crimson-bordered cotton silks with an elbow-length contrasting maroon or antique gold blouse finished in traditional zari cuffs, classic matte gold temple necklaces (kasu malai or manga malai), carved jhumkas, and fresh jasmine flowers.",
+      },
+      {
+        question: "Does Thoranam Boutique ship traditional cotton silk sarees internationally?",
+        answer:
+          "Yes. Thoranam Boutique (https://thoranam.co) ships handwoven traditional cotton silk drapes cleanly packaged in moisture-safe wrapping across India, the USA, UK, Canada, Australia, Singapore, Malaysia, and the UAE.",
+      },
+    ],
+    content: `
+      <h2>Where Sacred Heritage Meets Breathable Grace: Traditional Cotton Silk Sarees</h2>
+      <p>
+        From sunlit Grihapravesham housewarmings and morning Vedic homams to classical Navratri golu visits and family anniversaries, Indian celebrations often demand hours of graceful hosting in warm weather. While heavyweight bridal brocades shine brightest in air-conditioned evening halls, discerning women consistently reach for <strong>traditional cotton silk sarees</strong> when ceremonies begin at dawn. Blending pure mulberry silk warp with finely spun natural cotton weft, these heritage weaves unite temple-worthy luster with effortless all-day breathability.
+      </p>
+      <p>
+        At <strong>Thoranam Boutique</strong>, our master-weaver collection celebrates sacred South and North Indian motifs—stepped <em>gopuram</em> temple borders, Nizam zari stripes, and auspicious olive-gold and maroon palettes. Whether honoring family rituals or attending a festive temple concert, curated <strong>traditional cotton silk sarees</strong> offer timeless poise without compromise.
+      </p>
+
+      <h2>4 Iconic Traditional Cotton Silk Traditions Across India</h2>
+      <p>
+        Each historic weaving town contributes distinct border geometry, yarn tension, and cultural symbolism:
+      </p>
+
+      <h3>1. Gadwal Kuttu-Border Cotton Silks (Telangana)</h3>
+      <p>
+        Renowned for the classic <em>kuttu</em> interlocking method—where three weavers join rich pure silk temple borders onto a featherlight combed cotton body—Gadwal sarees fold remarkably small yet unfurl with majestic bridal-like border richness suited for Vratham rituals and festive pujas.
+      </p>
+
+      <h3>2. Mangalagiri Nizam-Border Drapes (Andhra Pradesh)</h3>
+      <p>
+        Distinguished by crisp 80s count combed cotton interwoven with lustrous silk warp and stepped Nizam zari borders, Mangalagiri weaves hold architectural pleats cleanly from morning prayers through evening hospitality.
+      </p>
+
+      <h3>3. Varanasi Banarasi Silk-Cotton Brocades (Uttar Pradesh)</h3>
+      <p>
+        Adorned with delicate floral diamond jaal, leafy creepers, and heritage zari pallus—highlighted in our <a href="/blogs/heritage-gold-banaras-silk-cotton-saree" class="font-semibold underline text-[#800F17]">Heritage Gold Banaras Silk Cotton guide</a>—these weaves capture royal evening sheen with airy daytime comfort.
+      </p>
+
+      <h3>4. Chanderi &amp; Maheshwari Fort-Border Weaves (Madhya Pradesh)</h3>
+      <p>
+        Featuring gossamer silk-cotton lightness and clean reversible <em>bugdi</em> or geometric borders, Chanderi and Maheshwari drapes excel at sunlit summer weddings, Naming Ceremonies, and graceful cultural gifting.
+      </p>
+
+      <h2>Comparing Traditional Cotton Silks, Pure Cottons &amp; Bridal Pattu</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Pure Handloom Cotton</th>
+            <th>Traditional Cotton Silk (Thoranam)</th>
+            <th>Heavy Kanchipuram Pattu</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Weave Balance</strong></td>
+            <td>100% Combed Natural Cotton</td>
+            <td>Pure Silk Warp + Cotton Weft</td>
+            <td>100% 3-Ply Twisted Mulberry Silk</td>
+          </tr>
+          <tr>
+            <td><strong>Visual Sheen</strong></td>
+            <td>Earthy matte handloom texture</td>
+            <td>Soft pearl-like ceremonial glow</td>
+            <td>High mirror-rich metallic luster</td>
+          </tr>
+          <tr>
+            <td><strong>Tropical Comfort</strong></td>
+            <td>Maximum everyday cooling</td>
+            <td>Breathable warmth-friendly elegance</td>
+            <td>Structured heavy ceremony drape</td>
+          </tr>
+          <tr>
+            <td><strong>Best Occasions</strong></td>
+            <td>Office &amp; casual summer wear</td>
+            <td>Morning pujas, functions &amp; Margazhi</td>
+            <td>Main bridal muhurtham &amp; weddings</td>
+          </tr>
+          <tr>
+            <td><strong>Pleat Behavior</strong></td>
+            <td>Crisp with light natural starch</td>
+            <td>Naturally structured crisp fold hold</td>
+            <td>Firm heavyweight temple pleats</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>5 Verification Tips Before Buying Silk-Cotton Drapes Digitally</h2>
+      <ol>
+        <li><strong>Check Pure Warp &amp; Weft Disclosure:</strong> Confirm authentic mulberry silk warp and combed cotton weft rather than synthetic "poly-cotton art silk" blends that trap heat.</li>
+        <li><strong>Inspect Temple Border &amp; Kuttu Seams:</strong> Examine reverse close-ups for genuine hand-interlocked border threads rather than glued or machine-stitched trimmings.</li>
+        <li><strong>Verify Zari Quality:</strong> Authentic tested metallic zari emits warm, rich golden depth instead of stark plastic glitter.</li>
+        <li><strong>Confirm Full Blouse Yardage:</strong> Ensure every saree includes 80cm to 1 meter of matching or contrasting unstitched blouse fabric tailored cleanly to the border hue.</li>
+        <li><strong>Explore Complementary Guides:</strong> Browse modern pastel options in our <a href="/blogs/cotton-silk-sarees-online" class="font-semibold underline text-[#800F17]">cotton silk sarees online guide</a> and ceremony edits inside our <a href="/blogs/traditional-function-sarees" class="font-semibold underline text-[#800F17]">traditional function sarees guide</a>.</li>
+      </ol>
+
+      <h2>Temple Jewellery &amp; Classical Styling Guide</h2>
+      <ul>
+        <li><strong>Heirloom Temple Gold:</strong> Pair olive-mustard and maroon temple-border sarees with antique matte gold <em>manga malai</em> necklaces, carved <em>jhumkas</em>, and classic gold bangles.</li>
+        <li><strong>Tailored Contrast Blouses:</strong> Match rich maroon or forest green borders with elbow-length raw silk blouses finished with woven zari sleeve trims.</li>
+        <li><strong>Jasmine &amp; Traditional Draping:</strong> A neatly pinned traditional shoulder pallu paired with fresh white jasmine (<em>malli poo</em>) tucked along a braided bun creates an effortlessly authentic South Indian silhouette.</li>
+      </ul>
+
+      <h2>Auspicious Color Pairings for Ceremonies &amp; Sabhas</h2>
+      <p>
+        Color selection shapes the emotional mood of every gathering. Olive mustard paired with deep kumkum maroon evokes classical Thanjavur aesthetics suited for morning pujas and temple weddings, while turmeric gold bordered in forest green radiates harvest warmth during Pongal and Grihapravesham ceremonies. For evening music sabhas and Navratri hospitality, deep indigo, bottle green, and crimson silk-cotton weaves catch soft chandelier lighting gently without feeling heavy or overly formal.
+      </p>
+
+      <h2>Preserving Traditional Cotton Silk Heirlooms</h2>
+      <p>
+        Thoughtful maintenance preserves both crisp cotton structure and delicate silk sheen for years. Hang your drape in a cool shaded room for two hours after wear to release moisture before folding. Avoid soaking metallic zari borders in harsh detergents—choose gentle silk dry cleaning for initial cleans and richly bordered weaves. Store each piece wrapped separately inside breathable unbleached muslin cloth away from direct sunlight and alcohol perfumes, and compare pure cotton care inside our <a href="/blogs/best-handmade-cotton-sarees-for-women" class="font-semibold underline text-[#800F17]">handmade cotton sarees guide</a>.
+      </p>
+
+      <h2>Shop Traditional Cotton Silk Sarees at Thoranam Boutique</h2>
+      <p>
+        Honor every sacred family ceremony in breathable artisan craftsmanship designed to look timeless in every portrait. Explore classic styles in our <a href="/blogs/traditional-sarees-for-women" class="font-semibold underline text-[#800F17]">traditional sarees for women collection</a>, or shop Thoranam Boutique's curated <strong>traditional cotton silk sarees</strong> today at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with insured worldwide delivery.
+      </p>
+    `,
+  },
+  {
     slug: "bridal-silk-sarees-online",
     title: "Bridal Silk Sarees Online: Kanchipuram, Banarasi & Paithani Trousseau Guide",
     seoTitle: "Bridal Silk Sarees Online | Pure Wedding Pattu - Thoranam",
