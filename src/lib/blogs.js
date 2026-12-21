@@ -1,5 +1,173 @@
 export const BLOG_POSTS = [
   {
+    slug: "lightweight-cotton-silk-sarees",
+    title: "Lightweight Cotton Silk Sarees: Breezy Chanderi, Organza & Summer Office Guide",
+    seoTitle: "Lightweight Cotton Silk Sarees | Airy Summer - Thoranam",
+    seoDescription:
+      "Shop lightweight cotton silk sarees at Thoranam Boutique. Explore featherlight Chanderi, Maheshwari & summer silk-cotton drapes with worldwide shipping.",
+    category: "SUMMER BREEZE & TRAVEL SAREES",
+    readTime: "10 min read",
+    publishedAt: "2026-12-21",
+    updatedAt: "2026-12-21",
+    author: {
+      name: "Thoranam Textile Studio",
+      role: "Summer Handloom & Lightweight Drape Curators",
+    },
+    image: "/images/blogs/lightweight-cotton-silk-sarees.jpg",
+    imageAlt: "Lightweight Cotton Silk Sarees - Smiling Indian woman on a sunlit coastal terrace wearing an airy mint-sage and champagne gold cotton silk saree",
+    product: {
+      id: 78,
+      url: "https://thoranam.co/products",
+      title: "Featherlight Pastel Chanderi & Summer Cotton Silk Collection",
+      price: "₹ 2,199.00 - ₹ 11,500.00",
+      category: "Lightweight Cotton Silk Sarees",
+      color: "Mint Sage, Champagne Gold, Powder Blue, Soft Lavender & Blush",
+      fabric: "Ultra-Fine 100s–120s Combed Cotton & Featherlight Mulberry Silk Warp",
+      inStock: true,
+    },
+    excerpt:
+      "Stay effortlessly cool from dawn meetings to sunset cocktails with lightweight cotton silk sarees from Thoranam Boutique. Explore gossamer Chanderi weaves, breathable Maheshwaris, travel-friendly summer pastels, and all-day draping tips.",
+    tags: [
+      "Lightweight Cotton Silk Sarees",
+      "Light Weight Silk Cotton Sarees",
+      "Featherlight Cotton Silk Sarees",
+      "Summer Cotton Silk Sarees",
+      "Breezy Silk Cotton Sarees",
+      "Chanderi Lightweight Sarees",
+      "Maheshwari Cotton Silk Sarees",
+      "Travel Friendly Cotton Silk Sarees",
+      "Office Wear Lightweight Sarees",
+      "Soft Pastel Silk Cotton Sarees",
+      "Easy Drape Cotton Silk Sarees",
+      "Thoranam Summer Collection",
+    ],
+    faqs: [
+      {
+        question: "How heavy are lightweight cotton silk sarees compared to regular silk sarees?",
+        answer:
+          "While classic heavy Kanchipuram wedding pattu typically weighs 750 grams to over 1 kilogram, lightweight cotton silk sarees—such as Chanderi, Maheshwari, and fine 100s-count silk-cotton blends—generally weigh just 320 to 480 grams, feeling almost weightless across an entire workday or outdoor event.",
+      },
+      {
+        question: "Which weave is the lightest and coolest among cotton silk sarees?",
+        answer:
+          "Chanderi silk-cotton is celebrated as India's most gossamer-light hybrid weave, combining fine undegummed silk warp with ultra-thin combed cotton weft. Maheshwari drapes and fine Mangalagiri silk-cottons follow closely, offering crisp structure without heat buildup.",
+      },
+      {
+        question: "Are lightweight cotton silk sarees easy for beginners to pleat and drape?",
+        answer:
+          "Yes. Because natural cotton threads add gentle surface friction against the silk warp, lightweight cotton silk sarees do not slip around the waist like synthetic chiffons or heavy satins—making neat waist pleats fast and secure even for first-time drapers.",
+      },
+      {
+        question: "Can I pack lightweight cotton silk sarees easily for destination weddings and work travel?",
+        answer:
+          "Absolutely. Featherlight cotton-silk weaves fold compactly inside carry-on cabin bags without bulk, resist harsh creasing better than crisp starched cottons, and refresh smoothly in minutes with gentle reverse steam.",
+      },
+      {
+        question: "Where can I shop genuine lightweight cotton silk sarees online?",
+        answer:
+          "Thoranam Boutique (https://thoranam.co) curates verified handwoven Chanderi, Maheshwari, and pastel silk-cotton drapes photographed in natural coastal daylight and ships globally across India, the USA, UK, Canada, Singapore, Malaysia, and the UAE.",
+      },
+    ],
+    content: `
+      <h2>Effortless All-Day Movement with Lightweight Cotton Silk Sarees</h2>
+      <p>
+        Not every celebration or workday calls for stiff starched hems or heavy metallic brocades pulling on your shoulder. Modern women juggling morning boardrooms, coastal commutes, destination brunches, and warm summer pujas increasingly prize effortless mobility. That exact desire fuels the popularity of <strong>lightweight cotton silk sarees</strong>. Weighing barely half as much as ceremonial pattu while radiating a whisper-soft pearl sheen, these airy drapes turn six yards of handloom art into second-skin comfort.
+      </p>
+      <p>
+        At <strong>Thoranam Boutique</strong>, our summer-ready curation spotlights pastel sage mint, champagne gold, blush rose, and powder sky hues woven on pure silk warps with superfine combed cotton wefts. Whether dressing for an outdoor garden celebration or packing light for an overseas conference, exploring <strong>lightweight cotton silk sarees</strong> brings relaxed elegance to every hour.
+      </p>
+
+      <h2>4 Featherlight Cotton-Silk Weaves Built for Warm Climates</h2>
+      <p>
+        Each weaving center achieves airy weightlessness through specialized yarn fineness and open shuttle spacing:
+      </p>
+
+      <h3>1. Gossamer Chanderi Silk-Cotton (Madhya Pradesh)</h3>
+      <p>
+        Famed for cloud-like transparency and shimmering floral <em>butis</em>, Chanderi weaves combine raw mulberry silk warp with fine 100s–120s combed cotton weft—creating a translucent pallu that catches coastal breezes gracefully without clinging to skin.
+      </p>
+
+      <h3>2. Reversible-Border Maheshwari Drapes</h3>
+      <p>
+        Woven along the banks of the Narmada, Maheshwari cotton-silks weigh around 380 grams and feature subtle striped bodies paired with reversible <em>narmada</em> wave borders—effortless for fast morning draping before office presentations.
+      </p>
+
+      <h3>3. Soft Mangalagiri &amp; Arani Light Silk-Cottons</h3>
+      <p>
+        Designed with crisp combed cotton body yarns and delicate tested metallic borders, these South Indian classics deliver slightly greater opacity while remaining breathable across humid coastal afternoons.
+      </p>
+
+      <h3>4. Tissue-Edged Pastel Organza Silk-Cottons</h3>
+      <p>
+        Ideal for daytime garden receptions and bridesmaid brunches, soft pastel blends finished with champagne zari bands bridge modern evening chic and natural-fiber comfort—complementing our <a href="/blogs/cotton-silk-sarees-online" class="font-semibold underline text-[#800F17]">cotton silk sarees online edit</a>.
+      </p>
+
+      <h2>Weight &amp; Comfort Guide: Comparing Popular Saree Categories</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Saree Type</th>
+            <th>Typical Weight</th>
+            <th>Best Weather &amp; Setting</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Chanderi / Maheshwari Cotton Silk</strong></td>
+            <td>320g – 450g</td>
+            <td>Peak summer, coastal humidity &amp; flight travel</td>
+          </tr>
+          <tr>
+            <td><strong>Mangalagiri / Banarasi Silk Cotton</strong></td>
+            <td>450g – 580g</td>
+            <td>Office wear, daytime pujas &amp; indoor dinners</td>
+          </tr>
+          <tr>
+            <td><strong>Soft Two-Ply Mulberry Silk</strong></td>
+            <td>550g – 680g</td>
+            <td>Sangeets, evening receptions &amp; gifting</td>
+          </tr>
+          <tr>
+            <td><strong>Heavy 3-Ply Kanchipuram Pattu</strong></td>
+            <td>780g – 1,050g</td>
+            <td>Main bridal muhurtham &amp; winter weddings</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>5 Easy Tips for Effortless Beginner Draping &amp; Travel</h2>
+      <ol>
+        <li><strong>Use a Breathable Cotton Petticoat:</strong> Pair sheer Chanderi or mint pastel drapes with a soft pure cotton or modal underskirt rather than synthetic satin so air circulates freely all day.</li>
+        <li><strong>Anchor the Shoulder Pallu Lightly:</strong> Let translucent champagne-gold pallus float open over one forearm for garden parties, or pin crisp narrow pleats neatly when commuting.</li>
+        <li><strong>Pack Smart in Cabin Luggage:</strong> Roll featherlight drapes inside soft muslin pouches instead of folding tight hard creases—keeping weaves wrinkle-free straight off long flights.</li>
+        <li><strong>Choose Sleeveless or Short-Sleeve Blouses:</strong> Crisp sleeveless or elbow-length linen-silk blouses enhance modern summer freshness without heavy lining layers.</li>
+        <li><strong>Balance Minimalist Accessories:</strong> Style airy pastels with delicate pearl drops, slim gold wrist cuffs, and neutral block heels—exploring more ceremonial twists inside our <a href="/blogs/traditional-cotton-silk-sarees" class="font-semibold underline text-[#800F17]">traditional cotton silk sarees guide</a>.</li>
+      </ol>
+
+      <h2>Why Airy Silk-Cottons Excel for Workwear &amp; Outdoor Events</h2>
+      <ul>
+        <li><strong>Zero Shoulder Fatigue:</strong> Light total gram weight prevents collar soreness even across 10-hour conferences, teaching days, or wedding hosting duties.</li>
+        <li><strong>Natural Moisture Control:</strong> High-count cotton fibers absorb ambient perspiration quietly while silk warp preserves crisp silhouette polish without looking limp.</li>
+        <li><strong>Versatile Seasonal Layering:</strong> Transition smoothly from sunny summer brunches to cool winter evenings simply by layering a textured raw silk blouse or cashmere shawl.</li>
+      </ul>
+
+      <h2>Destination Weddings &amp; Summer Gifting Ideas</h2>
+      <p>
+        Beachside wedding vows, sunlit courtyard brunches, and out-of-town engagement weekends call for breathable sophistication that moves smoothly in warm sea air. Bridesmaids and wedding guests love pastel mint, dusty rose, and champagne silk-cotton blends because they photograph luminously alongside ocean backdrops and floral mandaps without weighing anyone down. Moreover, gifting a featherlight Chanderi or Maheshwari drape makes an unforgettable birthday, anniversary, or festive present for mothers, aunts, and colleagues who appreciate refined comfort they can wear effortlessly all year round.
+      </p>
+
+      <h2>Gentle Maintenance for Fine Gossamer Threads</h2>
+      <p>
+        Sheer lightweight weaves reward calm handling so delicate silk filaments never shift or snag. Air out your drape in shade after wearing before storing, keep sharp brooch pins away from loose zari weaves (use small magnetic saree clips or discreet inner safety pins instead), and opt for specialized dry cleaning rather than harsh machine agitation. Store individual pieces wrapped inside unbleached muslin cloth, and compare pure cotton wash tips inside our <a href="/blogs/best-handmade-cotton-sarees-for-women" class="font-semibold underline text-[#800F17]">handmade cotton sarees guide</a> and budget edits inside our <a href="/blogs/affordable-sarees-online" class="font-semibold underline text-[#800F17]">affordable sarees online guide</a>.
+      </p>
+
+      <h2>Shop Lightweight Cotton Silk Sarees at Thoranam Boutique</h2>
+      <p>
+        Discover handwoven comfort engineered for bright coastal mornings, smooth travel, and timeless summer poise. Explore Thoranam Boutique's curated <strong>lightweight cotton silk sarees</strong> today at <a href="https://thoranam.co/products" class="font-bold underline text-[#800F17]">https://thoranam.co/products</a> with natural-light previews and insured express delivery worldwide.
+      </p>
+    `,
+  },
+  {
     slug: "traditional-cotton-silk-sarees",
     title: "Traditional Cotton Silk Sarees: Temple Borders, Nizam Zari & Ceremonial Guide",
     seoTitle: "Traditional Cotton Silk Sarees | Temple Zari - Thoranam",
