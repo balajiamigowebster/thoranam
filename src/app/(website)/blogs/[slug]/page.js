@@ -1,4 +1,3 @@
-import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
@@ -34,7 +33,7 @@ export async function generateMetadata({ params }) {
     };
   }
 
-  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || "https://thoranam.co";
+  const baseUrl = (process.env.NEXT_PUBLIC_APP_URL || "https://thoranam.co").replace(/\/+$/, "");
   const url = `${baseUrl}/blogs/${blog.slug}`;
   const imageUrl = blog.image.startsWith("http") ? blog.image : `${baseUrl}${blog.image}`;
   const title = blog.seoTitle || `${blog.title} | Thoranam Boutique`;
@@ -44,7 +43,7 @@ export async function generateMetadata({ params }) {
     metadataBase: new URL(baseUrl),
     title,
     description,
-    keywords: blog.tags || ["sarees", "handloom", "Thoranam"],
+    keywords: (blog.tags || ["sarees", "handloom", "Thoranam"]).slice(0, 5),
     authors: [{ name: blog.author.name, url: baseUrl }],
     creator: "Thoranam Luxury Saree Boutique",
     publisher: "Thoranam Luxury Saree Boutique",
@@ -91,8 +90,7 @@ export async function generateMetadata({ params }) {
   };
 }
 
-async function BlogPostContent({ paramsPromise }) {
-  const { slug } = await paramsPromise;
+async function BlogPostContent({ slug }) {
   const blog = getBlogBySlug(slug);
 
   if (!blog) {
@@ -100,9 +98,10 @@ async function BlogPostContent({ paramsPromise }) {
   }
 
   const relatedBlogs = getRelatedBlogs(blog.slug, 3);
-  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || "https://thoranam.co";
+  const baseUrl = (process.env.NEXT_PUBLIC_APP_URL || "https://thoranam.co").replace(/\/+$/, "");
   const fullArticleUrl = `${baseUrl}/blogs/${blog.slug}`;
   const fullImageUrl = blog.image.startsWith("http") ? blog.image : `${baseUrl}${blog.image}`;
+  const toIsoDateTime = (d) => (!d ? undefined : String(d).includes("T") ? d : `${d}T09:00:00+05:30`);
 
   const plainTextWords = String(blog.content || "")
     .replace(/<[^>]+>/g, " ")
@@ -113,17 +112,22 @@ async function BlogPostContent({ paramsPromise }) {
 
   const isChennaiBlog = blog.slug.includes("chennai");
 
-  // Structured Data Schemas for Google (BlogPosting, Product, FAQPage, BreadcrumbList, ClothingStore)
+  // Structured Data Schemas for Google (Article, BreadcrumbList, FAQPage, ClothingStore)
   const jsonLdGraph = [
     {
-      "@type": "BlogPosting",
+      "@type": "Article",
       "@id": `${fullArticleUrl}#article`,
       url: fullArticleUrl,
       headline: blog.title,
-      description: blog.excerpt,
-      image: [fullImageUrl],
-      datePublished: blog.publishedAt,
-      dateModified: blog.updatedAt || blog.publishedAt,
+      description: blog.seoDescription || blog.excerpt,
+      image: {
+        "@type": "ImageObject",
+        url: fullImageUrl,
+        width: 1200,
+        height: 675,
+      },
+      datePublished: toIsoDateTime(blog.publishedAt),
+      dateModified: toIsoDateTime(blog.updatedAt || blog.publishedAt),
       inLanguage: "en-IN",
       articleSection: blog.category,
       wordCount: plainTextWords,
@@ -145,9 +149,8 @@ async function BlogPostContent({ paramsPromise }) {
         "@id": fullArticleUrl,
       },
       author: {
-        "@type": "Person",
+        "@type": "Organization",
         name: blog.author.name,
-        jobTitle: blog.author.role,
         url: baseUrl,
       },
       publisher: {
@@ -163,7 +166,7 @@ async function BlogPostContent({ paramsPromise }) {
           url: `${baseUrl}/images/desktop-logo.png`,
         },
       },
-      keywords: blog.tags?.join(", "),
+      keywords: (blog.tags || []).slice(0, 5).join(", "),
     },
     {
       "@type": "BreadcrumbList",
@@ -190,52 +193,6 @@ async function BlogPostContent({ paramsPromise }) {
       ],
     },
   ];
-
-  // If blog connects to a specific product
-  if (blog.product) {
-    const priceMatches = String(blog.product.price || "").match(/[\d,]+(?:\.\d+)?/g) || [];
-    const numericPrices = priceMatches
-      .map((val) => Number(val.replace(/,/g, "")))
-      .filter((num) => Number.isFinite(num) && num > 0);
-    const lowPrice = numericPrices.length > 0 ? String(Math.min(...numericPrices)) : "6500";
-    const highPrice = numericPrices.length > 1 ? String(Math.max(...numericPrices)) : null;
-
-    jsonLdGraph.push({
-      "@type": "Product",
-      "@id": `${blog.product.url}#product`,
-      name: blog.product.title,
-      image: [fullImageUrl],
-      description: blog.excerpt,
-      category: blog.product.category || blog.category,
-      brand: {
-        "@type": "Brand",
-        name: "Thoranam",
-      },
-      offers: highPrice
-        ? {
-            "@type": "AggregateOffer",
-            url: blog.product.url,
-            priceCurrency: "INR",
-            lowPrice,
-            highPrice,
-            offerCount: "10",
-            availability: "https://schema.org/InStock",
-          }
-        : {
-            "@type": "Offer",
-            url: blog.product.url,
-            priceCurrency: "INR",
-            price: lowPrice,
-            priceValidUntil: "2027-12-31",
-            itemCondition: "https://schema.org/NewCondition",
-            availability: "https://schema.org/InStock",
-            seller: {
-              "@type": "Organization",
-              name: "Thoranam Luxury Saree Boutique",
-            },
-          },
-    });
-  }
 
   // If blog targets Chennai local shopping intent, add ClothingStore LocalBusiness schema
   if (isChennaiBlog) {
@@ -351,14 +308,16 @@ async function BlogPostContent({ paramsPromise }) {
             </div>
           </div>
 
-          {/* Primary Featured Image with Keyword Alt Attribute */}
-          <div className="relative aspect-[4/5] sm:aspect-[16/10] md:aspect-[16/9] w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm bg-stone-100 border border-stone-200/60">
+          {/* Primary Featured Image with Descriptive Alt Attribute */}
+          <div className="relative aspect-[4/3] sm:aspect-[16/10] md:aspect-[16/9] w-full rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm bg-stone-100 border border-stone-200/60">
             <Image
               src={blog.image}
               alt={blog.imageAlt || blog.title}
               fill
               priority
-              sizes="(max-width: 1200px) 100vw, 1200px"
+              fetchPriority="high"
+              quality={80}
+              sizes="(max-width: 640px) 94vw, (max-width: 1024px) 90vw, 1100px"
               className="object-contain sm:object-cover bg-[#FAF7F2]"
             />
           </div>
@@ -370,18 +329,18 @@ async function BlogPostContent({ paramsPromise }) {
             </p>
           </div>
 
-          {/* DIRECT PRODUCT SHOWCASE CARD (High Conversion for https://thoranam.co/products/10) */}
+          {/* Curated Collection Highlight Card */}
           {blog.product && (
             <div className="my-8 p-6 sm:p-8 rounded-2xl sm:rounded-3xl bg-gradient-to-br from-amber-50/70 via-rose-50/40 to-stone-50 border border-amber-300/60 dark:bg-stone-900 dark:border-amber-400/20 shadow-md">
               <div className="flex flex-col md:flex-row items-center justify-between gap-6">
                 <div className="space-y-3 flex-1 text-center md:text-left">
                   <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 dark:bg-amber-950/60 text-[#800F17] text-xs font-bold uppercase tracking-wider">
                     <Sparkles className="w-3.5 h-3.5 text-[#AA771C]" />
-                    Featured Boutique Masterpiece
+                    Curated Handloom Collection
                   </div>
-                  <h3 className="text-xl sm:text-2xl font-bold font-serif text-stone-900 dark:text-rose-50">
+                  <h2 className="text-xl sm:text-2xl font-bold font-serif text-stone-900 dark:text-rose-50">
                     {blog.product.title}
-                  </h3>
+                  </h2>
                   <div className="flex flex-wrap items-center justify-center md:justify-start gap-4 text-xs sm:text-sm text-stone-600 dark:text-stone-300">
                     <span className="font-extrabold text-xl sm:text-2xl text-[#800F17] dark:text-amber-300">
                       {blog.product.price}
@@ -406,7 +365,7 @@ async function BlogPostContent({ paramsPromise }) {
                     className="inline-flex items-center justify-center gap-2.5 bg-[#800F17] hover:bg-[#600b11] text-white px-7 py-3.5 rounded-full text-sm font-bold tracking-wider uppercase shadow-lg hover:shadow-xl transition-all duration-300 group"
                   >
                     <ShoppingBag className="w-4 h-4 text-amber-200 group-hover:scale-110 transition-transform" />
-                    <span>Buy Now at Thoranam</span>
+                    <span>Explore Collection</span>
                     <ArrowRight className="w-4 h-4" />
                   </Link>
                 </div>
@@ -422,7 +381,7 @@ async function BlogPostContent({ paramsPromise }) {
               [&_p]:leading-relaxed [&_p]:text-stone-700 [&_p]:dark:text-stone-300
               [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:space-y-2
               [&_ol]:list-decimal [&_ol]:pl-6 [&_ol]:space-y-2
-              [&_table]:w-full [&_table]:border-collapse [&_table]:my-6 [&_table]:border [&_table]:border-stone-200 [&_table]:rounded-xl [&_table]:overflow-hidden
+              [&_table]:block [&_table]:overflow-x-auto md:[&_table]:table [&_table]:w-full [&_table]:border-collapse [&_table]:my-6 [&_table]:border [&_table]:border-stone-200 [&_table]:rounded-xl
               [&_th]:bg-stone-100 [&_th]:dark:bg-stone-800 [&_th]:p-3 [&_th]:text-left [&_th]:text-xs [&_th]:font-bold [&_th]:uppercase [&_th]:tracking-wider
               [&_td]:p-3.5 [&_td]:border-t [&_td]:border-stone-200 [&_td]:dark:border-stone-800 [&_td]:text-xs [&_td]:sm:text-sm"
             dangerouslySetInnerHTML={{ __html: blog.content }}
@@ -462,19 +421,19 @@ async function BlogPostContent({ paramsPromise }) {
             </div>
           )}
 
-          {/* Tags */}
+          {/* Topics */}
           {blog.tags && blog.tags.length > 0 && (
             <div className="pt-6 border-t border-stone-100 dark:border-stone-800 flex flex-wrap items-center gap-2">
               <span className="inline-flex items-center gap-1 text-xs font-bold text-stone-500 uppercase tracking-wider">
                 <Tag className="w-3 h-3" />
-                Indexed Topics:
+                Topics:
               </span>
-              {blog.tags.map((tag) => (
+              {blog.tags.slice(0, 5).map((tag) => (
                 <span
                   key={tag}
                   className="text-xs px-3 py-1 rounded-full bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300 font-medium"
                 >
-                  #{tag}
+                  {tag}
                 </span>
               ))}
             </div>
@@ -483,18 +442,18 @@ async function BlogPostContent({ paramsPromise }) {
           {/* Secondary Footer CTA */}
           <div className="mt-8 p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-[#800F17] to-[#5C0A10] text-[#FAF4EB] flex flex-col sm:flex-row items-center justify-between gap-6 shadow-md">
             <div className="space-y-1 text-center sm:text-left">
-              <h3 className="text-lg sm:text-xl font-bold font-serif">
-                Ready to Own This Heirloom Drape?
-              </h3>
+              <h2 className="text-lg sm:text-xl font-bold font-serif">
+                Ready to Explore Handloom Silk &amp; Cotton Sarees?
+              </h2>
               <p className="text-xs sm:text-sm text-stone-200">
-                Order {blog.product?.title || "authentic handloom sarees"} online from Thoranam Boutique with fast, insured shipping.
+                Browse {blog.product?.title || "authentic handloom silk, cotton, and cotton-silk sarees"} at Thoranam Boutique with insured shipping.
               </p>
             </div>
             <Link
               href={blog.product?.url || "/products"}
               className="shrink-0 bg-amber-400 hover:bg-amber-300 text-[#800F17] font-bold text-xs sm:text-sm uppercase tracking-wider px-6 py-3.5 rounded-full transition-colors shadow-sm"
             >
-              Order Saree Online
+              Browse Sarees
             </Link>
           </div>
         </div>
@@ -528,7 +487,8 @@ async function BlogPostContent({ paramsPromise }) {
                       src={item.image}
                       alt={item.imageAlt || item.title}
                       fill
-                      sizes="(max-width: 768px) 100vw, 33vw"
+                      quality={75}
+                      sizes="(max-width: 768px) 94vw, 360px"
                       className="object-cover group-hover:scale-105 transition-transform duration-300"
                     />
                   </Link>
@@ -559,17 +519,7 @@ async function BlogPostContent({ paramsPromise }) {
   );
 }
 
-export default function BlogPostPage({ params }) {
-  return (
-    <Suspense
-      fallback={
-        <div className="py-24 text-center bg-[#FAF7F2] dark:bg-stone-950/70 min-h-screen">
-          <div className="w-10 h-10 border-4 border-[#800F17] border-t-transparent rounded-full animate-spin mx-auto mb-4" />
-          <p className="text-sm text-stone-500 font-medium">Loading Thoranam guide...</p>
-        </div>
-      }
-    >
-      <BlogPostContent paramsPromise={params} />
-    </Suspense>
-  );
+export default async function BlogPostPage({ params }) {
+  const { slug } = await params;
+  return <BlogPostContent slug={slug} />;
 }
