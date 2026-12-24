@@ -246,10 +246,12 @@ export async function sendOrderNotificationEmail(order, paymentInfo = {}) {
       </html>
     `;
 
+    const ccEmails = [senderEmail, "balaji@amigowebster.com"].filter(Boolean);
+
     const ownerMailOptions = {
       from: `"Thoranam Orders" <${senderEmail}>`,
       to: ownerEmail,
-      cc: senderEmail,
+      cc: ccEmails,
       replyTo: customerEmail && customerEmail.includes("@") ? customerEmail : senderEmail,
       subject: `🛍️ New Order #${orderId} - ${totalAmount} by ${customerName}`,
       html: ownerHtml,
