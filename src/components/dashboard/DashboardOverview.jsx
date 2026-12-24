@@ -11,6 +11,8 @@ import {
   Package,
   RefreshCw,
   Loader2,
+  Eye,
+  Globe,
 } from "lucide-react";
 import { getApiUrl } from "@/config";
 import { INITIAL_PRODUCTS } from "@/lib/initial-products";
@@ -21,6 +23,13 @@ export default function DashboardOverview({ setActiveTab }) {
   const [products, setProducts] = useState([]);
   const [orders, setOrders] = useState(getLocalOrders);
   const [customers, setCustomers] = useState([]);
+  const [visitorStats, setVisitorStats] = useState({
+    totalVisitors: 0,
+    todayVisitors: 0,
+    recentVisitors: [],
+    todayVisitorsList: [],
+  });
+  const [visitorTab, setVisitorTab] = useState("today");
   const [isLoading, setIsLoading] = useState(false);
 
   const fetchDashboardData = async (showLoading = true) => {
@@ -58,10 +67,17 @@ export default function DashboardOverview({ setActiveTab }) {
           if (Array.isArray(oData)) setOrders(oData);
         }
 
-        const cRes = await fetch(getApiUrl("/api/customers"));
+        const [cRes, vRes] = await Promise.all([
+          fetch(getApiUrl("/api/customers")),
+          fetch(getApiUrl("/api/visitors")),
+        ]);
         const cJson = await cRes.json();
         if (!ignore && cJson.success && Array.isArray(cJson.data)) {
           setCustomers(cJson.data);
+        }
+        const vJson = await vRes.json();
+        if (!ignore && vJson.success && vJson.data) {
+          setVisitorStats(vJson.data);
         }
       } catch (err) {
         console.warn("Could not load full dashboard metrics:", err);
@@ -333,6 +349,139 @@ export default function DashboardOverview({ setActiveTab }) {
               </div>
             ))}
           </div>
+        </div>
+      </div>
+
+      {/* Store Visitors Analytics: Total & Today */}
+      <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-xs space-y-5">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h2 className="text-base font-bold text-slate-900 flex items-center gap-2">
+              <Eye className="w-5 h-5 text-[#800F17]" />
+              Store Visitors &amp; Traffic
+            </h2>
+            <p className="text-xs text-slate-400">
+              Live person visits stored in database (Total &amp; Today)
+            </p>
+          </div>
+
+          <div className="flex items-center gap-2 bg-slate-100 p-1 rounded-xl self-start sm:self-auto">
+            <button
+              type="button"
+              onClick={() => setVisitorTab("today")}
+              className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
+                visitorTab === "today"
+                  ? "bg-white text-[#800F17] shadow-xs"
+                  : "text-slate-600 hover:text-slate-900"
+              }`}
+            >
+              Today Visited List ({visitorStats.todayVisitors})
+            </button>
+            <button
+              type="button"
+              onClick={() => setVisitorTab("total")}
+              className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
+                visitorTab === "total"
+                  ? "bg-white text-[#800F17] shadow-xs"
+                  : "text-slate-600 hover:text-slate-900"
+              }`}
+            >
+              Total Visited List ({visitorStats.totalVisitors})
+            </button>
+          </div>
+        </div>
+
+        {/* Two Visitor Summary Areas */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div className="rounded-xl bg-amber-50/70 border border-amber-200/80 p-4 flex items-center justify-between">
+            <div>
+              <p className="text-xs font-semibold text-amber-900/70 uppercase tracking-wider">
+                Today Persons Visited
+              </p>
+              <p className="text-2xl font-bold text-slate-900 mt-1">
+                {visitorStats.todayVisitors}
+              </p>
+              <p className="text-[11px] text-amber-800/80 mt-0.5">
+                Unique visitors today ({visitorStats.todayDate || "IST"})
+              </p>
+            </div>
+            <div className="w-11 h-11 rounded-xl bg-amber-100 text-[#800F17] flex items-center justify-center">
+              <Users className="w-5 h-5" />
+            </div>
+          </div>
+
+          <div className="rounded-xl bg-slate-50 border border-slate-200 p-4 flex items-center justify-between">
+            <div>
+              <p className="text-xs font-semibold text-slate-500 uppercase tracking-wider">
+                Total Persons Visited
+              </p>
+              <p className="text-2xl font-bold text-slate-900 mt-1">
+                {visitorStats.totalVisitors}
+              </p>
+              <p className="text-[11px] text-slate-500 mt-0.5">
+                All-time recorded store visitors
+              </p>
+            </div>
+            <div className="w-11 h-11 rounded-xl bg-slate-200/70 text-slate-700 flex items-center justify-center">
+              <Globe className="w-5 h-5" />
+            </div>
+          </div>
+        </div>
+
+        {/* Visitor List Table */}
+        <div className="overflow-x-auto">
+          <table className="w-full text-left border-collapse">
+            <thead>
+              <tr className="border-b border-slate-100 text-[11px] font-semibold text-slate-400 uppercase tracking-wider">
+                <th className="py-2.5 px-2">Visitor ID</th>
+                <th className="py-2.5 px-2">Page Visited</th>
+                <th className="py-2.5 px-2">IP Address</th>
+                <th className="py-2.5 px-2">Visit Date</th>
+                <th className="py-2.5 px-2 text-right">Last Seen</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100 text-xs">
+              {(visitorTab === "today"
+                ? visitorStats.todayVisitorsList
+                : visitorStats.recentVisitors
+              ).length > 0 ? (
+                (visitorTab === "today"
+                  ? visitorStats.todayVisitorsList
+                  : visitorStats.recentVisitors
+                ).map((v) => (
+                  <tr key={v.id} className="hover:bg-slate-50/80 transition-colors">
+                    <td className="py-2.5 px-2 font-mono text-[11px] font-semibold text-slate-700">
+                      {v.visitor_id}
+                    </td>
+                    <td className="py-2.5 px-2 text-slate-700 font-medium">
+                      {v.page_path || "/"}
+                    </td>
+                    <td className="py-2.5 px-2 text-slate-500">
+                      {v.ip_address || "Unknown"}
+                    </td>
+                    <td className="py-2.5 px-2 text-slate-500">
+                      {v.visit_date}
+                    </td>
+                    <td className="py-2.5 px-2 text-right text-slate-500">
+                      {v.updated_at
+                        ? new Date(v.updated_at).toLocaleTimeString("en-IN", {
+                            timeZone: "Asia/Kolkata",
+                            hour: "2-digit",
+                            minute: "2-digit",
+                          })
+                        : "-"}
+                    </td>
+                  </tr>
+                ))
+              ) : (
+                <tr>
+                  <td colSpan={5} className="py-6 text-center text-slate-400">
+                    No visitors recorded yet. Visits to the public store will appear here automatically.
+                  </td>
+                </tr>
+              )}
+            </tbody>
+          </table>
         </div>
       </div>
     </div>
